@@ -1,0 +1,183 @@
+[[0;34m+[0m] [0;36m[1mIdentify and analyze kernel version[0m
+[1m=================================================================[0m
+This module tries to identify the version of the used Linux kernel. The following sources are tested:
+    - Results of module s24
+    - Identified kernel modules in .ko format
+    - Identified kernel modules in .o format
+    - Filesytem path of kernel modules - e.g.: /lib/modules/1.2.3/bla
+
+Additionally it checks the identified kernel version with the linux-exploit-suggester (https://github.com/mzet-/linux-exploit-suggester) for known exploits.
+Finally it tests the kernel modules for interesting combination of closed source modules with debugging information. E.g. Non open source modules with debugging information included.
+
+Kernel version:
+    [0;33m4.14.267[0m
+
+Kernel details:
+    
+
+
+[0;34m==>[0m [0;36mKernel vulnerabilities[0m
+-----------------------------------------------------------------
+[[0;32m+[0m][0;32m Found linux kernel version/s:[0m
+    [0;33m4.14.267[0m
+
+
+
+[0;34m==>[0m [0;36mPossible exploits via linux-exploit-suggester.sh for kernel version [0;33m4.14.267[0m[0m
+-----------------------------------------------------------------
+[[0;33m*[0m] Search possible exploits via linux-exploit-suggester.sh for kernel version [0;33m4.14.267[0m
+    https://github.com/mzet-/linux-exploit-suggester
+
+[1;37mAvailable information:[0m
+
+Kernel version: [1;32m4.14.267[0m
+Architecture: [91;1mN/A[0m
+Distribution: [91;1mN/A[0m
+Distribution version: [91;1mN/A[0m
+Additional checks (CONFIG_*, sysctl entries, custom Bash commands): [91;1mN/A[0m
+Package listing: [91;1mN/A[0m
+
+[1;37mSearching among:[0m
+
+86 kernel space exploits
+0 user space exploits
+
+[1;37mPossible Exploits:[0m
+
+[+] [1;32m[CVE-2022-32250][0m nft_object UAF (NFT_MSG_NEWSET)
+
+   Details: https://research.nccgroup.com/2022/09/01/settlers-of-netlink-exploiting-a-limited-uaf-in-nf_tables-cve-2022-32250/
+https://blog.theori.io/research/CVE-2022-32250-linux-kernel-lpe-2022/
+   Exposure: less probable
+   Tags: ubuntu=(22.04){kernel:5.15.0-27-generic}
+   Download URL: https://raw.githubusercontent.com/theori-io/CVE-2022-32250-exploit/main/exp.c
+   Comments: kernel.unprivileged_userns_clone=1 required (to obtain CAP_NET_ADMIN)
+   Requirements: pkg=linux-kernel,ver<5.18.1,CONFIG_USER_NS=y,sysctl:kernel.unprivileged_userns_clone==1
+   author: vulnerability discovery: EDG Team from NCC Group; Author of this exploit: theori.io
+
+[+] [1;32m[CVE-2022-2586][0m nft_object UAF
+
+   Details: https://www.openwall.com/lists/oss-security/2022/08/29/5
+   Exposure: less probable
+   Tags: ubuntu=(20.04){kernel:5.12.13}
+   Download URL: https://www.openwall.com/lists/oss-security/2022/08/29/5/1
+   Comments: kernel.unprivileged_userns_clone=1 required (to obtain CAP_NET_ADMIN)
+   Requirements: pkg=linux-kernel,ver>=3.16,CONFIG_USER_NS=y,sysctl:kernel.unprivileged_userns_clone==1
+   author: vulnerability discovery: Team Orca of Sea Security; Exploit author: Alejandro Guerrero
+
+[+] [1;32m[CVE-2021-3493][0m Ubuntu OverlayFS
+
+   Details: https://ssd-disclosure.com/ssd-advisory-overlayfs-pe/
+   Exposure: less probable
+   Tags: ubuntu=(14.04|16.04|18.04|20.04|20.10)
+   Download URL: https://raw.githubusercontent.com/briskets/CVE-2021-3493/refs/heads/main/exploit.c
+   Comments: Only Ubuntu is affected.
+   Requirements: pkg=linux-kernel,ver>=3.13,ver<5.14,x86_64
+   author: ssd-disclosure
+
+[+] [1;32m[CVE-2021-27365][0m linux-iscsi
+
+   Details: https://blog.grimm-co.com/2021/03/new-old-bugs-in-linux-kernel.html
+   Exposure: less probable
+   Tags: RHEL=8
+   Download URL: https://codeload.github.com/grimm-co/NotQuite0DayFriday/zip/trunk
+   Comments: CONFIG_SLAB_FREELIST_HARDENED must not be enabled
+   Requirements: pkg=linux-kernel,ver<=5.11.3,CONFIG_SLAB_FREELIST_HARDENED!=y
+   author: GRIMM
+
+[+] [1;32m[CVE-2021-22555][0m Netfilter heap out-of-bounds write
+
+   Details: https://google.github.io/security-research/pocs/linux/cve-2021-22555/writeup.html
+   Exposure: less probable
+   Tags: ubuntu=20.04{kernel:5.8.0-*}
+   Download URL: https://raw.githubusercontent.com/google/security-research/master/pocs/linux/cve-2021-22555/exploit.c
+   ext-url: https://raw.githubusercontent.com/bcoles/kernel-exploits/master/CVE-2021-22555/exploit.c
+   Comments: ip_tables kernel module must be loaded
+   Requirements: pkg=linux-kernel,ver>=2.6.19,ver<=5.12-rc6
+   exploit-db: 50135
+   author: theflow (orginal exploit author); bcoles (author of exploit update at 'ext-url')
+
+[+] [1;32m[CVE-2019-15666][0m XFRM_UAF
+
+   Details: https://duasynt.com/blog/ubuntu-centos-redhat-privesc
+   Exposure: less probable
+   Download URL: 
+   Comments: CONFIG_USER_NS needs to be enabled; CONFIG_XFRM needs to be enabled
+   Requirements: pkg=linux-kernel,ver>=3,ver<5.0.19,CONFIG_USER_NS=y,sysctl:kernel.unprivileged_userns_clone==1,CONFIG_XFRM=y
+   author: Vitaly 'vnik' Nikolenko
+
+[+] [1;32m[CVE-2019-13272][0m PTRACE_TRACEME
+
+   Details: https://bugs.chromium.org/p/project-zero/issues/detail?id=1903
+   Exposure: less probable
+   Tags: ubuntu=16.04{kernel:4.15.0-*},ubuntu=18.04{kernel:4.15.0-*},debian=9{kernel:4.9.0-*},debian=10{kernel:4.19.0-*},fedora=30{kernel:5.0.9-*}
+   Download URL: https://gitlab.com/exploit-database/exploitdb-bin-sploits/-/raw/main/bin-sploits/47133.zip
+   ext-url: https://raw.githubusercontent.com/bcoles/kernel-exploits/master/CVE-2019-13272/poc.c
+   Comments: Requires an active PolKit agent.
+   Requirements: pkg=linux-kernel,ver>=4,ver<5.1.17,sysctl:kernel.yama.ptrace_scope==0,x86_64
+   exploit-db: 47133
+47163
+   author: Jann Horn (orginal exploit author); bcoles (author of exploit update at 'ext-url')
+
+
+
+[0;34m==>[0m [0;36mCheck modprobe.d directory and content[0m
+-----------------------------------------------------------------
+[[0;31m-[0m] No modprobe.d directory found
+[[0;31m-[0m] No check for kernel configuration
+
+
+[0;34m==>[0m [0;36mAnalyze kernel modules[0m
+-----------------------------------------------------------------
+[[0;33m*[0m] Found [0;33m49[0m potential kernel modules.
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/nf_conntrack.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/nf_nat_ipv4.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/leds-gpio.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/nf_log_ipv4.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/cfg80211.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/xt_multiport.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/xt_limit.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/nf_defrag_ipv6.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/xt_mac.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/nf_conntrack_ipv4.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/xt_LOG.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/iptable_mangle.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/nf_reject_ipv4.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/iptable_nat.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/xt_nat.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/ipt_MASQUERADE.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/nf_log_common.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/ip6table_mangle.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/gpio-button-hotplug.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPLv2[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/xt_tcpudp.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/x_tables.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/ip6_tables.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/xt_TCPMSS.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/nf_flow_table_hw.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/mac80211.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/xt_mark.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/ipt_REJECT.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/xt_conntrack.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/nf_nat.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/ip6t_REJECT.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/nf_defrag_ipv4.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/xt_comment.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/nf_log_ipv6.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/nf_nat_masquerade_ipv4.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/ip_tables.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/mt7603e.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense DualBSD/GPL[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/ip6table_filter.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/nf_flow_table.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/iptable_filter.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/xt_FLOWOFFLOAD.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/xt_time.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/nf_reject_ipv6.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/xt_REDIRECT.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/compat.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/xt_state.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/nf_conntrack_ipv6.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/mt76.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense DualBSD/GPL[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/nf_nat_redirect.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[[0;33m*[0m] Found kernel module [0m[0;33m/lib/modules/4.14.267/nf_conntrack_rtcache.ko (-rw-r--r-- linuxbrew linuxbrew)[0m - [0;33mLicense GPL-2.0-only[0m - [0;32mNOT STRIPPED[0m
+[*] Statistics:4.14.267
+[*] Statistics1:49:0

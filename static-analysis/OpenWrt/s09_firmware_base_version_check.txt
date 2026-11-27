@@ -1,0 +1,26 @@
+[[0;34m+[0m] [0;36m[1mStatic binary firmware versions detection[0m
+[1m=================================================================[0m
+This module extracts version and license details from the extracted firmware.
+On Linux based systems all binaries are analysed for version details.
+On Non Linux systems all files are analysed for version details.
+
+[[0;33m*[0m] Checking for common package manager environments to optimize static version detection
+[[0;33m*[0m] Found package manager with [0;33m603[0m package files - testing against a limited file array with [0;33m147[0m entries.
+[[0;33m*[0m] Identified [0;33m633[0m files before package manager matching
+[[0;33m*[0m] EMBA is further analyzing [0;33m188[0m files which are not handled by the package manager
+[[0;33m*[0m] EMBA is testing [0;33m5[0m files which are not handled by the package manager
+[[0;33m*[0m] Generate strings overview for static version analysis of [0;33m5[0m files ...
+[[0;33m*[0m] Proceeding with version detection for [0;33m5[0m binary files
+
+[[0;32m+[0m][0;32m Version information found [0;31m1.1.24[0m[0;32m in binary [0;33m/lib/libc.so (-rwxr-xr-x linuxbrew linuxbrew)[0;32m (license: [0;33mMIT[0;32m) ([0;33mstatic[0;32m).[0m
+[[0;32m+[0m][0;32m Version information found [0;31mGNU sed version 4.0[0m[0;32m in binary [0;33m/bin/busybox (-rwxr-xr-x linuxbrew linuxbrew)[0;32m (license: [0;33mGPL-3.0-only[0;32m) ([0;33mstatic[0;32m).[0m
+[[0;32m+[0m][0;32m Version information found [0;31mudhcp 1.30.1[0m[0;32m in binary [0;33m/bin/busybox (-rwxr-xr-x linuxbrew linuxbrew)[0;32m (license: [0;33munknown[0;32m) ([0;33mstatic[0;32m).[0m
+[[0;32m+[0m][0;32m Version information found [0;31mwpa_supplicant v2.9[0m[0;32m in binary [0;33m/usr/sbin/wpad (-rwxr-xr-x linuxbrew linuxbrew)[0;32m (license: [0;33mBSD-3-Clause[0;32m) ([0;33mstatic[0;32m).[0m
+
+-----------------------------------------------------------------
+
+The software inventory was detected with static analysis mechanism on all identified binaries.
+The shown details should be checked for known vulnerabilities and software components that are outdated and not maintained anymore.
+
+-----------------------------------------------------------------
+

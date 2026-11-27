@@ -1,0 +1,16 @@
+# wash WPS scan (neighbor networks masked)
+#
+# Only the author's own access point is shown. Every other BSSID/SSID that was
+# incidentally visible during the scan has been masked per the project's redaction
+# policy (see ../EXCLUDED.md).
+
+$ sudo wash -i <mon-iface>
+
+BSSID               Ch  dBm  WPS  Lck  Vendor    ESSID
+--------------------------------------------------------------------------------
+40:AE:30:93:56:6C   10  -21  2.0  No   RalinkTe  TP-Link_566C     <-- author's AP (OEM)
+[  N neighboring networks masked — redacted  ]
+
+# Observation: the OEM AP advertises WPS 2.0 (not locked at scan time); a subsequent
+# reaver run hit AP rate-limiting/lockout after a few PIN attempts (see reaver-oem.txt).
+# The OpenWrt build (wpad-basic) advertises no WPS at all.

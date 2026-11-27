@@ -1,0 +1,745 @@
+[[0;34m+[0m] [0;36m[1mFirmware and testing details[0m
+[1m=================================================================[0m
+The firmware details module is responsible for providing details about the firmware and testing information. It detects the number of files and directories present in the firmware, offers insights into release/version information and generates a filesystem tree to visualize the directory structure.
+
+[[0;33m*[0m] [0;33m361[0m files and [0;33m51[0m directories detected.
+
+
+[0;34m==>[0m [0;36mRelease/Version information[0m
+-----------------------------------------------------------------
+[[0;31m-[0m] No release/version information of target found
+
+
+[0;34m==>[0m [0;36mFilesystem information[0m
+-----------------------------------------------------------------
+[drwxr-xr-x        4096]  /logs/firmware
+└── [drwxr-xr-x        4096]  binwalk_extracted
+    ├── [lrwxrwxrwx           9]  firmware -> /firmware
+    ├── [drwxr-xr-x        4096]  firmware.extracted
+    │   ├── [drwxr-xr-x        4096]  100000
+    │   │   └── [drwxrwxr-x        4096]  squashfs-root
+    │   │       ├── [drwxrwxr-x        4096]  bin
+    │   │       │   ├── [lrwxrwxrwx           7]  ash -> busybox
+    │   │       │   ├── [-rwxr-xr-x      262104]  busybox
+    │   │       │   ├── [-rw-r--r--      235992]  busybox_0_elf.raw
+    │   │       │   ├── [-rw-r--r--         509]  busybox_235992_copyright.raw
+    │   │       │   ├── [-rw-r--r--       25603]  busybox_236501_unknown.raw
+    │   │       │   ├── [lrwxrwxrwx           7]  cat -> busybox
+    │   │       │   ├── [lrwxrwxrwx           7]  chmod -> busybox
+    │   │       │   ├── [lrwxrwxrwx           7]  cp -> busybox
+    │   │       │   ├── [lrwxrwxrwx           7]  date -> busybox
+    │   │       │   ├── [lrwxrwxrwx           7]  df -> busybox
+    │   │       │   ├── [lrwxrwxrwx           7]  echo -> busybox
+    │   │       │   ├── [lrwxrwxrwx           7]  kill -> busybox
+    │   │       │   ├── [lrwxrwxrwx           7]  login -> busybox
+    │   │       │   ├── [lrwxrwxrwx           7]  ls -> busybox
+    │   │       │   ├── [lrwxrwxrwx           7]  mkdir -> busybox
+    │   │       │   ├── [lrwxrwxrwx           7]  mount -> busybox
+    │   │       │   ├── [lrwxrwxrwx           7]  netstat -> busybox
+    │   │       │   ├── [lrwxrwxrwx           7]  pidof -> busybox
+    │   │       │   ├── [lrwxrwxrwx           7]  ping -> busybox
+    │   │       │   ├── [lrwxrwxrwx           7]  ping6 -> busybox
+    │   │       │   ├── [lrwxrwxrwx           7]  ps -> busybox
+    │   │       │   ├── [lrwxrwxrwx           7]  rm -> busybox
+    │   │       │   ├── [lrwxrwxrwx           7]  sh -> busybox
+    │   │       │   ├── [lrwxrwxrwx           7]  sleep -> busybox
+    │   │       │   └── [lrwxrwxrwx           7]  umount -> busybox
+    │   │       ├── [drwxrwxr-x        4096]  dev
+    │   │       │   ├── [crw-rw-r--           0]  AclDsp
+    │   │       │   ├── [crw-rw-r--           0]  FxsDrv
+    │   │       │   ├── [crw-rw-r--           0]  ac0
+    │   │       │   ├── [crw-rw-r--           0]  acl0
+    │   │       │   ├── [crw-rw-r--           0]  adsl0
+    │   │       │   ├── [brw-rw-r--           0]  caldata
+    │   │       │   ├── [crw-rw-r--           0]  console
+    │   │       │   ├── [crw-rw-r--           0]  dk0
+    │   │       │   ├── [crw-rw-r--           0]  flash0
+    │   │       │   ├── [crw-rw-r--           0]  hwnat0
+    │   │       │   ├── [crw-rw-r--           0]  led
+    │   │       │   ├── [brw-rw-r--           0]  mtd
+    │   │       │   ├── [crw-rw-r--           0]  mtd0
+    │   │       │   ├── [crw-rw-r--           0]  mtd1
+    │   │       │   ├── [crw-rw-r--           0]  mtd2
+    │   │       │   ├── [crw-rw-r--           0]  mtd3
+    │   │       │   ├── [crw-rw-r--           0]  mtd4
+    │   │       │   ├── [crw-rw-r--           0]  mtd5
+    │   │       │   ├── [crw-rw-r--           0]  mtd6
+    │   │       │   ├── [brw-rw-r--           0]  mtdblock0
+    │   │       │   ├── [brw-rw-r--           0]  mtdblock1
+    │   │       │   ├── [brw-rw-r--           0]  mtdblock2
+    │   │       │   ├── [brw-rw-r--           0]  mtdblock3
+    │   │       │   ├── [brw-rw-r--           0]  mtdblock4
+    │   │       │   ├── [brw-rw-r--           0]  mtdblock5
+    │   │       │   ├── [brw-rw-r--           0]  mtdblock6
+    │   │       │   ├── [crw-rw-r--           0]  mtr0
+    │   │       │   ├── [drwxrwxr-x        4096]  net
+    │   │       │   │   └── [crw-rw-r--           0]  tun
+    │   │       │   ├── [crw-rw-r--           0]  null
+    │   │       │   ├── [crw-rw-r--           0]  pmap
+    │   │       │   ├── [crw-rw-r--           0]  ppp
+    │   │       │   ├── [crw-rw-r--           0]  ptmx
+    │   │       │   ├── [drwxrwxr-x        4096]  pts
+    │   │       │   ├── [crw-rw-r--           0]  ptyp0
+    │   │       │   ├── [crw-rw-r--           0]  ptyp1
+    │   │       │   ├── [crw-rw-r--           0]  ptyp2
+    │   │       │   ├── [crw-rw-r--           0]  qostype
+    │   │       │   ├── [crw-rw-r--           0]  random
+    │   │       │   ├── [crw-rw-r--           0]  rdm0
+    │   │       │   ├── [brw-rw-r--           0]  sda
+    │   │       │   ├── [brw-rw-r--           0]  sda1
+    │   │       │   ├── [brw-rw-r--           0]  sda2
+    │   │       │   ├── [brw-rw-r--           0]  sdb
+    │   │       │   ├── [brw-rw-r--           0]  sdb1
+    │   │       │   ├── [brw-rw-r--           0]  sdb2
+    │   │       │   ├── [drwxrwxr-x        4096]  shm
+    │   │       │   ├── [crw-rw-r--           0]  slic
+    │   │       │   ├── [crw-rw-r--           0]  tty
+    │   │       │   ├── [crw-rw-r--           0]  tty0
+    │   │       │   ├── [crw-rw-r--           0]  ttyACM0
+    │   │       │   ├── [crw-rw-r--           0]  ttyACM1
+    │   │       │   ├── [crw-rw-r--           0]  ttyACM10
+    │   │       │   ├── [crw-rw-r--           0]  ttyACM11
+    │   │       │   ├── [crw-rw-r--           0]  ttyACM12
+    │   │       │   ├── [crw-rw-r--           0]  ttyACM13
+    │   │       │   ├── [crw-rw-r--           0]  ttyACM14
+    │   │       │   ├── [crw-rw-r--           0]  ttyACM15
+    │   │       │   ├── [crw-rw-r--           0]  ttyACM2
+    │   │       │   ├── [crw-rw-r--           0]  ttyACM3
+    │   │       │   ├── [crw-rw-r--           0]  ttyACM4
+    │   │       │   ├── [crw-rw-r--           0]  ttyACM5
+    │   │       │   ├── [crw-rw-r--           0]  ttyACM6
+    │   │       │   ├── [crw-rw-r--           0]  ttyACM7
+    │   │       │   ├── [crw-rw-r--           0]  ttyACM8
+    │   │       │   ├── [crw-rw-r--           0]  ttyACM9
+    │   │       │   ├── [crw-rw-r--           0]  ttyS0
+    │   │       │   ├── [crw-rw-r--           0]  ttyS1
+    │   │       │   ├── [crw-rw-r--           0]  ttyUSB0
+    │   │       │   ├── [crw-rw-r--           0]  ttyUSB1
+    │   │       │   ├── [crw-rw-r--           0]  ttyUSB10
+    │   │       │   ├── [crw-rw-r--           0]  ttyUSB11
+    │   │       │   ├── [crw-rw-r--           0]  ttyUSB12
+    │   │       │   ├── [crw-rw-r--           0]  ttyUSB13
+    │   │       │   ├── [crw-rw-r--           0]  ttyUSB14
+    │   │       │   ├── [crw-rw-r--           0]  ttyUSB15
+    │   │       │   ├── [crw-rw-r--           0]  ttyUSB2
+    │   │       │   ├── [crw-rw-r--           0]  ttyUSB3
+    │   │       │   ├── [crw-rw-r--           0]  ttyUSB4
+    │   │       │   ├── [crw-rw-r--           0]  ttyUSB5
+    │   │       │   ├── [crw-rw-r--           0]  ttyUSB6
+    │   │       │   ├── [crw-rw-r--           0]  ttyUSB7
+    │   │       │   ├── [crw-rw-r--           0]  ttyUSB8
+    │   │       │   ├── [crw-rw-r--           0]  ttyUSB9
+    │   │       │   ├── [crw-rw-r--           0]  ttyp0
+    │   │       │   ├── [crw-rw-r--           0]  ttyp1
+    │   │       │   ├── [crw-rw-r--           0]  ttyp2
+    │   │       │   ├── [crw-rw-r--           0]  urandom
+    │   │       │   ├── [crw-rw-r--           0]  vdsp
+    │   │       │   ├── [crw-rw-r--           0]  voip
+    │   │       │   ├── [crw-rw-r--           0]  watchdog
+    │   │       │   └── [crw-rw-r--           0]  zero
+    │   │       ├── [drwxrwxr-x        4096]  etc
+    │   │       │   ├── [-rw-rw-r--         512]  MT7628_AP_2T2R-4L_V15.BIN
+    │   │       │   ├── [-rw-rw-r--         512]  MT7628_EEPROM_20140317.bin
+    │   │       │   ├── [-rw-rw-r--        1949]  RT2860AP.dat
+    │   │       │   ├── [-rwxrwxr-x        1929]  SingleSKU_FCC.dat
+    │   │       │   ├── [lrwxrwxrwx          11]  TZ -> /var/tmp/TZ
+    │   │       │   ├── [-rw-rw-r--       88832]  default_config.xml
+    │   │       │   ├── [-rwxrwxr-x          95]  fstab
+    │   │       │   ├── [-rwxrwxr-x         877]  group
+    │   │       │   ├── [drwxrwxr-x        4096]  init.d
+    │   │       │   │   └── [-rwxrwxr-x        2142]  rcS
+    │   │       │   ├── [-rw-rw-r--          49]  inittab
+    │   │       │   ├── [-rwxrwxr-x         284]  iptables-stop
+    │   │       │   ├── [lrwxrwxrwx          11]  passwd -> /var/passwd
+    │   │       │   ├── [-rw-rw-r--         132]  passwd.bak
+    │   │       │   ├── [drwxrwxr-x        4096]  ppp
+    │   │       │   ├── [-rw-rw-r--      125456]  reduced_data_model.xml
+    │   │       │   ├── [lrwxrwxrwx          20]  resolv.conf -> /var/tmp/resolv.conf
+    │   │       │   ├── [drwxrwxr-x        4096]  samba
+    │   │       │   └── [-rwxrwxr-x       19935]  services
+    │   │       ├── [drwxrwxr-x        4096]  lib
+    │   │       │   ├── [-rwxr-xr-x       26896]  ld-uClibc-0.9.33.2.so
+    │   │       │   ├── [-rw-r--r--       26896]  ld-uClibc-0.9.33.2.so_0_elf.raw
+    │   │       │   ├── [lrwxrwxrwx          21]  ld-uClibc.so.0 -> ld-uClibc-0.9.33.2.so
+    │   │       │   ├── [lrwxrwxrwx          21]  libc.so.0 -> libuClibc-0.9.33.2.so
+    │   │       │   ├── [-rwxrwxr-x      914644]  libcmm.so
+    │   │       │   ├── [-rw-r--r--      914644]  libcmm.so_0_elf.raw
+    │   │       │   ├── [-rwxr-xr-x       11108]  libcrypt-0.9.33.2.so
+    │   │       │   ├── [-rw-r--r--       11108]  libcrypt-0.9.33.2.so_0_elf.raw
+    │   │       │   ├── [-rw-r--r--          16]  libcrypt-0.9.33.2.so_9456_md5.raw
+    │   │       │   ├── [-rw-r--r--        1636]  libcrypt-0.9.33.2.so_9472_unknown.raw
+    │   │       │   ├── [lrwxrwxrwx          20]  libcrypt.so.0 -> libcrypt-0.9.33.2.so
+    │   │       │   ├── [-rwxrwxr-x       50744]  libcutil.so
+    │   │       │   ├── [-rw-r--r--       42097]  libcutil.so_0_elf.raw
+    │   │       │   ├── [-rw-r--r--          15]  libcutil.so_42097_pkcs_der_hash.raw
+    │   │       │   ├── [-rw-r--r--        8632]  libcutil.so_42112_unknown.raw
+    │   │       │   ├── [-rwxr-xr-x        9676]  libdl-0.9.33.2.so
+    │   │       │   ├── [-rw-r--r--        9676]  libdl-0.9.33.2.so_0_elf.raw
+    │   │       │   ├── [lrwxrwxrwx          17]  libdl.so.0 -> libdl-0.9.33.2.so
+    │   │       │   ├── [-rwxrwxr-x      412416]  libgdpr.so
+    │   │       │   ├── [-rw-r--r--      412416]  libgdpr.so_0_elf.raw
+    │   │       │   ├── [-rw-r--r--       98456]  libgdpr.so_313960_aes_sbox.raw
+    │   │       │   ├── [-rw-r--r--          16]  libgdpr.so_337116_sha256.raw
+    │   │       │   ├── [-rw-r--r--       75284]  libgdpr.so_337132_unknown.raw
+    │   │       │   ├── [-rwxrwxr-x       37596]  libiw.so.29
+    │   │       │   ├── [-rw-r--r--       37596]  libiw.so.29_0_elf.raw
+    │   │       │   ├── [-rwxrwxr-x       92860]  libixml.so
+    │   │       │   ├── [-rw-r--r--       92860]  libixml.so_0_elf.raw
+    │   │       │   ├── [-rwxr-xr-x       97660]  libm-0.9.33.2.so
+    │   │       │   ├── [-rw-r--r--       97660]  libm-0.9.33.2.so_0_elf.raw
+    │   │       │   ├── [lrwxrwxrwx          16]  libm.so.0 -> libm-0.9.33.2.so
+    │   │       │   ├── [-rwxr-xr-x        1680]  libnsl-0.9.33.2.so
+    │   │       │   ├── [-rw-r--r--        1680]  libnsl-0.9.33.2.so_0_elf.raw
+    │   │       │   ├── [lrwxrwxrwx          18]  libnsl.so.0 -> libnsl-0.9.33.2.so
+    │   │       │   ├── [-rwxrwxr-x       29884]  libos.so
+    │   │       │   ├── [-rw-r--r--       29884]  libos.so_0_elf.raw
+    │   │       │   ├── [-rwxr-xr-x       75352]  libpthread-0.9.33.2.so
+    │   │       │   ├── [-rw-r--r--       75352]  libpthread-0.9.33.2.so_0_elf.raw
+    │   │       │   ├── [lrwxrwxrwx          22]  libpthread.so.0 -> libpthread-0.9.33.2.so
+    │   │       │   ├── [-rwxr-xr-x        1684]  libresolv-0.9.33.2.so
+    │   │       │   ├── [-rw-r--r--        1684]  libresolv-0.9.33.2.so_0_elf.raw
+    │   │       │   ├── [lrwxrwxrwx          21]  libresolv.so.0 -> libresolv-0.9.33.2.so
+    │   │       │   ├── [-rwxr-xr-x        5280]  librt-0.9.33.2.so
+    │   │       │   ├── [-rw-r--r--        5280]  librt-0.9.33.2.so_0_elf.raw
+    │   │       │   ├── [lrwxrwxrwx          17]  librt.so.0 -> librt-0.9.33.2.so
+    │   │       │   ├── [-rwxrwxr-x       45284]  libthreadutil.so
+    │   │       │   ├── [-rw-r--r--       45284]  libthreadutil.so_0_elf.raw
+    │   │       │   ├── [-rwxr-xr-x      447280]  libuClibc-0.9.33.2.so
+    │   │       │   ├── [-rw-r--r--      447280]  libuClibc-0.9.33.2.so_0_elf.raw
+    │   │       │   ├── [-rwxrwxr-x      285760]  libupnp.so
+    │   │       │   ├── [-rw-r--r--      285760]  libupnp.so_0_elf.raw
+    │   │       │   ├── [-rwxr-xr-x        4988]  libutil-0.9.33.2.so
+    │   │       │   ├── [-rw-r--r--        4988]  libutil-0.9.33.2.so_0_elf.raw
+    │   │       │   ├── [lrwxrwxrwx          19]  libutil.so.0 -> libutil-0.9.33.2.so
+    │   │       │   ├── [-rwxrwxr-x       16204]  libxml.so
+    │   │       │   ├── [-rw-r--r--       16204]  libxml.so_0_elf.raw
+    │   │       │   └── [drwxrwxr-x        4096]  modules
+    │   │       │       ├── [-rw-rw-r--       10016]  afc.ko
+    │   │       │       ├── [-rw-r--r--       10016]  afc.ko_0_elf.raw
+    │   │       │       ├── [-rw-rw-r--       11248]  ipt_STAT.ko
+    │   │       │       ├── [-rw-r--r--       11248]  ipt_STAT.ko_0_elf.raw
+    │   │       │       ├── [drwxrwxr-x        4096]  kmdir
+    │   │       │       │   └── [drwxrwxr-x        4096]  kernel
+    │   │       │       │       ├── [drwxrwxr-x        4096]  drivers
+    │   │       │       │       │   └── [drwxrwxr-x        4096]  net
+    │   │       │       │       │       ├── [drwxrwxr-x        4096]  raeth
+    │   │       │       │       │       │   ├── [-rw-rw-r--       50128]  raeth.ko
+    │   │       │       │       │       │   └── [-rw-r--r--       50128]  raeth.ko_0_elf.raw
+    │   │       │       │       │       ├── [drwxrwxr-x        4096]  rt_rdm
+    │   │       │       │       │       │   ├── [-rw-rw-r--        7108]  rt_rdm.ko
+    │   │       │       │       │       │   └── [-rw-r--r--        7108]  rt_rdm.ko_0_elf.raw
+    │   │       │       │       │       └── [drwxrwxr-x        4096]  wireless
+    │   │       │       │       │           └── [drwxrwxr-x        4096]  mt_wifi_ap
+    │   │       │       │       │               ├── [-rw-rw-r--     1964636]  mt_wifi.ko
+    │   │       │       │       │               ├── [-rw-r--r--     1964636]  mt_wifi.ko_0_elf.raw
+    │   │       │       │       │               ├── [-rw-r--r--          16]  mt_wifi.ko_1001200_crc32.raw
+    │   │       │       │       │               ├── [-rw-r--r--        3152]  mt_wifi.ko_1001216_unknown.raw
+    │   │       │       │       │               ├── [-rw-r--r--      960268]  mt_wifi.ko_1004368_aes_sbox.raw
+    │   │       │       │       │               ├── [-rw-r--r--          16]  mt_wifi.ko_949172_sha256.raw
+    │   │       │       │       │               ├── [-rw-r--r--        1000]  mt_wifi.ko_949188_unknown.raw
+    │   │       │       │       │               ├── [-rw-r--r--     1014448]  mt_wifi.ko_950188_aes_sbox.raw
+    │   │       │       │       │               ├── [-rw-r--r--     1014192]  mt_wifi.ko_950444_aes_acceleration_table.raw
+    │   │       │       │       │               ├── [-rw-r--r--     1013936]  mt_wifi.ko_950700_aes_acceleration_table.raw
+    │   │       │       │       │               ├── [-rw-r--r--     1013680]  mt_wifi.ko_950956_aes_sbox.raw
+    │   │       │       │       │               ├── [-rw-r--r--     1013424]  mt_wifi.ko_951212_aes_acceleration_table.raw
+    │   │       │       │       │               ├── [-rw-r--r--     1013168]  mt_wifi.ko_951468_aes_acceleration_table.raw
+    │   │       │       │       │               ├── [-rw-r--r--     1012912]  mt_wifi.ko_951724_aes_acceleration_table.raw
+    │   │       │       │       │               ├── [-rw-r--r--     1012656]  mt_wifi.ko_951980_aes_acceleration_table.raw
+    │   │       │       │       │               └── [-rw-r--r--     1011948]  mt_wifi.ko_952688_aes_rcon.raw
+    │   │       │       │       └── [drwxrwxr-x        4096]  net
+    │   │       │       │           ├── [drwxrwxr-x        4096]  ipv4
+    │   │       │       │           │   └── [drwxrwxr-x        4096]  netfilter
+    │   │       │       │           │       ├── [-rw-rw-r--        4240]  nf_nat_ftp.ko
+    │   │       │       │           │       ├── [-rw-r--r--        4240]  nf_nat_ftp.ko_0_elf.raw
+    │   │       │       │           │       ├── [-rw-rw-r--       11816]  nf_nat_h323.ko
+    │   │       │       │           │       ├── [-rw-r--r--       11816]  nf_nat_h323.ko_0_elf.raw
+    │   │       │       │           │       ├── [-rw-rw-r--        4916]  nf_nat_pptp.ko
+    │   │       │       │           │       ├── [-rw-r--r--        4916]  nf_nat_pptp.ko_0_elf.raw
+    │   │       │       │           │       ├── [-rw-rw-r--        3788]  nf_nat_proto_gre.ko
+    │   │       │       │           │       ├── [-rw-r--r--        3788]  nf_nat_proto_gre.ko_0_elf.raw
+    │   │       │       │           │       ├── [-rw-rw-r--        9584]  nf_nat_rtsp.ko
+    │   │       │       │           │       ├── [-rw-r--r--        9584]  nf_nat_rtsp.ko_0_elf.raw
+    │   │       │       │           │       ├── [-rw-rw-r--       12904]  nf_nat_sip.ko
+    │   │       │       │           │       ├── [-rw-r--r--       12904]  nf_nat_sip.ko_0_elf.raw
+    │   │       │       │           │       ├── [-rw-rw-r--        2684]  nf_nat_tftp.ko
+    │   │       │       │           │       └── [-rw-r--r--        2684]  nf_nat_tftp.ko_0_elf.raw
+    │   │       │       │           ├── [drwxrwxr-x        4096]  l2tp
+    │   │       │       │           ├── [drwxrwxr-x        4096]  netfilter
+    │   │       │       │           │   ├── [-rw-rw-r--        9124]  nf_conntrack_ftp.ko
+    │   │       │       │           │   ├── [-rw-r--r--        9124]  nf_conntrack_ftp.ko_0_elf.raw
+    │   │       │       │           │   ├── [-rw-rw-r--       47432]  nf_conntrack_h323.ko
+    │   │       │       │           │   ├── [-rw-r--r--       47432]  nf_conntrack_h323.ko_0_elf.raw
+    │   │       │       │           │   ├── [-rw-rw-r--        9304]  nf_conntrack_pptp.ko
+    │   │       │       │           │   ├── [-rw-r--r--        9304]  nf_conntrack_pptp.ko_0_elf.raw
+    │   │       │       │           │   ├── [-rw-rw-r--        8608]  nf_conntrack_proto_gre.ko
+    │   │       │       │           │   ├── [-rw-r--r--        8608]  nf_conntrack_proto_gre.ko_0_elf.raw
+    │   │       │       │           │   ├── [-rw-rw-r--       16116]  nf_conntrack_rtsp.ko
+    │   │       │       │           │   ├── [-rw-r--r--       16116]  nf_conntrack_rtsp.ko_0_elf.raw
+    │   │       │       │           │   ├── [-rw-rw-r--       34424]  nf_conntrack_sip.ko
+    │   │       │       │           │   ├── [-rw-r--r--       34424]  nf_conntrack_sip.ko_0_elf.raw
+    │   │       │       │           │   ├── [-rw-rw-r--        5220]  nf_conntrack_tftp.ko
+    │   │       │       │           │   └── [-rw-r--r--        5220]  nf_conntrack_tftp.ko_0_elf.raw
+    │   │       │       │           └── [drwxrwxr-x        4096]  shortcut-fe
+    │   │       │       │               ├── [-rw-rw-r--       17392]  shortcut-fe-cm.ko
+    │   │       │       │               ├── [-rw-r--r--       17392]  shortcut-fe-cm.ko_0_elf.raw
+    │   │       │       │               ├── [-rw-rw-r--       30896]  shortcut-fe.ko
+    │   │       │       │               └── [-rw-r--r--       30896]  shortcut-fe.ko_0_elf.raw
+    │   │       │       ├── [-rw-rw-r--       31500]  l2tp_ppp.ko
+    │   │       │       ├── [-rw-r--r--       31500]  l2tp_ppp.ko_0_elf.raw
+    │   │       │       ├── [-rw-rw-r--       27636]  pppol2tp.ko
+    │   │       │       ├── [-rw-r--r--       27636]  pppol2tp.ko_0_elf.raw
+    │   │       │       ├── [-rw-rw-r--       17020]  pptp.ko
+    │   │       │       ├── [-rw-r--r--       17020]  pptp.ko_0_elf.raw
+    │   │       │       ├── [-rw-rw-r--       16880]  tp_domain.ko
+    │   │       │       └── [-rw-r--r--       16880]  tp_domain.ko_0_elf.raw
+    │   │       ├── [lrwxrwxrwx          11]  linuxrc -> bin/busybox
+    │   │       ├── [drwxrwxr-x        4096]  mnt
+    │   │       ├── [drwxrwxr-x        4096]  proc
+    │   │       ├── [drwxrwxr-x        4096]  sbin
+    │   │       │   ├── [-rwxrwxr-x         981]  config-mii.sh
+    │   │       │   ├── [lrwxrwxrwx          14]  getty -> ../bin/busybox
+    │   │       │   ├── [lrwxrwxrwx          14]  halt -> ../bin/busybox
+    │   │       │   ├── [lrwxrwxrwx          14]  ifconfig -> ../bin/busybox
+    │   │       │   ├── [lrwxrwxrwx          14]  init -> ../bin/busybox
+    │   │       │   ├── [lrwxrwxrwx          14]  insmod -> ../bin/busybox
+    │   │       │   ├── [lrwxrwxrwx          14]  lsmod -> ../bin/busybox
+    │   │       │   ├── [-rwxrwxr-x        5716]  mii_mgr
+    │   │       │   ├── [-rw-r--r--        5716]  mii_mgr_0_elf.raw
+    │   │       │   ├── [-rwxrwxr-x        5444]  mii_mgr_cl45
+    │   │       │   ├── [-rw-r--r--        5444]  mii_mgr_cl45_0_elf.raw
+    │   │       │   ├── [lrwxrwxrwx          14]  poweroff -> ../bin/busybox
+    │   │       │   ├── [lrwxrwxrwx          14]  reboot -> ../bin/busybox
+    │   │       │   ├── [lrwxrwxrwx          14]  rmmod -> ../bin/busybox
+    │   │       │   ├── [lrwxrwxrwx          14]  route -> ../bin/busybox
+    │   │       │   ├── [-rwxrwxr-x       14972]  switch
+    │   │       │   ├── [-rw-r--r--       14972]  switch_0_elf.raw
+    │   │       │   └── [lrwxrwxrwx          14]  vconfig -> ../bin/busybox
+    │   │       ├── [drwxrwxr-x        4096]  sys
+    │   │       ├── [drwxrwxr-x        4096]  usr
+    │   │       │   ├── [drwxrwxr-x        4096]  bin
+    │   │       │   │   ├── [-rwxrwxr-x        4844]  afcd
+    │   │       │   │   ├── [-rw-r--r--        4844]  afcd_0_elf.raw
+    │   │       │   │   ├── [lrwxrwxrwx          17]  arping -> ../../bin/busybox
+    │   │       │   │   ├── [-rwxrwxr-x       14792]  ated_tp
+    │   │       │   │   ├── [-rw-r--r--       14792]  ated_tp_0_elf.raw
+    │   │       │   │   ├── [-rwxrwxr-x       14256]  cmxdns
+    │   │       │   │   ├── [-rw-r--r--       14256]  cmxdns_0_elf.raw
+    │   │       │   │   ├── [-rwxrwxr-x       90796]  cos
+    │   │       │   │   ├── [-rw-r--r--       90796]  cos_0_elf.raw
+    │   │       │   │   ├── [-rwxrwxr-x       36544]  dhcpc
+    │   │       │   │   ├── [-rw-r--r--       36544]  dhcpc_0_elf.raw
+    │   │       │   │   ├── [-rwxrwxr-x       45556]  dhcpd
+    │   │       │   │   ├── [-rw-r--r--       45556]  dhcpd_0_elf.raw
+    │   │       │   │   ├── [-rwxrwxr-x        6064]  dnsProxy
+    │   │       │   │   ├── [-rw-r--r--        6064]  dnsProxy_0_elf.raw
+    │   │       │   │   ├── [lrwxrwxrwx          13]  dropbear -> dropbearmulti
+    │   │       │   │   ├── [lrwxrwxrwx          13]  dropbearkey -> dropbearmulti
+    │   │       │   │   ├── [-rwxrwxr-x      280920]  dropbearmulti
+    │   │       │   │   ├── [-rw-r--r--      198001]  dropbearmulti_0_elf.raw
+    │   │       │   │   ├── [-rw-r--r--          15]  dropbearmulti_198001_pkcs_der_hash.raw
+    │   │       │   │   ├── [-rw-r--r--        7059]  dropbearmulti_198016_unknown.raw
+    │   │       │   │   ├── [-rw-r--r--       75845]  dropbearmulti_205075_aes_rcon.raw
+    │   │       │   │   ├── [-rwxrwxr-x       14268]  dyndns
+    │   │       │   │   ├── [-rw-r--r--       14268]  dyndns_0_elf.raw
+    │   │       │   │   ├── [-rwxrwxr-x      208468]  ebtables
+    │   │       │   │   ├── [-rw-r--r--      208468]  ebtables_0_elf.raw
+    │   │       │   │   ├── [lrwxrwxrwx          17]  free -> ../../bin/busybox
+    │   │       │   │   ├── [-rwxrwxr-x      119436]  httpd
+    │   │       │   │   ├── [-rw-r--r--      119436]  httpd_0_elf.raw
+    │   │       │   │   ├── [-rwxrwxr-x       27824]  igmpd
+    │   │       │   │   ├── [-rw-r--r--       27824]  igmpd_0_elf.raw
+    │   │       │   │   ├── [-rwxrwxr-x      270456]  ip
+    │   │       │   │   ├── [lrwxrwxrwx          13]  ip6tables -> xtables-multi
+    │   │       │   │   ├── [-rw-r--r--      270456]  ip_0_elf.raw
+    │   │       │   │   ├── [lrwxrwxrwx          17]  ipcrm -> ../../bin/busybox
+    │   │       │   │   ├── [lrwxrwxrwx          17]  ipcs -> ../../bin/busybox
+    │   │       │   │   ├── [-rwxrwxr-x       56804]  ipping
+    │   │       │   │   ├── [-rw-r--r--       56804]  ipping_0_elf.raw
+    │   │       │   │   ├── [lrwxrwxrwx          13]  iptables -> xtables-multi
+    │   │       │   │   ├── [-rwxrwxr-x       23504]  iwconfig
+    │   │       │   │   ├── [-rw-r--r--       23504]  iwconfig_0_elf.raw
+    │   │       │   │   ├── [-rwxrwxr-x       10276]  iwpriv
+    │   │       │   │   ├── [-rw-r--r--       10276]  iwpriv_0_elf.raw
+    │   │       │   │   ├── [lrwxrwxrwx          17]  killall -> ../../bin/busybox
+    │   │       │   │   ├── [-rwxrwxr-x       14252]  noipdns
+    │   │       │   │   ├── [-rw-r--r--       14252]  noipdns_0_elf.raw
+    │   │       │   │   ├── [-rwxrwxr-x       10352]  ntpc
+    │   │       │   │   ├── [-rw-r--r--       10352]  ntpc_0_elf.raw
+    │   │       │   │   ├── [-rwxrwxr-x        7996]  pwdog
+    │   │       │   │   ├── [-rw-r--r--        7996]  pwdog_0_elf.raw
+    │   │       │   │   ├── [-rwxrwxr-x       73608]  rt2860apd
+    │   │       │   │   ├── [-rw-r--r--       73608]  rt2860apd_0_elf.raw
+    │   │       │   │   ├── [-rw-r--r--          16]  rt2860apd_63008_md5.raw
+    │   │       │   │   ├── [-rw-r--r--       10584]  rt2860apd_63024_unknown.raw
+    │   │       │   │   ├── [lrwxrwxrwx          13]  scp -> dropbearmulti
+    │   │       │   │   ├── [lrwxrwxrwx          17]  taskset -> ../../bin/busybox
+    │   │       │   │   ├── [-rwxrwxr-x      129000]  tc
+    │   │       │   │   ├── [-rw-r--r--      129000]  tc_0_elf.raw
+    │   │       │   │   ├── [-rwxrwxr-x       48920]  tddp
+    │   │       │   │   ├── [-rw-r--r--       48920]  tddp_0_elf.raw
+    │   │       │   │   ├── [-rwxrwxr-x       84596]  tdpd
+    │   │       │   │   ├── [-rw-r--r--       84596]  tdpd_0_elf.raw
+    │   │       │   │   ├── [-rw-r--r--          16]  tdpd_70112_crc32.raw
+    │   │       │   │   ├── [-rw-r--r--       14468]  tdpd_70128_unknown.raw
+    │   │       │   │   ├── [lrwxrwxrwx          17]  tftp -> ../../bin/busybox
+    │   │       │   │   ├── [-rwxrwxr-x      137208]  tmpd
+    │   │       │   │   ├── [-rw-r--r--      137208]  tmpd_0_elf.raw
+    │   │       │   │   ├── [-rw-r--r--          16]  tmpd_118000_crc32.raw
+    │   │       │   │   ├── [-rw-r--r--       19192]  tmpd_118016_unknown.raw
+    │   │       │   │   ├── [lrwxrwxrwx          17]  top -> ../../bin/busybox
+    │   │       │   │   ├── [-rwxrwxr-x       79968]  traceroute
+    │   │       │   │   ├── [-rw-r--r--       73864]  traceroute_0_elf.raw
+    │   │       │   │   ├── [-rw-r--r--          50]  traceroute_73864_copyright.raw
+    │   │       │   │   ├── [-rw-r--r--        6054]  traceroute_73914_unknown.raw
+    │   │       │   │   ├── [-rwxrwxr-x       97024]  upnpd
+    │   │       │   │   ├── [-rw-r--r--       97024]  upnpd_0_elf.raw
+    │   │       │   │   ├── [-rwxrwxr-x       10028]  wanType
+    │   │       │   │   ├── [-rw-r--r--       10028]  wanType_0_elf.raw
+    │   │       │   │   ├── [-rwxrwxr-x        8764]  wlNetlinkTool
+    │   │       │   │   ├── [-rw-r--r--        8764]  wlNetlinkTool_0_elf.raw
+    │   │       │   │   ├── [-rwxrwxr-x      261828]  wscd
+    │   │       │   │   ├── [-rw-r--r--      261828]  wscd_0_elf.raw
+    │   │       │   │   ├── [-rwxrwxr-x      473768]  xtables-multi
+    │   │       │   │   └── [-rw-r--r--      473768]  xtables-multi_0_elf.raw
+    │   │       │   └── [drwxrwxr-x        4096]  sbin
+    │   │       │       ├── [lrwxrwxrwx          17]  brctl -> ../../bin/busybox
+    │   │       │       ├── [-rwxrwxr-x      180856]  dhcp6c
+    │   │       │       ├── [-rw-r--r--      180856]  dhcp6c_0_elf.raw
+    │   │       │       ├── [-rwxrwxr-x      166132]  dhcp6s
+    │   │       │       ├── [-rw-r--r--      166132]  dhcp6s_0_elf.raw
+    │   │       │       ├── [-rwxrwxr-x      365276]  pppd
+    │   │       │       ├── [-rw-r--r--      365276]  pppd_0_elf.raw
+    │   │       │       ├── [-rwxrwxr-x      100548]  radvd
+    │   │       │       ├── [-rw-r--r--      100548]  radvd_0_elf.raw
+    │   │       │       ├── [-rwxrwxr-x      133324]  xl2tpd
+    │   │       │       ├── [-rw-r--r--      103905]  xl2tpd_0_elf.raw
+    │   │       │       ├── [-rw-r--r--          33]  xl2tpd_103905_copyright.raw
+    │   │       │       └── [-rw-r--r--       29386]  xl2tpd_103938_unknown.raw
+    │   │       ├── [drwxrwxr-x        4096]  var
+    │   │       └── [drwxrwxr-x        4096]  web
+    │   │           ├── [-rw-rw-r--        1278]  MenuRpm.htm
+    │   │           ├── [drwxrwxr-x        4096]  css
+    │   │           │   ├── [-rwxrwxr-x         785]  css_help.css
+    │   │           │   ├── [-rwxrwxr-x        7326]  main.css
+    │   │           │   ├── [-rwxrwxr-x        2085]  menu.css
+    │   │           │   ├── [-rw-rw-r--        1646]  qr.css
+    │   │           │   └── [-rwxrwxr-x         697]  top.css
+    │   │           ├── [-rw-rw-r--        9520]  domain-redirect.htm
+    │   │           ├── [drwxrwxr-x        4096]  frame
+    │   │           │   ├── [-rw-rw-r--       24076]  login.htm
+    │   │           │   ├── [-rw-r--r--        1496]  login.htm_0_unknown.raw
+    │   │           │   ├── [-rw-r--r--       22580]  login.htm_1496_copyright.raw
+    │   │           │   ├── [-rw-rw-r--       14254]  menu.htm
+    │   │           │   └── [-rwxrwxr-x        2227]  top.htm
+    │   │           ├── [drwxrwxr-x        4096]  help
+    │   │           │   ├── [-rwxrwxr-x        1915]  AccessCtrlAccessRulesAdvHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        5815]  AccessCtrlAccessRulesHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2088]  AccessCtrlAccessTargetsAdvHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2773]  AccessCtrlAccessTargetsHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1682]  AccessCtrlHostsListsAdvHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2749]  AccessCtrlHostsListsHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1330]  AccessCtrlTimeSchedAdvHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2660]  AccessCtrlTimeSchedHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1370]  AssignedIpAddrListHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1442]  BackNRestoreHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        3159]  BasicSecurityHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        4349]  BpaCfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1200]  ChangeLoginPwdHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1391]  DMZHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2928]  DateTimeCfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2366]  DdnsAddComexeHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2295]  DynDdnsHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2510]  FixMapCfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2782]  GuestNetWirelessCfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1550]  IPTVHelp.htm
+    │   │           │   ├── [-rwxrwxr-x        2508]  IPv6LanHelp.htm
+    │   │           │   ├── [-rwxrwxr-x        1659]  IPv6StatusHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        4900]  L2tpCfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2589]  LanArpBindingHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1388]  LanArpBindingListHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2615]  LanDhcpServerHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        3065]  LanDhcpServerHelpRpm_AP.htm
+    │   │           │   ├── [-rwxrwxr-x        1869]  LocalManageControlHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2605]  MacCloneCfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2409]  ManageControlHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        4099]  ManageCtrl_h.htm
+    │   │           │   ├── [-rwxrwxr-x        2871]  MiscHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1320]  NatStatusCfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2219]  NetworkCfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2764]  NetworkCfgHelpRpm_AP.htm
+    │   │           │   ├── [-rwxrwxr-x        2317]  NoipDdnsHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        6056]  PPPoECfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1919]  PPPoEv6CfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2553]  ParentCtrlAdvHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2674]  ParentCtrlHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        3751]  PingHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1720]  PingWatchDogHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        4912]  PptpCfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2139]  QoSCfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1725]  QoSRuleCfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1281]  QoSRuleListHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1982]  QsLanApHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        3940]  QsModeHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x         830]  QsReviewHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        8434]  QsWlClientHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1265]  QsWlScanClientHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2311]  RestoreDefaultCfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1223]  SiteSurveyHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2159]  SoftwareUpgradeHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        4605]  SpecialAppHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2434]  StaticRouteTableHelpRpm.htm
+    │   │           │   ├── [-rw-rw-r--        3813]  StatusHelpRpm.htm
+    │   │           │   ├── [-rw-rw-r--        2383]  StatusHelpRpm_AP.htm
+    │   │           │   ├── [-rw-rw-r--        2368]  StatusHelpRpm_Client.htm
+    │   │           │   ├── [-rw-rw-r--        2443]  StatusHelpRpm_Repeater.htm
+    │   │           │   ├── [-rwxrwxr-x        1714]  SysAutoRebootHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1184]  SysRebootHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1711]  SysRouteTableHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1855]  SystemLogHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        3376]  SystemStatisticHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2132]  UpnpCfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        3366]  VirtualServerHelpRpm.htm
+    │   │           │   ├── [-rw-rw-r--        1356]  Wan6DisabledCfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1393]  Wan6to4TunnelCfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        4380]  WanDynamicIpCfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2096]  WanDynamicIpV6CfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        3437]  WanStaticIpCfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2283]  WanStaticIpV6CfgHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2808]  WlanAdvHelpRpm.htm
+    │   │           │   ├── [-rw-rw-r--        2808]  WlanAdvHelpRpm_AP.htm
+    │   │           │   ├── [-rwxrwxr-x        4196]  WlanConnectHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2273]  WlanExtenderHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        3499]  WlanMacFilterHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        4865]  WlanNetworkHelpRpm.htm
+    │   │           │   ├── [-rw-rw-r--        2729]  WlanNetworkHelpRpm_AP.htm
+    │   │           │   ├── [-rwxrwxr-x        6213]  WlanSecurityHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1312]  WlanStationHelpRpm.htm
+    │   │           │   ├── [-rw-rw-r--         959]  WlanThroughputHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1940]  WlanWpsChkModeHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2205]  WlanWpsHelpRpm.htm
+    │   │           │   ├── [-rw-rw-r--        2205]  WlanWpsHelpRpm_AP.htm
+    │   │           │   ├── [-rwxrwxr-x        1663]  WzdAccessCtrlHostAddHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1638]  WzdAccessCtrlRuleAddHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1574]  WzdAccessCtrlSchedAddHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2445]  WzdAccessCtrlTargetAddHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x         909]  WzdConfirmHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x         700]  WzdFinishHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1124]  WzdL2TPHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x         850]  WzdPPPoEHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1105]  WzdPPTPHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x         957]  WzdStartHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1455]  WzdStaticIpHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        1485]  WzdWanMACHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2593]  WzdWanTypeHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2983]  WzdWlanHelpRpm.htm
+    │   │           │   ├── [-rwxrwxr-x        2986]  WzdWlanHelpRpm_AP.htm
+    │   │           │   └── [-rwxrwxr-x         943]  ledControlHelp.htm
+    │   │           ├── [drwxrwxr-x        4096]  img
+    │   │           │   ├── [-rwxrwxr-x         875]  check.gif
+    │   │           │   ├── [-rw-r--r--         866]  check.gif_0_gif.raw
+    │   │           │   ├── [-rw-r--r--           9]  check.gif_866_unknown.raw
+    │   │           │   ├── [-rwxrwxr-x         276]  col_hide.gif
+    │   │           │   ├── [-rw-r--r--         276]  col_hide.gif_0_gif.raw
+    │   │           │   ├── [-rwxrwxr-x         246]  col_show.gif
+    │   │           │   ├── [-rw-r--r--         246]  col_show.gif_0_gif.raw
+    │   │           │   ├── [-rwxrwxr-x        2767]  loading.gif
+    │   │           │   ├── [-rw-r--r--        2767]  loading.gif_0_gif.raw
+    │   │           │   ├── [drwxrwxr-x        4096]  login
+    │   │           │   │   ├── [-rwxrwxr-x       15374]  domain-redirect.png
+    │   │           │   │   ├── [-rw-r--r--       15374]  domain-redirect.png_0_png.raw
+    │   │           │   │   ├── [-rwxrwxr-x        4286]  favicon.ico
+    │   │           │   │   ├── [-rwxrwxr-x        1533]  icons.png
+    │   │           │   │   ├── [-rw-r--r--        1533]  icons.png_0_png.raw
+    │   │           │   │   ├── [-rw-rw-r--         486]  info.png
+    │   │           │   │   ├── [-rw-r--r--         486]  info.png_0_png.raw
+    │   │           │   │   ├── [-rwxrwxr-x         234]  input-box.png
+    │   │           │   │   ├── [-rw-r--r--         234]  input-box.png_0_png.raw
+    │   │           │   │   ├── [-rwxrwxr-x        3064]  input-box1.png
+    │   │           │   │   ├── [-rw-r--r--        3064]  input-box1.png_0_png.raw
+    │   │           │   │   ├── [-rwxrwxr-x        3012]  loginButton.png
+    │   │           │   │   ├── [-rw-r--r--        3012]  loginButton.png_0_png.raw
+    │   │           │   │   ├── [-rwxrwxr-x        2965]  loginButton1.png
+    │   │           │   │   ├── [-rw-r--r--        2965]  loginButton1.png_0_png.raw
+    │   │           │   │   ├── [-rwxrwxr-x        1037]  logo.png
+    │   │           │   │   ├── [-rw-r--r--        1037]  logo.png_0_png.raw
+    │   │           │   │   ├── [-rw-rw-r--         614]  ok.png
+    │   │           │   │   ├── [-rw-r--r--         614]  ok.png_0_png.raw
+    │   │           │   │   ├── [-rwxrwxr-x        3068]  password.png
+    │   │           │   │   ├── [-rw-r--r--        3068]  password.png_0_png.raw
+    │   │           │   │   ├── [-rw-rw-r--        6676]  qr.png
+    │   │           │   │   ├── [-rw-r--r--        6676]  qr.png_0_png.raw
+    │   │           │   │   ├── [-rwxrwxr-x         703]  top-right.png
+    │   │           │   │   ├── [-rw-r--r--         703]  top-right.png_0_png.raw
+    │   │           │   │   ├── [-rw-rw-r--         686]  unview.png
+    │   │           │   │   ├── [-rw-r--r--         686]  unview.png_0_png.raw
+    │   │           │   │   ├── [-rwxrwxr-x        3053]  username.png
+    │   │           │   │   ├── [-rw-r--r--        3053]  username.png_0_png.raw
+    │   │           │   │   ├── [-rw-rw-r--         638]  view.png
+    │   │           │   │   ├── [-rw-r--r--         638]  view.png_0_png.raw
+    │   │           │   │   ├── [-rw-rw-r--         501]  wrong.png
+    │   │           │   │   └── [-rw-r--r--         501]  wrong.png_0_png.raw
+    │   │           │   ├── [-rwxrwxr-x         161]  menu-white-noradius.png
+    │   │           │   ├── [-rw-r--r--         161]  menu-white-noradius.png_0_png.raw
+    │   │           │   ├── [-rwxrwxr-x         187]  menu-white.png
+    │   │           │   ├── [-rw-r--r--         187]  menu-white.png_0_png.raw
+    │   │           │   ├── [-rwxrwxr-x         148]  menu-yellow.png
+    │   │           │   ├── [-rw-r--r--         148]  menu-yellow.png_0_png.raw
+    │   │           │   ├── [-rwxrwxr-x         106]  td-blue.png
+    │   │           │   └── [-rw-r--r--         106]  td-blue.png_0_png.raw
+    │   │           ├── [-rw-rw-r--        2975]  index.htm
+    │   │           ├── [drwxrwxr-x        4096]  js
+    │   │           │   ├── [-rw-rw-r--       37142]  cryptoJS.min.js
+    │   │           │   ├── [-rwxrwxr-x         187]  custom.js
+    │   │           │   ├── [-rw-rw-r--       25046]  encrypt.js
+    │   │           │   ├── [-rw-rw-r--       81842]  err.js
+    │   │           │   ├── [-rw-rw-r--      203740]  help.js
+    │   │           │   ├── [-rw-rw-r--       24586]  language.js
+    │   │           │   ├── [-rw-rw-r--       29194]  lib.js
+    │   │           │   ├── [-rw-rw-r--        3341]  local.js
+    │   │           │   ├── [-rw-rw-r--       13592]  oid_str.js
+    │   │           │   ├── [-rw-rw-r--        3066]  root.js
+    │   │           │   ├── [-rw-rw-r--      101898]  str.js
+    │   │           │   ├── [-rw-rw-r--        5374]  tpEncrypt.js
+    │   │           │   └── [-rw-rw-r--       37013]  vlancfg.js
+    │   │           ├── [drwxrwxr-x        4096]  main
+    │   │           │   ├── [-rw-rw-r--        4618]  arpBind.htm
+    │   │           │   ├── [-rw-rw-r--        1853]  arpBindEdit.htm
+    │   │           │   ├── [-rw-rw-r--        3966]  arpList.htm
+    │   │           │   ├── [-rw-rw-r--        2446]  backNRestore.htm
+    │   │           │   ├── [-rwxrwxr-x        8263]  basicSec.htm
+    │   │           │   ├── [-rw-rw-r--        4325]  ddos.htm
+    │   │           │   ├── [-rw-rw-r--        1912]  ddos_host.htm
+    │   │           │   ├── [-rw-rw-r--        4803]  defGateway.htm
+    │   │           │   ├── [-rw-rw-r--        1417]  defaultCfg.htm
+    │   │           │   ├── [-rw-rw-r--        2165]  dhcp.htm
+    │   │           │   ├── [-rwxrwxr-x        2169]  dhcpAP.htm
+    │   │           │   ├── [-rw-rw-r--        2334]  dhcpClient.htm
+    │   │           │   ├── [-rw-rw-r--        8190]  dhcpEdit.htm
+    │   │           │   ├── [-rwxrwxr-x        9068]  dhcpEditAP.htm
+    │   │           │   ├── [-rw-rw-r--        4858]  dhcpStatic.htm
+    │   │           │   ├── [-rw-rw-r--        3655]  dhcpStaticEdit.htm
+    │   │           │   ├── [-rw-rw-r--       14307]  diagnostic.htm
+    │   │           │   ├── [-rw-rw-r--       12034]  div.htm
+    │   │           │   ├── [-rw-rw-r--        1887]  dmz.htm
+    │   │           │   ├── [-rw-rw-r--       12912]  dynamicIp.htm
+    │   │           │   ├── [-rwxrwxr-x        7622]  ethIptv.htm
+    │   │           │   ├── [-rwxrwxr-x      100980]  ethWan.htm
+    │   │           │   ├── [-rwxrwxr-x       91314]  ethWan6.htm
+    │   │           │   ├── [-rw-rw-r--        3667]  fwLan.htm
+    │   │           │   ├── [-rw-rw-r--        5841]  fwLanEdit.htm
+    │   │           │   ├── [-rw-rw-r--        7000]  fwRules.htm
+    │   │           │   ├── [-rw-rw-r--        8683]  fwRulesEdit.htm
+    │   │           │   ├── [-rw-rw-r--        2633]  fwSche.htm
+    │   │           │   ├── [-rw-rw-r--       23411]  fwScheEdit.htm
+    │   │           │   ├── [-rw-rw-r--        4084]  fwWan.htm
+    │   │           │   ├── [-rw-rw-r--        9725]  fwWanEdit.htm
+    │   │           │   ├── [-rw-rw-r--       10508]  iptv.htm
+    │   │           │   ├── [-rw-rw-r--        1897]  lan.htm
+    │   │           │   ├── [-rw-rw-r--       13026]  lan6.htm
+    │   │           │   ├── [-rwxrwxr-x        1901]  lanAP.htm
+    │   │           │   ├── [-rwxrwxr-x       20858]  lanEdit.htm
+    │   │           │   ├── [-rwxrwxr-x       17389]  lanEditAP.htm
+    │   │           │   ├── [-rwxrwxr-x        9895]  ledControl.htm
+    │   │           │   ├── [-rwxrwxr-x        2471]  local.htm
+    │   │           │   ├── [-rw-rw-r--        4666]  log.htm
+    │   │           │   ├── [-rw-rw-r--        3596]  logConf.htm
+    │   │           │   ├── [-rwxrwxr-x        4994]  macClone.htm
+    │   │           │   ├── [-rw-rw-r--       19309]  manageCtrl.htm
+    │   │           │   ├── [-rw-rw-r--         102]  no.htm
+    │   │           │   ├── [-rw-rw-r--       30830]  parentCtrl.htm
+    │   │           │   ├── [-rwxrwxr-x        9613]  password.htm
+    │   │           │   ├── [-rw-rw-r--       19772]  phDDNS.htm
+    │   │           │   ├── [-rw-rw-r--       12776]  pingNTraceRoute.htm
+    │   │           │   ├── [-rwxrwxr-x        3645]  pingWatchDog.htm
+    │   │           │   ├── [-rw-rw-r--       12841]  portTrigEdit.htm
+    │   │           │   ├── [-rw-rw-r--       11652]  portTrigger.htm
+    │   │           │   ├── [-rw-rw-r--       18423]  pppoe.htm
+    │   │           │   ├── [-rw-rw-r--        6989]  qos.htm
+    │   │           │   ├── [-rw-rw-r--        4465]  qosAppEdit.htm
+    │   │           │   ├── [-rw-rw-r--       20980]  qosClsEdit.htm
+    │   │           │   ├── [-rw-rw-r--       15666]  qosList.htm
+    │   │           │   ├── [-rw-rw-r--        6311]  qosQueueEdit.htm
+    │   │           │   ├── [-rwxrwxr-x        1979]  qsAuto.htm
+    │   │           │   ├── [-rwxrwxr-x        2563]  qsDetectErr.htm
+    │   │           │   ├── [-rw-rw-r--       32648]  qsEnd.htm
+    │   │           │   ├── [-rw-rw-r--        5205]  qsL2tp.htm
+    │   │           │   ├── [-rwxrwxr-x        6001]  qsLan.htm
+    │   │           │   ├── [-rw-rw-r--        2120]  qsMacClone.htm
+    │   │           │   ├── [-rwxrwxr-x        4717]  qsMode.htm
+    │   │           │   ├── [-rw-rw-r--        6059]  qsPPP.htm
+    │   │           │   ├── [-rw-rw-r--        5205]  qsPptp.htm
+    │   │           │   ├── [-rwxrwxr-x       28060]  qsReview.htm
+    │   │           │   ├── [-rwxrwxr-x       33901]  qsSave.htm
+    │   │           │   ├── [-rw-rw-r--        4146]  qsStaIP.htm
+    │   │           │   ├── [-rwxrwxr-x        3571]  qsStart.htm
+    │   │           │   ├── [-rw-rw-r--       10924]  qsType.htm
+    │   │           │   ├── [-rw-rw-r--       38804]  qsWl.htm
+    │   │           │   ├── [-rwxrwxr-x       40272]  qsWlAP.htm
+    │   │           │   ├── [-rwxrwxr-x       13363]  qsWlClient.htm
+    │   │           │   ├── [-rw-rw-r--       17085]  qsWlHotspot.htm
+    │   │           │   ├── [-rwxrwxr-x        6086]  qsWlScanClient.htm
+    │   │           │   ├── [-rwxrwxr-x        2303]  remote.htm
+    │   │           │   ├── [-rw-rw-r--       15848]  restart.htm
+    │   │           │   ├── [-rw-rw-r--        5077]  route.htm
+    │   │           │   ├── [-rw-rw-r--        5988]  routeEdit.htm
+    │   │           │   ├── [-rwxrwxr-x        1678]  routeTbl.htm
+    │   │           │   ├── [-rw-rw-r--        1929]  softup.htm
+    │   │           │   ├── [-rw-rw-r--        5358]  stat.htm
+    │   │           │   ├── [-rw-rw-r--       12093]  staticIp.htm
+    │   │           │   ├── [-rwxrwxr-x       45716]  status.htm
+    │   │           │   ├── [-rwxrwxr-x        7210]  status6.htm
+    │   │           │   ├── [-rwxrwxr-x        4890]  sysMode.htm
+    │   │           │   ├── [-rw-rw-r--       21703]  time.htm
+    │   │           │   ├── [-rw-rw-r--        7238]  trafCtrlEdit.htm
+    │   │           │   ├── [-rw-rw-r--       18085]  trafficCtrl.htm
+    │   │           │   ├── [-rw-rw-r--        4620]  upnp.htm
+    │   │           │   ├── [-rw-rw-r--       15188]  virtualServer.htm
+    │   │           │   ├── [-rw-rw-r--       17328]  vtlServEdit.htm
+    │   │           │   ├── [-rw-rw-r--       14591]  wan.htm
+    │   │           │   ├── [-rw-rw-r--        6961]  wlAcl.htm
+    │   │           │   ├── [-rw-rw-r--        4301]  wlAclAdv.htm
+    │   │           │   ├── [-rw-rw-r--        5715]  wlAdv.htm
+    │   │           │   ├── [-rw-rw-r--       56215]  wlBasic.htm
+    │   │           │   ├── [-rwxrwxr-x       48996]  wlBasicAP.htm
+    │   │           │   ├── [-rw-rw-r--       57730]  wlBasicHotspot.htm
+    │   │           │   ├── [-rwxrwxr-x       17036]  wlConnect.htm
+    │   │           │   ├── [-rwxrwxr-x        8985]  wlExtender.htm
+    │   │           │   ├── [-rw-rw-r--       51530]  wlGuest.htm
+    │   │           │   ├── [-rw-rw-r--        3500]  wlGuestStats.htm
+    │   │           │   ├── [-rw-rw-r--        5911]  wlQss.htm
+    │   │           │   ├── [-rw-rw-r--        3281]  wlQssAdv.htm
+    │   │           │   ├── [-rwxrwxr-x        6195]  wlScan.htm
+    │   │           │   ├── [-rwxrwxr-x        5926]  wlScanClient.htm
+    │   │           │   ├── [-rw-rw-r--       32987]  wlSec.htm
+    │   │           │   ├── [-rwxrwxr-x        4006]  wlStats.htm
+    │   │           │   └── [-rwxrwxr-x        9060]  wlThroughput.htm
+    │   │           ├── [-rw-rw-r--        1688]  mainFrame.htm
+    │   │           └── [-rw-rw-r--        9495]  qr.htm
+    │   └── [drwxr-xr-x        4096]  10200
+    │       ├── [-rw-r--r--     2986732]  decompressed.bin
+    │       ├── [drwxr-xr-x        4096]  decompressed.bin.extracted
+    │       │   └── [drwxr-xr-x        4096]  2D8000
+    │       │       ├── [drwxr-xr-x        4096]  dev
+    │       │       │   └── [-rw-r--r--           0]  console
+    │       │       └── [drwx------        4096]  root
+    │       ├── [-rw-r--r--     2986732]  decompressed.bin_0_linux_kernel.raw
+    │       ├── [-rw-r--r--          16]  decompressed.bin_2240772_crc32.raw
+    │       ├── [-rw-r--r--       25388]  decompressed.bin_2240788_unknown.raw
+    │       ├── [-rw-r--r--      715712]  decompressed.bin_2266176_aes_reverse_table.raw
+    │       ├── [-rw-r--r--      707520]  decompressed.bin_2274368_aes_forward_table.raw
+    │       ├── [-rw-r--r--      703424]  decompressed.bin_2278464_aes_rcon.raw
+    │       ├── [-rw-r--r--          16]  decompressed.bin_2280128_crc32.raw
+    │       ├── [-rw-r--r--      701744]  decompressed.bin_2280144_unknown.raw
+    │       ├── [-rw-r--r--         480]  decompressed.bin_2981888_cpio.raw
+    │       └── [-rw-r--r--        4364]  decompressed.bin_2982368_unknown.raw
+    ├── [-rw-r--r--       53536]  firmware_0_unknown.raw
+    ├── [-rw-r--r--        6647]  firmware_1041929_unknown.raw
+    ├── [-rw-r--r--     3001844]  firmware_1048576_squashfs.raw
+    ├── [-rw-r--r--      143884]  firmware_4050420_unknown.raw
+    ├── [-rw-r--r--          37]  firmware_53536_uboot.raw
+    ├── [-rw-r--r--       12475]  firmware_53573_unknown.raw
+    └── [-rw-r--r--      975881]  firmware_66048_lzma.raw
+
+51 directories, 676 files
+
+[*] Statistics:361:51

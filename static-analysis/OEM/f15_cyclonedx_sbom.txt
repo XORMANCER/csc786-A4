@@ -1,0 +1,3936 @@
+[[0;34m+[0m] [0;36m[1mCycloneDX SBOM generator[0m
+[1m=================================================================[0m
+
+[[0;32m+[0m][0;32m Cyclonedx SBOM in json and CSV format created:[0m
+    [0;33m-> Download SBOM as JSON[0m[0m
+    [0;33m-> Download SBOM as XML[0m[0m
+    [0;33m-> Download SBOM as SPDX JSON[0m[0m
+    [0;33m-> Download SBOM as PROTOBUF[0m[0m
+    [0;33m-> Download SBOM as EMBA CSV[0m[0m
+
+[[0;32m+[0m][0;32m Cyclonedx SBOM in json format:[0m
+
+{
+   "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+   "bomFormat": "CycloneDX",
+   "specVersion": "1.5",
+   "serialNumber": "urn:uuid:1dafc72b-e4c0-48df-83e3-475444960397",
+   "version": 1,
+   "metadata": {
+      "timestamp": "2026-11-26T03:30:02-06:00",
+      "tools": {
+         "components": [
+            {
+               "type": "application",
+               "author": "EMBA community",
+               "name": "EMBA binary analysis environment",
+               "version": "2.0.5-c509f665117564564346c788a5cf6d3f250bf52f",
+               "description": "EMBA firmware analyzer - https://github.com/e-m-b-a/emba"
+            }
+         ]
+      },
+      "component": {
+         "name": "/home/ilabs/Final/Images/SPI-Dumps/OEM/wr841n_dump1.bin",
+         "type": "data",
+         "bom-ref": "a67e4607-45f4-4944-a6b0-1c72f1e033af",
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "0af6578015e9152b47ef9c2524864ab1"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "99c6dfe54a40dacd4930a42a84b82d5e98f1671127a2cfcc9da5cd7f9fe2577e"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "c0eb42f681ef67642b7cadf5d2182e92d839ce7f607f6a952f1a8f298c956c40ddadb99b54ddf87dc49d40e3091a3928430ddbd710cbf6538b1c7e3577032f74"
+            }
+         ]
+      },
+      "supplier": {
+         "name": "EMBA binary analyzer",
+         "url": [
+            "https://github.com/e-m-b-a/emba"
+         ]
+      },
+      "lifecycles": [
+         {
+            "phase": "operations"
+         }
+      ]
+   },
+   "components": [
+      {
+         "type": "operating-system",
+         "name": "l2tp_ppp.ko",
+         "version": "V2.0",
+         "supplier": {
+            "name": "james_chapman_<jchapman@katalix.com>"
+         },
+         "group": "kernel_module",
+         "bom-ref": "28609e8e-9c48-4aa6-9e5d-a8d7a8da7403",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/l2tp_ppp.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=f16f57c0cc44cb79b1061bbe3aa33676d883b568, not stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:minimal_identifier",
+               "value": "'\\:james_chapman_<jchapman@katalix.com>:l2tp_ppp.ko:V2.0:'"
+            },
+            {
+               "name": "EMBA:sbom:5:confidence",
+               "value": "'high'"
+            },
+            {
+               "name": "EMBA:sbom:6:dependency",
+               "value": "'linux_kernel'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "ef98ee4d3d5f388664dad760ad7f4940"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "68384f539f1360968d88f716731e0449befce161a4d2a12b371fe7a6453d5462"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "c1ab60701923ad78ce119d66b47c0f8e0276b0290595cd91aa476030382338e0c4fc2f925ff077bb216216ed4806c0b9aa43852c8fa251c98563c0b7f8ccba97"
+            }
+         ],
+         "description": "EMBA SBOM-group: kernel_module - name: l2tp_ppp.ko - version: V2.0 - description: ppp_over_l2tp_over_udp"
+      },
+      {
+         "type": "operating-system",
+         "name": "pppol2tp.ko",
+         "version": "V2.0",
+         "supplier": {
+            "name": "james_chapman_<jchapman@katalix.com>"
+         },
+         "group": "kernel_module",
+         "bom-ref": "b06accfa-5651-4d13-898a-4d65b36871ce",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/pppol2tp.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=100d1a9f2fee48b76575029c9bee3fde1138a48b, not stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:minimal_identifier",
+               "value": "'\\:james_chapman_<jchapman@katalix.com>:pppol2tp.ko:V2.0:'"
+            },
+            {
+               "name": "EMBA:sbom:5:confidence",
+               "value": "'high'"
+            },
+            {
+               "name": "EMBA:sbom:6:dependency",
+               "value": "'linux_kernel'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "e4a3aaffb969ffdc32dce936bac60728"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "d7bd31c2d9db34f3d23ebefeb72b6d8893d9122a0adb87eb8c7ed371e5019ac4"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "d413ae5c9fe8218bfbb56e68a7bce6caed93d647c79897166330f73694830bc123165321ca21ba745e1aa24665c32cb18aecc0402b8c09a75d67f22eb646f374"
+            }
+         ],
+         "description": "EMBA SBOM-group: kernel_module - name: pppol2tp.ko - version: V2.0 - description: l2tp_core"
+      },
+      {
+         "type": "library",
+         "name": "linux_kernel",
+         "version": "2.6.36",
+         "supplier": {
+            "name": "kernel.org"
+         },
+         "group": "linux_kernel",
+         "bom-ref": "2ac9fc52-26c3-4188-bd06-2bcaf48a8983",
+         "scope": "required",
+         "cpe": "cpe:2.3:o:linux:linux_kernel:2.6.36:*:*:*:*:*:*:*",
+         "purl": "pkg:binary/generic/linux_kernel@2.6.36?arch=MIPS",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/10200/decompressed.bin.elf'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS-I version 1 (SYSV), statically linked, not stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:identifer_detected",
+               "value": "'Linux version 2.6.36 '"
+            },
+            {
+               "name": "EMBA:sbom:5:minimal_identifier",
+               "value": "'\\:linux:linux_kernel:2.6.36'"
+            },
+            {
+               "name": "EMBA:sbom:6:product_name",
+               "value": "'linux_kernel'"
+            },
+            {
+               "name": "EMBA:sbom:7:vendor_name",
+               "value": "'linux'"
+            },
+            {
+               "name": "EMBA:sbom:8:confidence",
+               "value": "'high'"
+            },
+            {
+               "name": "EMBA:sbom:source_location:9:additional_source_path",
+               "value": "/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/netfilter/nf_conntrack_tftp.ko"
+            },
+            {
+               "name": "EMBA:sbom:source_location:9:additional_source_path",
+               "value": "/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/netfilter/nf_conntrack_h323.ko"
+            },
+            {
+               "name": "EMBA:sbom:source_location:11:additional_source_path",
+               "value": "/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/ipv4/netfilter/nf_nat_h323.ko"
+            },
+            {
+               "name": "EMBA:sbom:source_location:12:additional_source_path",
+               "value": "/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/netfilter/nf_conntrack_pptp.ko"
+            },
+            {
+               "name": "EMBA:sbom:source_location:13:additional_source_path",
+               "value": "/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/drivers/net/raeth/raeth.ko"
+            },
+            {
+               "name": "EMBA:sbom:source_location:14:additional_source_path",
+               "value": "/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/netfilter/nf_conntrack_ftp.ko"
+            },
+            {
+               "name": "EMBA:sbom:source_location:14:additional_source_path",
+               "value": "/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/drivers/net/wireless/mt_wifi_ap/mt_wifi.ko"
+            },
+            {
+               "name": "EMBA:sbom:source_location:16:additional_source_path",
+               "value": "/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/ipv4/netfilter/nf_nat_rtsp.ko"
+            },
+            {
+               "name": "EMBA:sbom:source_location:17:additional_source_path",
+               "value": "/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/ipv4/netfilter/nf_nat_pptp.ko"
+            },
+            {
+               "name": "EMBA:sbom:source_location:18:additional_source_path",
+               "value": "/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/shortcut-fe/shortcut-fe.ko"
+            },
+            {
+               "name": "EMBA:sbom:source_location:19:additional_source_path",
+               "value": "/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/afc.ko"
+            },
+            {
+               "name": "EMBA:sbom:source_location:20:additional_source_path",
+               "value": "/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/shortcut-fe/shortcut-fe-cm.ko"
+            },
+            {
+               "name": "EMBA:sbom:source_location:21:additional_source_path",
+               "value": "/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/pppol2tp.ko"
+            },
+            {
+               "name": "EMBA:sbom:source_location:21:additional_source_path",
+               "value": "/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/l2tp_ppp.ko"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "e65789d05ccb2310970ab459123dc4dd"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "abea94a02d212571fa5574accbae634b9ff46b6aa3c1402e075aac57fc95cc89"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "eb3d4f7ddd678d8939d826a73eb3648b3ffeeec36d9379ffb3bf66c8250e1cc839e9a47d37b6be20f09b447613347aa463cc59dec15ffda226dc22f492784427"
+            }
+         ],
+         "description": "EMBA SBOM-group: linux_kernel - name: linux_kernel - version: 2.6.36"
+      },
+      {
+         "type": "library",
+         "name": "busybox",
+         "version": "1.19.2",
+         "supplier": {
+            "name": "BusyBox"
+         },
+         "group": "static_bin_analysis",
+         "bom-ref": "21986915-c300-4814-9cc3-f82f02a26600",
+         "scope": "required",
+         "cpe": "cpe:2.3:a:busybox:busybox:1.19.2:*:*:*:*:*:*:*",
+         "purl": "pkg:binary/generic/busybox@1.19.2?arch=MIPS",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/bin/busybox'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:identifer_detected",
+               "value": "'BusyBox v1.19.2 (2022-08-16 12:08:08 CST)'"
+            },
+            {
+               "name": "EMBA:sbom:5:minimal_identifier",
+               "value": "'\\:busybox:busybox:1.19.2'"
+            },
+            {
+               "name": "EMBA:sbom:6:product_name",
+               "value": "'busybox'"
+            },
+            {
+               "name": "EMBA:sbom:7:vendor_name",
+               "value": "'busybox'"
+            },
+            {
+               "name": "EMBA:sbom:8:confidence",
+               "value": "'medium'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "9578d3d10dd209ffcaab70756ed34635"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "0196e3c0b6f85c82b6d83f502e28544de2142493745d3ccfcd8c508f8cdff14b"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "709b1390a81ef25d5328fdda569b51b3aa2c3134b5f56a8fee2d837ae051e2b455f0e4ca934e97533f1eecee998775ec2cb2f933f60af557d55d405ec13fe816"
+            }
+         ],
+         "description": "EMBA SBOM-group: static_bin_analysis - name: busybox - version: 1.19.2"
+      },
+      {
+         "type": "library",
+         "name": "busybox",
+         "version": "1.19.2",
+         "supplier": {
+            "name": "BusyBox"
+         },
+         "group": "static_bin_analysis",
+         "bom-ref": "26158d8f-b89e-4998-b199-c1b1a8d48c9f",
+         "scope": "required",
+         "cpe": "cpe:2.3:a:busybox:busybox:1.19.2:*:*:*:*:*:*:*",
+         "purl": "pkg:binary/generic/busybox@1.19.2?arch=MIPS",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/bin/busybox'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:identifer_detected",
+               "value": "'BusyBox v1.19.2 '"
+            },
+            {
+               "name": "EMBA:sbom:5:minimal_identifier",
+               "value": "'\\:busybox:busybox:1.19.2'"
+            },
+            {
+               "name": "EMBA:sbom:6:product_name",
+               "value": "'busybox'"
+            },
+            {
+               "name": "EMBA:sbom:7:vendor_name",
+               "value": "'busybox'"
+            },
+            {
+               "name": "EMBA:sbom:8:confidence",
+               "value": "'medium'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "9578d3d10dd209ffcaab70756ed34635"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "0196e3c0b6f85c82b6d83f502e28544de2142493745d3ccfcd8c508f8cdff14b"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "709b1390a81ef25d5328fdda569b51b3aa2c3134b5f56a8fee2d837ae051e2b455f0e4ca934e97533f1eecee998775ec2cb2f933f60af557d55d405ec13fe816"
+            }
+         ],
+         "description": "EMBA SBOM-group: static_bin_analysis - name: busybox - version: 1.19.2"
+      },
+      {
+         "type": "library",
+         "name": "dropbear_ssh",
+         "version": "2012.55",
+         "supplier": {
+            "name": "dropbear_ssh_project"
+         },
+         "group": "static_bin_analysis",
+         "bom-ref": "eb2e90e0-0fb6-4838-99e7-b4ec7e80e6fb",
+         "scope": "required",
+         "cpe": "cpe:2.3:a:dropbear_ssh_project:dropbear_ssh:2012.55:*:*:*:*:*:*:*",
+         "purl": "pkg:binary/generic/dropbear_ssh@2012.55?arch=MIPS",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/dropbearmulti'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:identifer_detected",
+               "value": "'SSH-2.0-dropbear_2012.55'"
+            },
+            {
+               "name": "EMBA:sbom:5:minimal_identifier",
+               "value": "'\\:dropbear_ssh_project:dropbear_ssh:2012.55'"
+            },
+            {
+               "name": "EMBA:sbom:6:product_name",
+               "value": "'dropbear_ssh'"
+            },
+            {
+               "name": "EMBA:sbom:7:vendor_name",
+               "value": "'dropbear_ssh_project'"
+            },
+            {
+               "name": "EMBA:sbom:8:confidence",
+               "value": "'medium'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "f35f0139b9950b08fdad27bb7232099d"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "137eeefa1251ab4ab1a48daf6f328593f07822bf88bb348d3719e1260460ddb3"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "b925a31fcc1dcaa1e8e216678dfaab0a1484d7bab6e923e772732a9708c7846e679e20090bf219fc924968778608fa723ac3fba5b2097ecf259e8464340f832d"
+            }
+         ],
+         "description": "EMBA SBOM-group: static_bin_analysis - name: dropbear_ssh - version: 2012.55"
+      },
+      {
+         "type": "library",
+         "name": "ebtables",
+         "version": "2.0.10-4",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "static_bin_analysis",
+         "bom-ref": "8c12aac5-fcd4-4aa1-a793-0dac9d2cf0fe",
+         "scope": "required",
+         "cpe": "cpe:2.3:a:ebtables:ebtables:2.0.10-4:*:*:*:*:*:*:*",
+         "purl": "pkg:binary/generic/ebtables@2.0.10-4?arch=MIPS",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/ebtables'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:identifer_detected",
+               "value": "'ebtables v2.0.10-4 '"
+            },
+            {
+               "name": "EMBA:sbom:5:minimal_identifier",
+               "value": "'\\::ebtables:2.0.10-4'"
+            },
+            {
+               "name": "EMBA:sbom:6:product_name",
+               "value": "'ebtables'"
+            },
+            {
+               "name": "EMBA:sbom:8:confidence",
+               "value": "'medium'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "26fc092411bca9077379812a7afa4aa6"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "825710e079f618f4c0a1d990aa2287236fd61470505558be0a632decb5a23e81"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "5c2d18911799c2881ce8f11a42d4feef6562e23150812f9c5a9617449341f79a2a1c961c6585352be34c401ebbb641673cb47001c3030d6618ca51addef891c5"
+            }
+         ],
+         "description": "EMBA SBOM-group: static_bin_analysis - name: ebtables - version: 2.0.10-4"
+      },
+      {
+         "type": "library",
+         "name": "iptables",
+         "version": "1.0.0",
+         "supplier": {
+            "name": "netfilter"
+         },
+         "group": "static_bin_analysis",
+         "bom-ref": "185d5126-f449-499a-a91d-4bfa42266eb0",
+         "scope": "required",
+         "cpe": "cpe:2.3:a:netfilter:iptables:1.0.0:*:*:*:*:*:*:*",
+         "purl": "pkg:binary/generic/iptables@1.0.0?arch=MIPS",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/xtables-multi'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:identifer_detected",
+               "value": "'1.0.0'"
+            },
+            {
+               "name": "EMBA:sbom:5:minimal_identifier",
+               "value": "'\\:netfilter:iptables:1.0.0'"
+            },
+            {
+               "name": "EMBA:sbom:6:product_name",
+               "value": "'iptables'"
+            },
+            {
+               "name": "EMBA:sbom:7:vendor_name",
+               "value": "'netfilter'"
+            },
+            {
+               "name": "EMBA:sbom:8:confidence",
+               "value": "'medium'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "142e3515c7328bf3795bf60468fa907e"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "06ade404ab29b455b2ee1a8047f34da1fa9c9b4c7ee2a83a1829c649098c8a0c"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "92189feb4a8c73afa87ddb9f8518c009e27c1b5a1bc6e634f0613674e92159e750aee50a09a6c9175c1d1c8be14cfc7e282d4b79623edd62165273c59771e6b7"
+            }
+         ],
+         "description": "EMBA SBOM-group: static_bin_analysis - name: iptables - version: 1.0.0"
+      },
+      {
+         "type": "library",
+         "name": "openssl",
+         "version": "0.9.8zh",
+         "supplier": {
+            "name": "openssl"
+         },
+         "group": "static_bin_analysis",
+         "bom-ref": "65d8acfb-9415-4fb3-b462-e3f800edf6f5",
+         "scope": "required",
+         "cpe": "cpe:2.3:a:openssl:openssl:0.9.8zh:*:*:*:*:*:*:*",
+         "purl": "pkg:binary/generic/openssl@0.9.8zh?arch=MIPS",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/libgdpr.so'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB shared object, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:identifer_detected",
+               "value": "'part of OpenSSL 0.9.8zh '"
+            },
+            {
+               "name": "EMBA:sbom:5:minimal_identifier",
+               "value": "'\\:openssl:openssl:0.9.8zh'"
+            },
+            {
+               "name": "EMBA:sbom:6:product_name",
+               "value": "'openssl'"
+            },
+            {
+               "name": "EMBA:sbom:7:vendor_name",
+               "value": "'openssl'"
+            },
+            {
+               "name": "EMBA:sbom:8:confidence",
+               "value": "'medium'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "1f3f879ff56d645a4fc5f1c38ce703b7"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "44bf22c3a5a437ed98677b51b7922bf137fd7d827e4bd32c0aba71f28def2364"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "36712d9070c934addb34348414a7e54484fa2ce93526e5f06d06c892db74b7281b648ce59495688be68da026f4011099cd7d69c3093f94cd387faf0a5bddab16"
+            }
+         ],
+         "description": "EMBA SBOM-group: static_bin_analysis - name: openssl - version: 0.9.8zh"
+      },
+      {
+         "type": "library",
+         "name": "point-to-point_protocol",
+         "version": "2.4.5",
+         "supplier": {
+            "name": "point-to-point_protocol_project"
+         },
+         "group": "static_bin_analysis",
+         "bom-ref": "5801101e-e483-464a-a2e9-e5d10d11d046",
+         "scope": "required",
+         "cpe": "cpe:2.3:a:point-to-point_protocol_project:point-to-point_protocol:2.4.5:*:*:*:*:*:*:*",
+         "purl": "pkg:binary/generic/point-to-point_protocol@2.4.5?arch=MIPS",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/sbin/pppd'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:identifer_detected",
+               "value": "'2.4.5'"
+            },
+            {
+               "name": "EMBA:sbom:5:minimal_identifier",
+               "value": "'\\:point-to-point_protocol_project:point-to-point_protocol:2.4.5'"
+            },
+            {
+               "name": "EMBA:sbom:6:product_name",
+               "value": "'point-to-point_protocol'"
+            },
+            {
+               "name": "EMBA:sbom:7:vendor_name",
+               "value": "'point-to-point_protocol_project'"
+            },
+            {
+               "name": "EMBA:sbom:8:confidence",
+               "value": "'medium'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "aa4930275967a576dd3fbbf483bf07a7"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "d8380ef8039709ac79079eadb93208cfa35693c825548f12071b97a184474901"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "bc50a4cbf2a65a4277eb007c993806c6cb92072038e88349d4b343f1cf054b44129b0d2ddf981f610c2fc50a01d47551c38187aac7ec11a51f4c397849c7d907"
+            }
+         ],
+         "description": "EMBA SBOM-group: static_bin_analysis - name: point-to-point_protocol - version: 2.4.5"
+      },
+      {
+         "type": "library",
+         "name": "portable_sdk_for_upnp",
+         "version": "1.6.19",
+         "supplier": {
+            "name": "portable_sdk_for_upnp_project"
+         },
+         "group": "static_bin_analysis",
+         "bom-ref": "b39d7e29-7868-489e-b578-aa6fbd056058",
+         "scope": "required",
+         "cpe": "cpe:2.3:a:portable_sdk_for_upnp_project:portable_sdk_for_upnp:1.6.19:*:*:*:*:*:*:*",
+         "purl": "pkg:binary/generic/portable_sdk_for_upnp@1.6.19?arch=MIPS",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/libupnp.so'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB shared object, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:identifer_detected",
+               "value": "'Portable SDK for UPnP devices/1.6.19'"
+            },
+            {
+               "name": "EMBA:sbom:5:minimal_identifier",
+               "value": "'\\:portable_sdk_for_upnp_project:portable_sdk_for_upnp:1.6.19'"
+            },
+            {
+               "name": "EMBA:sbom:6:product_name",
+               "value": "'portable_sdk_for_upnp'"
+            },
+            {
+               "name": "EMBA:sbom:7:vendor_name",
+               "value": "'portable_sdk_for_upnp_project'"
+            },
+            {
+               "name": "EMBA:sbom:8:confidence",
+               "value": "'medium'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "abfde2ff2e08d7178f5dba652d89ae52"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "3e87374d2362d1b6ecca8e1b9bda33ca16b56f30cc9dbe1252895a0cd99d8fd4"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "26786552c3c359e1a48ad0ed6d68196ff3e91f8c2fdad09a7377c288bb86c4f37965e79b9c9f0abfe848d95f1dfb24bd393c8d14493e7dd575ae123f15857ae7"
+            }
+         ],
+         "description": "EMBA SBOM-group: static_bin_analysis - name: portable_sdk_for_upnp - version: 1.6.19"
+      },
+      {
+         "type": "library",
+         "name": "portable_sdk_for_upnp",
+         "version": "1.3.1",
+         "supplier": {
+            "name": "portable_sdk_for_upnp_project"
+         },
+         "group": "static_bin_analysis",
+         "bom-ref": "debe25b1-6c05-4c95-bd0a-6416f308cd14",
+         "scope": "required",
+         "cpe": "cpe:2.3:a:portable_sdk_for_upnp_project:portable_sdk_for_upnp:1.3.1:*:*:*:*:*:*:*",
+         "purl": "pkg:binary/generic/portable_sdk_for_upnp@1.3.1?arch=MIPS",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/wscd'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:identifer_detected",
+               "value": "'Portable SDK for UPnP devices/1.3.1'"
+            },
+            {
+               "name": "EMBA:sbom:5:minimal_identifier",
+               "value": "'\\:portable_sdk_for_upnp_project:portable_sdk_for_upnp:1.3.1'"
+            },
+            {
+               "name": "EMBA:sbom:6:product_name",
+               "value": "'portable_sdk_for_upnp'"
+            },
+            {
+               "name": "EMBA:sbom:7:vendor_name",
+               "value": "'portable_sdk_for_upnp_project'"
+            },
+            {
+               "name": "EMBA:sbom:8:confidence",
+               "value": "'medium'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "af6c21249f0f21b23355ce9149423d5b"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "19445bf6a40be3226420c24def6db9d224f8fab96b843708c39f2c05664eb22a"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "5f06c3f5dbbf1cb4ed97de631ce34a3ee1fd0b518bd7589e70323eb6471935fffadbd724008668a7b29210ba8cf9d5caea848cd80b9b51172b8e32e9451b341b"
+            }
+         ],
+         "description": "EMBA SBOM-group: static_bin_analysis - name: portable_sdk_for_upnp - version: 1.3.1"
+      },
+      {
+         "type": "library",
+         "name": "traceroute",
+         "version": "2.0.3",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "static_bin_analysis",
+         "bom-ref": "48263780-b925-4aa6-b107-d867cf35309c",
+         "scope": "required",
+         "cpe": "cpe:2.3:a:traceroute:traceroute:2.0.3:*:*:*:*:*:*:*",
+         "purl": "pkg:binary/generic/traceroute@2.0.3?arch=MIPS",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/traceroute'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:identifer_detected",
+               "value": "'Modern traceroute for Linux, version 2.0.3'"
+            },
+            {
+               "name": "EMBA:sbom:5:minimal_identifier",
+               "value": "'\\::traceroute:2.0.3'"
+            },
+            {
+               "name": "EMBA:sbom:6:product_name",
+               "value": "'traceroute'"
+            },
+            {
+               "name": "EMBA:sbom:8:confidence",
+               "value": "'medium'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "7c924b9960245ee3ca37f5a7c5de8d43"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "d9a8b0028387782c9e448d95de421f2b30f2be31193bd9e463b315760080b0be"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "383ef813f10d4b478838c5359d7f036cc9fe719b10b2e89a3c9328773b1aaec1927a9437561dbca7d0367c37656535f8a8341e278a2aa069d88c5dcf9f1e16d7"
+            }
+         ],
+         "description": "EMBA SBOM-group: static_bin_analysis - name: traceroute - version: 2.0.3"
+      },
+      {
+         "type": "library",
+         "name": "xl2tpd",
+         "version": "1.1.12",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "static_bin_analysis",
+         "bom-ref": "e35f4336-a812-4791-a0ea-c57adfe70f48",
+         "scope": "required",
+         "cpe": "cpe:2.3:a:xl2tpd:xl2tpd:1.1.12:*:*:*:*:*:*:*",
+         "purl": "pkg:binary/generic/xl2tpd@1.1.12?arch=MIPS",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/sbin/xl2tpd'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:identifer_detected",
+               "value": "'xl2tpd version xl2tpd-1.1.12 started'"
+            },
+            {
+               "name": "EMBA:sbom:5:minimal_identifier",
+               "value": "'\\::xl2tpd:1.1.12'"
+            },
+            {
+               "name": "EMBA:sbom:6:product_name",
+               "value": "'xl2tpd'"
+            },
+            {
+               "name": "EMBA:sbom:8:confidence",
+               "value": "'medium'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "320b6eca7b80795c79c046525f1760de"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "54c81b3950b1d0a51cb67d9feeb8f314b00c986881c7c1bc0b3de3a7e0ca70c3"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "9a988b707825c6367ad8058d27874f6aa73d49b3f561d729afcc4742733713d464e7457ca2a665db5d2f9d0b3ebe3813e2c7f723d9c912acc9d910350fbebb6a"
+            }
+         ],
+         "description": "EMBA SBOM-group: static_bin_analysis - name: xl2tpd - version: 1.1.12"
+      },
+      {
+         "type": "library",
+         "name": "iproute2",
+         "version": "110629",
+         "supplier": {
+            "name": "iproute2_project"
+         },
+         "group": "user_mode_bin_analysis",
+         "bom-ref": "981a6eef-e004-44b9-8ac1-029fbca94963",
+         "scope": "required",
+         "cpe": "cpe:2.3:a:iproute2_project:iproute2:110629:*:*:*:*:*:*:*",
+         "purl": "pkg:binary/generic/iproute2@110629?arch=MIPS",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/ip'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:identifer_detected",
+               "value": "'iproute2-ss110629'"
+            },
+            {
+               "name": "EMBA:sbom:5:minimal_identifier",
+               "value": "'\\:iproute2_project:iproute2:110629'"
+            },
+            {
+               "name": "EMBA:sbom:6:product_name",
+               "value": "'iproute2'"
+            },
+            {
+               "name": "EMBA:sbom:7:vendor_name",
+               "value": "'iproute2_project'"
+            },
+            {
+               "name": "EMBA:sbom:8:confidence",
+               "value": "'medium'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "d660be4178e19666b371f764fbbcd049"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "2afdd59eb1cb2bcc2b496e70d28d9a0b885b55db1fb83c6de9b3e5abd39eea83"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "cb015850607f4887a2422bdc70a70b35c607a48a9c6ab50c953db7126df000f7e0b8a729bdcd0f509c0e328f99bada2590afcb8d7dfdf3f72946b4641811d457"
+            }
+         ],
+         "description": "EMBA SBOM-group: user_mode_bin_analysis - name: iproute2 - version: 110629"
+      },
+      {
+         "type": "library",
+         "name": "iproute2",
+         "version": "080108",
+         "supplier": {
+            "name": "iproute2_project"
+         },
+         "group": "user_mode_bin_analysis",
+         "bom-ref": "a633af3d-a20f-4847-9403-5862f96a7637",
+         "scope": "required",
+         "cpe": "cpe:2.3:a:iproute2_project:iproute2:080108:*:*:*:*:*:*:*",
+         "purl": "pkg:binary/generic/iproute2@080108?arch=MIPS",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/tc'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:identifer_detected",
+               "value": "'iproute2-ss080108'"
+            },
+            {
+               "name": "EMBA:sbom:5:minimal_identifier",
+               "value": "'\\:iproute2_project:iproute2:080108'"
+            },
+            {
+               "name": "EMBA:sbom:6:product_name",
+               "value": "'iproute2'"
+            },
+            {
+               "name": "EMBA:sbom:7:vendor_name",
+               "value": "'iproute2_project'"
+            },
+            {
+               "name": "EMBA:sbom:8:confidence",
+               "value": "'medium'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "54793803975b5667103f542f4c4a22d0"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "348f338a004acfc95cb15aad8e91b04552dd94194aec6904e7462e9ceee78122"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "603c8b864490c91b5a278e0b48a120b0c1ca23fa89ad565e0ed4ea9ecfab4688b2a16f7afc84529fa642cda43a7760c715d4d98ef51fe2fab6fe795fe244ff55"
+            }
+         ],
+         "description": "EMBA SBOM-group: user_mode_bin_analysis - name: iproute2 - version: 080108"
+      },
+      {
+         "type": "library",
+         "name": "iptables",
+         "version": "1.4.17",
+         "supplier": {
+            "name": "netfilter"
+         },
+         "group": "user_mode_bin_analysis",
+         "bom-ref": "cb6c96c2-3fec-4a7a-9364-3f7b30f66c83",
+         "scope": "required",
+         "cpe": "cpe:2.3:a:iptablesv:netfilter:iptables:1.4.17:*:*:*:*:*:*",
+         "purl": "pkg:binary/generic/iptables@1.4.17?arch=MIPS",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/cos'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:identifer_detected",
+               "value": "'iptables v1.4.17'"
+            },
+            {
+               "name": "EMBA:sbom:5:minimal_identifier",
+               "value": "'iptablesv:netfilter:iptables:1.4.17'"
+            },
+            {
+               "name": "EMBA:sbom:6:product_name",
+               "value": "'iptables'"
+            },
+            {
+               "name": "EMBA:sbom:7:vendor_name",
+               "value": "'netfilter'"
+            },
+            {
+               "name": "EMBA:sbom:8:confidence",
+               "value": "'medium'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "0bffed8f4ad136d2131a1f663bb1b07e"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "7ad03ff0f2e2c311d74992a90ef0675769c7872608a216a37854dbb97a467e91"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "829706ac61fa7c17009efb3b8039811e6c354d88564297428b5aea704544872fa5d05a56da85462f142140012ffc96e998fd9aa0d3fab1f80832f4d698bb9bd0"
+            }
+         ],
+         "description": "EMBA SBOM-group: user_mode_bin_analysis - name: iptables - version: 1.4.17"
+      },
+      {
+         "type": "library",
+         "name": "radvd",
+         "version": "1.5",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "user_mode_bin_analysis",
+         "bom-ref": "f3d61e36-53d0-4bfc-9e8d-f6bb37b9db48",
+         "scope": "required",
+         "cpe": "cpe:2.3:a:radvd:radvd:1.5:*:*:*:*:*:*:*",
+         "purl": "pkg:binary/generic/radvd@1.5?arch=MIPS",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/sbin/radvd'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:identifer_detected",
+               "value": "'Version: 1.5'"
+            },
+            {
+               "name": "EMBA:sbom:5:minimal_identifier",
+               "value": "'\\::radvd:1.5'"
+            },
+            {
+               "name": "EMBA:sbom:6:product_name",
+               "value": "'radvd'"
+            },
+            {
+               "name": "EMBA:sbom:8:confidence",
+               "value": "'medium'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "b7edef54a0d03b98b3ffcb230febf2a6"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "50d26b6ad4b213beec1df9e3fac1277ea7eb4c03d68182726dda1fbb9fcffb44"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "4863a28215d96e31492415b3178ed5217a0cce0706d527d36d8436d59774bf507bccf29d748445a4cc7b8db651dd1102d623c7c39431f8f54fd2612501e226ca"
+            }
+         ],
+         "description": "EMBA SBOM-group: user_mode_bin_analysis - name: radvd - version: 1.5"
+      },
+      {
+         "type": "library",
+         "name": "ralink-dot1x",
+         "version": "2.6.0.0",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "user_mode_bin_analysis",
+         "bom-ref": "d142d51d-bb5d-40b1-9626-ba52e6238e11",
+         "scope": "required",
+         "cpe": "cpe:2.3:a:ralink-dot1x:ralink-dot1x:2.6.0.0:*:*:*:*:*:*:*",
+         "purl": "pkg:binary/generic/ralink-dot1x@2.6.0.0?arch=MIPS",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/rt2860apd'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:identifer_detected",
+               "value": "'Ralink DOT1X daemon, version = '\\''2.6.0.0'\\'''"
+            },
+            {
+               "name": "EMBA:sbom:5:minimal_identifier",
+               "value": "'\\::ralink-dot1x:2.6.0.0'"
+            },
+            {
+               "name": "EMBA:sbom:6:product_name",
+               "value": "'ralink-dot1x'"
+            },
+            {
+               "name": "EMBA:sbom:8:confidence",
+               "value": "'medium'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "9be60cc8593325fe8c089d73ea25dbea"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "8efe8b68d72adbb20ab320ec162be27b0f0f40ca612fbc03628f5b8113c7bca6"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "321af9b0897452ac094e75e1727948436c70d12c3838dc25f854913381cbf25a28786a6aadb2925a38a6c352469911533f6d7257ff8c2f86721e17406f322771"
+            }
+         ],
+         "description": "EMBA SBOM-group: user_mode_bin_analysis - name: ralink-dot1x - version: 2.6.0.0"
+      },
+      {
+         "type": "library",
+         "name": "wireless_tools",
+         "version": "29",
+         "supplier": {
+            "name": "wireless_tools"
+         },
+         "group": "user_mode_bin_analysis",
+         "bom-ref": "36ef5f99-a066-46cc-90a0-22371b5a6de4",
+         "scope": "required",
+         "cpe": "cpe:2.3:a:wireless_tools:wireless_tools:29:*:*:*:*:*:*:*",
+         "purl": "pkg:binary/generic/wireless_tools@29?arch=MIPS",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/iwconfig'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            },
+            {
+               "name": "EMBA:sbom:4:identifer_detected",
+               "value": "'Wireless-Tools version 29'"
+            },
+            {
+               "name": "EMBA:sbom:5:minimal_identifier",
+               "value": "'\\:wireless_tools:wireless_tools:29'"
+            },
+            {
+               "name": "EMBA:sbom:6:product_name",
+               "value": "'wireless_tools'"
+            },
+            {
+               "name": "EMBA:sbom:7:vendor_name",
+               "value": "'wireless_tools'"
+            },
+            {
+               "name": "EMBA:sbom:8:vendor_name",
+               "value": "'wireless_tools_project'"
+            },
+            {
+               "name": "EMBA:sbom:9:confidence",
+               "value": "'medium'"
+            },
+            {
+               "name": "EMBA:sbom:source_location:10:additional_source_path",
+               "value": "/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/iwpriv"
+            },
+            {
+               "name": "EMBA:sbom:source_location:11:additional_source_path",
+               "value": "/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/iwconfig"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "101680740922e5b4e9221aabdd7f3e62"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "c55196dcb5768e7ed5b82fae32ae177dfe38c21b7ceee06eb6ed8f5dd2f72d95"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "80c574f34f2f0cad523ea65f5121b7263dc869aafdaae41805c91d9345ff1c82e95e35e183c773d1a275c1394d52c320f2189a63613110a21f0c740e345eb20e"
+            }
+         ],
+         "description": "EMBA SBOM-group: user_mode_bin_analysis - name: wireless_tools - version: 29"
+      },
+      {
+         "type": "library",
+         "name": "afc.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "0b8b3973-3ae4-41cc-929f-a409570566f6",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/afc.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=fd61e021c27ca37a6cd2853ce3b66e8a06938940, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "dbbbafb8b2610bb5336bfc60dc4b20c3"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "a33d68b3d414ce50892f029fc54516492bfa6423ad142d34d3ed65f49d990d14"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "f43868fb66d29ccceb9b9e29ed913154a1fd457b70e37d502972db90f08952776e816517a4cf5386128b159cd5299dc5589184c285bcdc1f65362c49fc606134"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: afc.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "afcd",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "e275871d-a43b-4a2f-b820-4a9bcbac6262",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/afcd'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "1d958f296a913ff0b1d5405eaed8ce2f"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "a08b4b0fbf71483072b4b8c3d502b781ea5111882255d6f37184ff4b2b7c3f2b"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "b37816bcc0e8d4fe3641c0478adafb604fa86f93a7f1a17c34d1d4ae7c9d3cfcb9c2ac5bf810109356bdaefef7db2caf53cfca20268b8e5f42c06cd235a662ca"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: afcd - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "ated_tp",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "c3673e88-d874-4f08-8cae-133b557903a6",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/ated_tp'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "93981fdd0acb62eede7b74aee124fcdf"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "16b3112f48b051e6cedb02f3cca583e701d582e82a9e7ae7e6b80b94b9e1e4ec"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "8e824d7eee1ac928b34f9a3a44e948a5ed00b230929d3e790db731680f83d33d5cd62096bbbd507595e66930c0933516068be43dc04dcb18603219b74e27d22b"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: ated_tp - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "cmxdns",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "5031cf79-6d01-4a0c-9502-c10c4b050651",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/cmxdns'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "07e440f0a811c8fe6eab5fd261fa463f"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "a267dd44a0c575ed9d710b936aca49ccdb2db4f9a5a1c972c9bb8e205ae4379b"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "81f1dde4107bc3dab3cbee3144c78dd721ce75809ecd3f7b07287cf3092a30e20b935099b89cec5be534f9cfb2ab2f552c484bf2f3f4fb4021695c44df30505c"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: cmxdns - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "dhcp6c",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "f4c06275-9490-4783-843f-69c27213ce21",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/sbin/dhcp6c'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "382927a5eed0b20719c03df1ea7c4688"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "6dd146e54baf529b128e598e6ed1ebeeb85e2081317ba2440fd352ec30d6397a"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "488ffa7c94aead72b2ab8d4022e05644f674d32377f9a76bb2c398be2874b34638a30960ee367dc060f0c6125961c172a30d5b3a243b0e4218294cd5280101d7"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: dhcp6c - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "dhcp6s",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "6622d26b-6ade-46db-8d1a-37007e6eb46b",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/sbin/dhcp6s'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "fba9ca65b7b1666c81290c8a6cbf8637"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "3bc0965f1a599adbe8c9e03600ce7c1560e4e251226a6fd6b8f82ac596a52313"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "714cf4f96dc79feee6eaafebc3ef500a0dd657916e585fb6491b4251dc0c38f5a8af19679bb8cfc90629a97e25975fe5599e8346211139d2a2308f818e1d2086"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: dhcp6s - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "dhcpc",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "ae5f0c5f-89c0-4936-a881-2a8502c45d59",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/dhcpc'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "3aba50a693f4c7ccdd15d9a86ad3b873"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "160d557c2157ba256b989df321be5ab08e6a044f333b8f9c069b5dd431709c59"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "3ba84b6a4e98e90f60aa7bb785111b6c64662967ef7bc2846d99f52cb996995ccb8cf4146992bb534770ec81045b3c962df5b85404bac5287030c24feaccf701"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: dhcpc - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "dhcpd",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "23c7f446-8519-43aa-8208-c6c15eabf259",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/dhcpd'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "7ca6fb928560853f200a34fca21a30e7"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "3632ec72b54f6c44fd4d984e39134513a1b3fa016c09899ccc50a7264472e272"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "4d82e3bb1e7e6691d9aa7b3a42210d3c2c3c2c0e39c0f071baaea074498295a0a9e24407fdc6dfe196cfcfe8764ce16aa23d8775273b7924705788573afbd4c2"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: dhcpd - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "dnsProxy",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "e6e1ad75-4d7a-42a5-941e-6b1ce4a63b24",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/dnsProxy'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "c3a3bbf9cb5d9a700190063303d1b6e6"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "aec9166328361627f6c8c40e913e2fc8bb1d04f7971d18c28ea8d1c610c1e35a"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "06c08c1c4501f2b1658fca2f7fefc801f7d3bfcbb132f9017d142b48e6f84f89428cb85e09cec039cc378dcc9341b9e3d200e4292ed4752412664034e57bb7e0"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: dnsProxy - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "dyndns",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "4ca5adf5-92f1-4ece-ace8-e2ca39577a6b",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/dyndns'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "df8d80d562273c6ad5734c8f4c826896"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "e5c20eadf7222a235c73c335243f2ec07973b86be7fa260dd99b0649c53df511"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "8a78d7868cc7792ef0dc0abf7e0b7bf4b918e9546e53a5be1534b37f649f25742c8d8330d14658b53537285c8dc406b3af1334c0e26b9bb35ba13ef1e5cc96ee"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: dyndns - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "httpd",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "04f9edf8-df8a-48ee-afd8-6de6ece6e397",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/httpd'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "5b309e6e80a59b2824b9a03c039369f9"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "5c7eb9d5e204d4bf529dcc4e8f60b3881cdde9b0fec6a2311dc658a44f06e461"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "6585b1b9c8acb793897a2153874d281b373d35fbf577d3d6e86259f15422446e30b8d968c58b38278ee5e36145fc33685e1e26d4255fca81c391d9f6e076e931"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: httpd - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "igmpd",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "29f0643a-8099-40cc-8762-821f8136f79d",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/igmpd'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "a2dc241a8a81ab3964b603e5a02da35f"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "4d8b607b3a6fa09a8f460b88d9aa1db3b61118923681fa296f1890e8e1523325"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "d5284243283d776a8f69ea751d856ff8aac960eb85ed941df76594ebb47f7609c04a84a9ef500b3a92e4c2a91794f7a6e9be1778f8b5a6bafec52436d7bd6bd9"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: igmpd - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "ipping",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "9a55f2d6-e14c-440c-9cb9-316b956fadd5",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/ipping'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "75c279f7ba37cd6ba6c31d368d9f00b1"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "39a522b5cac411cdfa68e85837c4815bd492ff9507239b786481c8e6cfd5ec66"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "03247a5dadf8220e94ff4e31dddd4c55c1d449d241d8870cfb53ae5397c67b956f7023f61f3828029033c3651ece291e7ce3a894faa4ba42c347c1b8da04042f"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: ipping - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "ipt_STAT.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "e2322201-1235-4034-829a-6903bd33e19b",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/ipt_STAT.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=cd518a695ca10a277afba6ae161d4d7f3ab61b79, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "d1fff9cc87acd9a892631732b08dff0c"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "b1544ca73d16a30bf9616a80c114076529f657b8d048c98bd475749bf57d882b"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "34ec9f05330311256d0473359c340aa943051cf1a11e81829a7e3506c34822ca477983facaebd9f0155b84d0a651cf3e59b59b4941eb4b3ef4e1a0f37c6141af"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: ipt_STAT.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "iwpriv",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "f2cefb4e-91f4-4b0f-b2fb-dde73f16467a",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/iwpriv'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "e49faff2152fbe588f1ec55472611547"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "336822e7aff4c26d6fd0f238783b0860e27f5957debd205afebbb194acce9fb5"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "3fa1030bb479335d50d52ef19a58d7f63c1b3dcb1700aeef293b73ee5ea41be217f4a0e504cef89bd059a7807ba7f6b7623eaeabc47ccc7bbaf2659985028c0a"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: iwpriv - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "ld-uClibc-0.9.33.2.so",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "b16eaf5f-7498-4d76-b5e9-462644a08a79",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/ld-uClibc-0.9.33.2.so'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB shared object, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "cfdd8f90310ab2a36ff867aaea67fe58"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "8020f5d379801bc18c01f7850580557bd0d4d6eb59780e8fbbe5303b7e606e0a"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "cf3a7686bb3c7a21a0a26461644fa123100f9b6663b150d24d999bef86f7cc6207cbb1a90d696ee5551c39e30c175d96d46bedef20bda031a393a355c64b2fa5"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: ld-uClibc-0.9.33.2.so - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "libcmm.so",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "4603066a-c2c1-4af5-a6f6-bd3509322511",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/libcmm.so'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB shared object, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "4bbd369de46cb2fbaab4e7c9df68a3c9"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "8dacadd1aeabb7a34d3e3e9f1267c3c7d3661723e77109ee0d18efd988d48dfd"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "e2e777bfde7c1566f7ea33bc9057f0e63633f779549efe3f4df6f70ba3adb7f4ac15b7255aff003c18ec5058a684633d575f045b5be0e98696ff8a7a64c04cc3"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: libcmm.so - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "libcrypt-0.9.33.2.so",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "894330bf-8e81-4480-868c-3fcc58956f48",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/libcrypt-0.9.33.2.so'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB shared object, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "b856ce230cfb675ad028460bdbb4dc3a"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "6087b082920f4e16de6282da173573981239e0ec94977784e707570675c10959"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "6e62b914cdedb3711e40e6444f6a6c92a9bec35cd0b6d26f12be35cfe6821c03f2ebc473dfa84eca98e7423998d0765b0788ac4f779c862d7bfbc1ca44950570"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: libcrypt-0.9.33.2.so - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "libcutil.so",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "df2ed1cf-66e3-419b-85f8-be06363bdfff",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/libcutil.so'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB shared object, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "408391819b0ba82549de20d602625d41"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "57ef300cb1f3edb229146cf4721f8394032b228d1b05970ebb8bc24ef935a674"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "8e103a2e1e2e22a11deb407a863b3feb1849cc212c4c75baa0dff825491a15e8b55a257ef2a27f15bd32c75579c6a2195ec97a987dba614a0c0cc4af37673e79"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: libcutil.so - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "libdl-0.9.33.2.so",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "f39e633e-3ebc-4a06-910f-18fe53d5f48e",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/libdl-0.9.33.2.so'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB shared object, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "7a89d28f04714de8e69b980d6a82cac5"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "1a99452966fb2b00ce99da5da1dafdd2b39cc47e5edc54849c966f83afb51e1f"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "1c5be003be52cfbefe67011ee95ed3bcf1ee185ff18dfd573367244c0dafd0245a3dc8cc526476be5af73e25b93ee69e38c55c4543435f00da02c98423aa7539"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: libdl-0.9.33.2.so - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "libiw.so.29",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "8fcd63c0-f2d8-4274-8666-712f4ea16df5",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/libiw.so.29'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB shared object, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "36e0153fa681781772fdc31c2a6de3ed"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "ce164773d65f5ead1ac0505733850db9cd6136b51c2fc1f36eff64d4a8e467d7"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "a53e456dd503d7b3523e71ba1b81b5fb615595141420a927950f039ae4fa41cc95f1e200679240777c005e8880bcc1af13e44b1be9a90b210933c67e519efdd1"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: libiw.so.29 - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "libixml.so",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "b6d6ffcc-1142-4945-b200-d0443ea42905",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/libixml.so'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB shared object, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "e2c295f2c41745df69cb1be01b0723a2"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "030bf91cd7b1b18756eb8925f8cd1bec58240c4931520f93590f4960d4f0d7cc"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "e1d9e76f65b51b6a1b0a8a86dcb1615dd74f5d66c78d466b8ffb9efdcbffe229b278917efd0845c381b8c73572127cbab246628840179aa0252b76420a9b7d46"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: libixml.so - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "libm-0.9.33.2.so",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "c05febf0-9d82-4332-965b-66dc547d933e",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/libm-0.9.33.2.so'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB shared object, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "8dd80171663167dc6ee9bbca934929ae"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "fe53dd908d753c4d7f390b42b281bff7315b7cc7d0cc8685f7e023392ed1f152"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "357010b873dbe39158d7c11dd269f0987cf117f349b4e7bd66d28239266ced00383596d0aea4277e603535ff4ad3962667c5df8a7891f89e763578651b5f0547"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: libm-0.9.33.2.so - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "libnsl-0.9.33.2.so",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "c3c5441e-bcd8-4fff-a055-13638392c58c",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/libnsl-0.9.33.2.so'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB shared object, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "f8b34a46b2355cc845e6075304a51ba7"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "bb26c4ca4a48e6355dcee1d873cdaa5703f4dbfb9152eb2036d639d2989dc8cb"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "b078078596974b6bed194a60da2e7992b19d889533777c0ceffb9d4222a271b107a0c5e045a68c01f02e8bb7a6d78b51683695deecc5b52706f98284aed41569"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: libnsl-0.9.33.2.so - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "libos.so",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "91dd4e57-22b7-477b-8d7f-621b2ce27a3e",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/libos.so'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB shared object, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "9774701bd5a7461dff5e2f5520bda929"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "4d23a53cce4ffe88eacc87241d18ac54bebec01180a632fe3f4a04b0eb68f642"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "1c36f9cc8b02daa5e5c982ae56a2e2ffb6a31f860f52e57e68fee50e410aeb6d47eda80e9e4ef7ac394f4cdff1842c784e3068122cd9739fc3b9a57e339d9381"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: libos.so - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "libpthread-0.9.33.2.so",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "c71c7578-0a65-4bb0-bd94-dfb37b149cbf",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/libpthread-0.9.33.2.so'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB shared object, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "316fcd027aa8921ccd688058e2c1b59f"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "e2de5477efef7f30516cdbe6bf858e1126e5207dc68d4fb2e600b1c62db2917f"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "a7bc556af6d8bc9a4655661102dd158ffb3309514c33723788c5a9b5cc8394a2be85501ba8b28d3168af4f5c4db325d4eaff0c97a596f2004c93c45f6d374993"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: libpthread-0.9.33.2.so - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "libresolv-0.9.33.2.so",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "068ff0c1-4fde-4997-a817-5d426833e0d7",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/libresolv-0.9.33.2.so'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB shared object, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "861bcedd37c1dd1d7c2b38844bda452b"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "9487f5d8f69523a033149056d83419ab81ba25eb37ae6280ceff1b831433db24"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "fba1db8f6954f43d3eb68a21a486fd2b28581232c97cb5b27ba715dfe10ac293380a38a3ecc92dd542ca5313884c2164aea9b67f2b8ef07c7793e901d4708af0"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: libresolv-0.9.33.2.so - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "librt-0.9.33.2.so",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "19342d50-e583-43ff-b943-1cf4c9ee61cd",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/librt-0.9.33.2.so'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB shared object, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "0d1d567b9134334f44bab8a7783721da"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "4990a47986a8e1d98b2f291fb54fcd8f1fba6e9eeeb3cab1c14d5389bf9a3fe4"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "eac07e9dccc3a273a6a803026bcd77e3efd9ce1026eb54c98ac1c9f7122f661edfc6c8f97194d5bc327331d2c992a7e4bb443f7980112a457687b7dee05ec179"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: librt-0.9.33.2.so - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "libthreadutil.so",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "6c383c26-3ca7-4670-a751-50f1e1b2022e",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/libthreadutil.so'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB shared object, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "5a89fcd10c81b77797c3123e2229e2db"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "149b2e72a77cd264105d2616f49c76ff7b50d52321d6ea39c3e8643fda54a000"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "38e44ed8ac4e2ac990a71cea9205749c9ad310cb5b632d1ac7fa0f488bcd81a4393b84ff7a0c88be6c91698d94ed79cec3b21f0d995470b21ecc6c484217c9ad"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: libthreadutil.so - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "libuClibc-0.9.33.2.so",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "934a4fef-7dc2-410a-927d-17873d202c8a",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/libuClibc-0.9.33.2.so'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB shared object, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "83be1028bbac15c1405281a2c4d97a5f"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "8a512941a4b1ac45dffb48c1da17944d10e186632adbf4af55bd6b07ccc4912d"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "9d4a6770ff96d5a7c027091c616e6426f2a266d20c1789aa0bf5458518329d685c1c277bb2160d50aa7337bef9b558933fb9811f781f5449047f99d38ec65128"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: libuClibc-0.9.33.2.so - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "libutil-0.9.33.2.so",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "a74cae8c-6ed1-4b17-9281-02b7a581f0f3",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/libutil-0.9.33.2.so'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB shared object, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "d1c088a0061e345494c6360ad9cf1204"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "9535c2c3cd67c88206320e592ffb0a39a12431953263a40492432b8fc3fb80c9"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "7827680765d54f5a56b8af65bf4679b7b2938214db720b2a9b468e2ac17e76b2ae363f7162c547cb3d4c1ed125373674686d36fa5e99b9f8d09ee71f0a3f643b"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: libutil-0.9.33.2.so - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "libxml.so",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "5727d12c-7024-4eda-bd66-97cb1498928d",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/libxml.so'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB shared object, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "6aa81f72d1c37c175f9bd5747ca8f2ef"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "6a42e4c952b67b536bc7729284cf78871896614a8e1e2109749dfc681cf1a31d"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "8e74162359aebc8f2f2f30a15ed2daee87f746d00d04cbf23427f1b59ba9bc9d80de2c73344778730e7905793f08f00f6de83589e4e392e06629d16f6b4cb433"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: libxml.so - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "mii_mgr",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "c1b86ac0-b900-4b10-ba1a-48352fa2c8a4",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/sbin/mii_mgr'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "944648a3345ca17a1d7f1d786be7e9d4"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "37783050110029eb20cfbe8c66c1a2a5b5f68c3c580c14762bbbbc973b312f09"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "316a2180a41d4dfadae853a69a0dece0508ce048332e4c6f9a3107f026961f6e88949b1591a4c0ecfad6b125b3086c7dc4104b69a23c6e7c8e89ae5c3e7fae9b"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: mii_mgr - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "mii_mgr_cl45",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "0af52068-486f-4e64-beb9-af1cc36c8a64",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/sbin/mii_mgr_cl45'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "6f631e6224984ed1836033e1983a31ad"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "a8d3c04660425c494beefd556c5ef5b3754341de663a7e160ec56764abf3c30f"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "c9fa605a366ac48acd14ae5de7f40db7c03f861945cfaee6bb9980ac0147f66e851d7d3536ee9660a1816b604a9f44e31b75da705b6c0009f42dc7324dc9e0b1"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: mii_mgr_cl45 - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "mt_wifi.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "d380dd0a-887f-4ed8-96b0-04c61069973a",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/drivers/net/wireless/mt_wifi_ap/mt_wifi.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=dda69aab3ca5f747a216f4f949c050b53013e877, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "745c6c2f797df16fd339184710cc332a"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "8302c797c4404af695353c52fcda5c4d60d3ad16ccf76d7c3d656d127dca7d1c"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "6493621092ebf0061d4676c8dede4fbca4a9d653a07ec26cb0e3af9311421effed55062297d419a31f71511acad94af7aeb808fa0253c631595115d36a4a14cd"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: mt_wifi.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "nf_conntrack_ftp.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "ffd010e3-bd29-48e3-8d31-ee381e9932c1",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/netfilter/nf_conntrack_ftp.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=98dbc9755a477dcbb28fb8bf09cff86a66253f39, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "7dd619ca98f5c1e87b9b5a05f4ad2a60"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "fb6eba3d988a5671936e6fc7a5a576eee47de401bff3d73154d50d70dd8a0c31"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "c5ca59b09493e1e6c729196636ab8ce43ceb070a332d98fc80ce696bc67a94d9cc069ab2a16ebb45f919bda13beae19effc15d6a4decd5cf1edd6ca73ac59cd6"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: nf_conntrack_ftp.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "nf_conntrack_h323.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "8fa2f7f0-c70e-43d5-bc51-9ab1a9d533c6",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/netfilter/nf_conntrack_h323.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=05105fd3d7db394051a9766e0516ddfffa6baee2, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "070a1d34ef52e93dfb9b468f93957379"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "e030851cd5c084c075b149edd237016edf122400be9c685b208979da1d6243c5"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "642acefcb3a5a4e7ea245f3c0591aeb42a963147717757c93399fb305a4c7d7dc3a96831326cf424536192870178ac1654c4a7705319bb5a1b1da696f6de039c"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: nf_conntrack_h323.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "nf_conntrack_pptp.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "31e64549-df8e-40ec-82f6-dd5e6b75adc6",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/netfilter/nf_conntrack_pptp.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=3d639a4131371f2bc3eb41b8bea652e0d5d08d59, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "303595afc4f3b08ee50b934b3afa0b3e"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "8796dc4045d2360cf3ab44da725b5505f28fdaea7e84f4badf15741e18c50de2"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "0375f648abf333b9dc78ae985ed1e43fb080425afea3843f178f772936660440e666fb576fe30ec194d0ad223cccf2350386d3feb7b1dc7ecfdc577dd473c39a"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: nf_conntrack_pptp.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "nf_conntrack_proto_gre.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "13a9a555-8bfa-4ecd-8148-cecbb243dd65",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/netfilter/nf_conntrack_proto_gre.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=6bb19e168896cb3c8c45bc3ad8b67c6b8c5c0535, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "9e2774ec5342cea0890b7ae0962130e1"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "6c173a932d1a1479973db2452401542a20cc6361af463cc71870de5913f312e3"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "aae4c08f5deb21b55cd2060f3e5adafc702aa2dade98b4559ebc2172a3d223e4a79bb589174f404d4ab7556cc311d3561a19c20e630796b2ac975675db2f6c0a"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: nf_conntrack_proto_gre.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "nf_conntrack_rtsp.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "53aa23fa-a4e3-48bd-be64-6602294c84ec",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/netfilter/nf_conntrack_rtsp.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=944c5f66a22a7ef29eec4594ea1199054f22d3cd, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "96e2d24747872472d91c9b22844f662d"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "d0f863dbee4afb533e6a21b1371500483f890a513c2b608e7b466fc0b8d03000"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "5d5ed0729e1ef73feecee224a689d24f6dd1f0dcfc6c040e3e5df5ac6be333c5fb50910e743da7509bf7a1569532fa463c10eac80c3b1d2897e16d2d21e00caa"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: nf_conntrack_rtsp.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "nf_conntrack_sip.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "ee88998c-d429-4f9f-9885-d49ad262faa9",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/netfilter/nf_conntrack_sip.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=26ee5a437051c12eeeb01d8c791b5038bc7b319e, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "1c29413516bb806aec37adaa2445bd42"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "dcf99ff4a6fc6213cf1f4b6e101a5c2c3609b925892e00a9af921b2ab025f1a4"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "10da3a9a653c32f0f28648d5ad9f660c7bf8e4f32ba9548e05f0e1140251390593a7e875b1ec81ad33797bb5e102e69565f300bd091fc04d3182ff7e0920385b"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: nf_conntrack_sip.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "nf_conntrack_tftp.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "7602427c-d0a7-4acb-beac-032512f63509",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/netfilter/nf_conntrack_tftp.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=0291b4d8d9cb4ba4d97223ad379369981549b144, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "0b9c8ceef48cf5c1b363c25078fc4a8e"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "2949f68e1a4cd2e0aa9607aab46e6397655014b0a3c9c878d9148054fc21c130"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "16182fd397642957e042fa4734fefdd798d82ba09ebadd98fee88a40a7e13dc8dffda211c1910238497b78529031643a96f39dc67fcaf38a1c1dca7ab502628e"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: nf_conntrack_tftp.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "nf_nat_ftp.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "6bea79ea-6f4a-4259-ba94-aad009ff49ef",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/ipv4/netfilter/nf_nat_ftp.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=f5f8970295a89b00676247ac59578af1a0086bf0, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "6401422fcef0e57270862d109459d467"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "82fba59b6202a8acaeb64d91a0c9cc63b25a9b3dde10c677f9fba73ca1e04f99"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "245a6f874c116404ae9ff6fd07b3b28067552b27b92c7e32f207f643643de5c8ece909c6548379d7802c5bffc7e8dd056107e52231146bdfa479b250618415ad"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: nf_nat_ftp.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "nf_nat_h323.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "196cdc6e-c787-477d-b383-c7129d378c3c",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/ipv4/netfilter/nf_nat_h323.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=8fa52d08fd7dcaa8ff0a80ac2345c6b22b182123, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "126694ce1d1efe1b67f116fd3ee974b9"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "ac08712a179cbd7bb9c142721b625755c2193ad8b235f32ff0e84841e6450ce8"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "a79119a68028aca8f1f3d1bc124119c39df42383cb180336eedb381124db30047f838b44f3abf296f316bfd6c30592177233a76d823a5c64e90a56a9bf1b8a02"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: nf_nat_h323.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "nf_nat_pptp.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "484178b6-12cb-4453-b98f-81ce63b46b7f",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/ipv4/netfilter/nf_nat_pptp.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=cb0bca97b6f6f0ffda282da2ab599e933e48a002, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "988e44b3bc4c4f199aa38b196d6569d4"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "c10d0574fcd7ce86f18fd561f927422a29f6f7c5191ebbf171738b3365237781"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "1d3b8acc7641e4715f92cc20b90c1dbb760eaaedbab74fbc2a1e4e9cfc3319e0b3a194f4ae733f4f1fed41e0fdb54f16b7c72b6ccef0852cf48c1a2b562fc73d"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: nf_nat_pptp.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "nf_nat_proto_gre.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "9e775cf1-98e8-4c41-9ec7-eb35ff1b83dc",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/ipv4/netfilter/nf_nat_proto_gre.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=9a2792109ec8f592c3e31cbca24e9a231e65aac9, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "371528bb13ccdb9ff0dae4907d0b55f9"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "c8088782a3a7b17bdb55a2ba86071d5deb36c1487ced184e32da1f81b374792a"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "97717b4bc75b1cfdeb646a1e90f21aba070b95b4b13f178113ba065c6a60166dbbc0abef2028e71a43e9b5d2ef867e7bda6005fcb226702029ced1b46bd442e8"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: nf_nat_proto_gre.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "nf_nat_rtsp.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "dd44216e-4a1c-4d3e-9bd3-34e8da4de8b0",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/ipv4/netfilter/nf_nat_rtsp.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=947b8608bb390e46002a4112b9a4b08188db0e20, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "82096a59f4ba124998e6bb780d3307e5"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "a5da2a7eaf5709415cb17b94543a41e8495af95b942cfcb334adc197673f08bd"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "4b4e61d47f38aa815f8b6798bcbbdf96fbad36c49d4cabcf21830b76563ab286aee9281a341cb161ffbee3fb3939ebd3e3bd4c5b71b0bbbd59e4cfb25da1e3f7"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: nf_nat_rtsp.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "nf_nat_sip.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "34e4f87f-0a70-4cf2-a57d-7681530d5fac",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/ipv4/netfilter/nf_nat_sip.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=9cefa339ff47ab9b45cfeb6f74fa1d32f0bbc110, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "ad85884a0ac1af10df059cc34ccb3c89"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "b2eeacbaa6c0ae6ea0eede8a69ae1f121f29afc5087be9db2ca7d335027a74d3"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "be01fde103561915b21cdfa1c9cf6aa22356c47195d826b351558dea34277e47e2cb474e83b0871d7c420ab2dfd68fa55b2ab75657360bbed5ce161d129f3f51"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: nf_nat_sip.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "nf_nat_tftp.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "f8f1ce26-396f-4290-b11f-fa7076e322c6",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/ipv4/netfilter/nf_nat_tftp.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=65c18907e6e60e81dc3ede5addf3bf9e94a4f4e9, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "0c669c617672ed063c872c5d56131091"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "b693fe499a3a61aee055019f2ba47490cf38b172c2e7df36e09588e85a91b3d7"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "3a8b48124873e72b5e1eb9be26bd6bda2fe3b92019304a253123806afe8f9e09a17cdf213f16b4440a9a480161a43323dc04c934ff3b3eaaf303f94191fb1196"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: nf_nat_tftp.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "noipdns",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "6a910c05-65c0-4e6d-8978-ee38f58aacb6",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/noipdns'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "c5dbb07f83afabe9cc97391f1903e063"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "6723520472b32a7447814df5043e1a448df17c523991e26c97412fa968c1d208"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "f21f2e3d1ae50a0a65b26f16f85665c0b31b68a70829d67a722c44e5f6700646b10ae2c01560634e28066296f24eb0986458b5dba4069f588e8b73a87d765538"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: noipdns - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "ntpc",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "b7df2a3c-c315-4610-9a19-e7197a263b77",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/ntpc'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "62f305873e27629a87efc0f3187bfa19"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "7fb8fe077e862c69fc63c45b9fd1f82f699e94da8977a8aaff594b27294b8981"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "b0f9974f65cf74b816d2265d5ca2cc21197065bfc0e970cd0c8e59fa4471cda6a18bef8769180123a08774b5d136b7ab72af6eef42c6a763782dd5392b56ae37"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: ntpc - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "pptp.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "4bbdd485-752a-49ce-8e67-d8da328c817f",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/pptp.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=b64bd6416ef54dc272273032eae7eaa2af50072f, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "b62546f197acd0403930c8bc64778a2f"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "d7fd9b8f0defffeb9e33ebbc43c99087f36e4d4cd53503dc743fbe8d57f7a3f2"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "460bad2ee17941e3f30cfe560dd78d3a1ad5a345ad65005481e7758afb3b0125b337f51d14d46b101edf9b0da3121e482c839720cc490a2fc63389c652c8c6ec"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: pptp.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "pwdog",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "6895defc-96ff-48e1-981c-bd13c966ee6a",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/pwdog'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "fbd84a630e7e97d11918f097ffba46be"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "891d63d160d61a3c80757c1d8f3a50ef2cd25f5dd57ba35f6e65a1df95a30464"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "b6e55a2bda16c156051543217115f850846c94ca0cc1789190ba6ef7f6c6123012fc022e89def9e4221acd2ef56ecc2f16be30e00c913a942b279afcaab73927"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: pwdog - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "raeth.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "59bb74c2-38fd-4881-ba6e-60a108aeeec6",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/drivers/net/raeth/raeth.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=719169ade8d709186f466ab5d9fe038ce58c4d37, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "34bb6917f65930a2dacbf8becc92626b"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "d96df6a01bbc6b46b213884fc9e45572ed6fc7ca7e53e057ac7860a030300fed"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "6234364b79435cfb1f7a144d01abd7fc0e702bc312972285fc9b1595abd7883e006b6c8a7fc481b407bb1909816608d528f7a7d7093db4497a9d1287007410e3"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: raeth.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "rt_rdm.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "aa3564d5-6c66-4e47-859d-48ee6d06e78b",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/drivers/net/rt_rdm/rt_rdm.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=dd92ef50d4851ac7a161b3322e80fa4383d4d955, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "94898afe22ef8e43cd00dbd8c9a1b4da"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "833c5ee4f18f108d4e4d5fadd84af496c12c02145390770c5a30181cdc371bff"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "c819c7d933d1d579a67793f3c15f98782406174054a8c08005ad2b3ff8f9917f4e8b049a6e4b5ae0f3421f11b96669ea4a1ef494d49ec6a8c17eba60b12b0132"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: rt_rdm.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "shortcut-fe-cm.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "cce7a276-edfa-434a-b38f-6fff91837fab",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/shortcut-fe/shortcut-fe-cm.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=6f3462cdc9d2256cedc3244dbf202670efd86b55, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "f7a8b5f0260d34a36e4f28b57c5524b1"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "2a870fea9514e71be4d90bf9d39cb972decee885d933d6214798671abc13ca27"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "34bf653632a88fff3b56eb351dff7f8e89172bc4c324b7ba3bee7fd2379171a322d7f6e027d24158849b4f95a50c5009ff668ed8a2f8b3ae38512309bdc98218"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: shortcut-fe-cm.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "shortcut-fe.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "34f5c411-bea2-48bc-b8f2-cd78adf9555f",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/kmdir/kernel/net/shortcut-fe/shortcut-fe.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=48d3ce29f2ce43db52d16bb40c438bc3b04785b9, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "a61a902480eea01c26b3fdab6b657363"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "d920e01ae8b852e735b44d25bc90c4a6123bb7888d30ecd01b1c0efa509d2e24"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "6b3fe11789fb9ee03a76338488760b382024df41bdc06978538f8c39bcd68ee9a0f77de6b8e50e220adc81e9c1fd358166dbeb4c3ff28562ba84e5cf70eaedb8"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: shortcut-fe.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "switch",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "de397b2a-c6f6-409c-a408-e66668df1683",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/sbin/switch'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "344509e7695c215b8228f66d964e52cc"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "efa53e22a14237dfdcee9d00b663f13ed2141f059e7553b99eb4acbea21a82f2"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "a808ad1e28776aef58fc16e9f7363cfd0c66500f7782d64a1a2d0f21847b2f21e2a731a0bfd218faec42029478e1142c0b02e8f09b33f56c66f0f0b507b37040"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: switch - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "tddp",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "7a0fda64-3922-4152-a20c-fdd5066c9625",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/tddp'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "e19e3cb4b897cc2946888ffa50be3597"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "0beb4210dee83b5cc22c4da4b4c2eb3cfc8a9015101a458713bc54fc971c38d8"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "ca6eaef91d371ec9b1a5cefa1f4b33df8c188e1ab8f8cc47cec90a6f6970ebda1c98d59c45acf76ad7b304e30334db2ee11d619a633dcb20750957b8fc83ed27"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: tddp - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "tdpd",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "9630ac7c-8201-4ab2-8a95-b146396d30ff",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/tdpd'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "cbfbf117a5e89782ce2fe0055cc4335c"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "831577fa683b465b1b1611aba501dc0a4468eee763a8c8dbfb452ab0888174c1"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "551cac0c9e2abb3563d530f7b69e03320eff00e9eb0527eeb76c4e5b6c55ad6dabcd1de7937687904363958667b5e7d515895e61c1fc224aed8e1d7bce52f2d3"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: tdpd - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "tmpd",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "56d4f6c5-307f-4fbf-96ba-7ba8a9ebdab5",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/tmpd'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "1aedaf29a5890befdea866033bd8516e"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "eabc9c8c2bd67363a6b22254c9464bb397852eecb295f216f1f1f998729ee022"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "3d57090811dc3c2d81c30a4a21f768541bf5f30482e5f44dcb3dc281880f605ba2261bed2830c735eae202ccaeb0cec08cbe13ddad805c8cc1f97f7839fa1b73"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: tmpd - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "tp_domain.ko",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "9ee70beb-1d2b-4241-b610-45d18d620f25",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/lib/modules/tp_domain.ko'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB relocatable, MIPS, MIPS32 rel2 version 1 (SYSV), BuildID[sha1]=a3ecd2120321b375e2dc0c291356a53f3f93e327, not stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "96a19825ae4392eae73090142a5c4032"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "fca75464fedb5ce911867b5f34be26285b78f17ba88e3ac783fd4ade555cfe61"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "a0276fe178b3040ffb49f663ad126b056ab9cd735685f9cbc74e5b4567b0cf8ad4f322790433c3d0d9707a5473b183da3dfd9df31ec2509c453d8379697fe3f8"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: tp_domain.ko - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "upnpd",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "38ff6283-0827-455c-a936-6cc9eea06e0f",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/upnpd'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "e481024bdb8ed83ea7ff99ad99a68100"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "e98afafc71971d85d65076a0bb71764f2e5cbd68152581fa09506aad6fd06b34"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "0299ea5644fafe432c843d0ea05c798af84222c2078e0dad0cdf3c702c6dfb939bde2383c32e88c8f832b1412713a5d75c9d4ad0b2538d293fe106234644af39"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: upnpd - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "wanType",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "4c76b21b-b87b-4f1a-aab6-34c7c54b2de1",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/wanType'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "2c323bd70f82d6dd69a3b3d99deeb480"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "a6d23859683ddba3597a2341f345affa698489924d4141ee11b1f7aacfbfec8b"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "3e29388950ecd2b9832e7b0fa4fb80f5b2e5f0605e30f5b803930cc72ff5ae523047e484752d76035318c7bc7c70e035107a7ab773d8e3e160d6b5e72bc81bec"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: wanType - version: Unknown Version"
+      },
+      {
+         "type": "library",
+         "name": "wlNetlinkTool",
+         "version": "Unknown Version",
+         "supplier": {
+            "name": "Unknown"
+         },
+         "group": "unhandled_file",
+         "bom-ref": "ef9f233a-5cec-4dad-a19e-45dac44a75de",
+         "scope": "required",
+         "properties": [
+            {
+               "name": "EMBA:sbom:source_location:1:source_path",
+               "value": "'/logs/firmware/binwalk_extracted/firmware.extracted/100000/squashfs-root/usr/bin/wlNetlinkTool'"
+            },
+            {
+               "name": "EMBA:sbom:2:source_arch",
+               "value": "'MIPS'"
+            },
+            {
+               "name": "EMBA:sbom:3:source_details",
+               "value": "'ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc.so.0, stripped'"
+            }
+         ],
+         "hashes": [
+            {
+               "alg": "MD5",
+               "content": "2c19b6ce6ba0ca34dab686735c350745"
+            },
+            {
+               "alg": "SHA-256",
+               "content": "0f86a6ba87484b78d096477ebf2321bda96e50a3f81e94abc94e633e584fb619"
+            },
+            {
+               "alg": "SHA-512",
+               "content": "0f7b427a45d4e54ff61e7240ee7c257fccbf2cf76e61b9adaaa14cfe580efa82b4a019cfe8f5abe14be2c38d48d263d9d1a8cfbc4e19d3d92360c365c8f01c16"
+            }
+         ],
+         "description": "EMBA SBOM-group: unhandled_file - name: wlNetlinkTool - version: Unknown Version"
+      }
+   ],
+   "dependencies": [],
+   "vulnerabilities": []
+}
+

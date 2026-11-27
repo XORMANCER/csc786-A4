@@ -1,0 +1,7 @@
+
+BSSID, First time seen, Last time seen, channel, Speed, Privacy, Cipher, Authentication, Power, # beacons, # IV, LAN IP, ID-length, ESSID, Key
+40:AE:30:93:56:6C, 2026-11-26 00:10:53, 2026-11-26 00:11:11, 10, 270, WPA2, CCMP, PSK, -20,      161,       42,   0.  0.  0.  0,  12, TP-Link_566C, 
+
+Station MAC, First time seen, Last time seen, Power, # packets, BSSID, Probed ESSIDs
+B0:D5:FB:D2:DF:96, 2026-11-26 00:10:54, 2026-11-26 00:11:11, -39,      391, 40:AE:30:93:56:6C,
+

@@ -1,0 +1,199 @@
+[[0;34m+[0m] [0;36m[1mFinal aggregator[0m
+[1m=================================================================[0m
+The main aggregator module compiles and summarizes results from various analysis modules into a comprehensive overview by processing and logging detailed information from each identified element.
+
+[[0;32m+[0m][0;32m Tested firmware:[0;33m /home/ilabs/Final/Images/SPI-Dumps/OPENWRT/emba/logs/firmware/squashfs-root[0m[0m
+[[0;32m+[0m][0;32m EMBA start command:[0;33m ./emba -f /home/ilabs/Final/Images/SPI-Dumps/OPENWRT/extractions/wr841n_OPENWRT_dump1.bin.extracted/146DE8/squashfs-root/ -l /home/ilabs/Final/Images/SPI-Dumps/OPENWRT/emba/logs -p /home/ilabs/Downloads/emba/scan-profiles/default-scan.emba[0m[0m
+[[0;32m+[0m][0;32m EMBA version: [0;33m2.0.5 / branch master / commit c509f665117564564346c788a5cf6d3f250bf52f[0m[0m
+
+-----------------------------------------------------------------
+
+[[0;32m+[0m][0;32m Detected architecture and endianness ([0;33mverified[0;32m):[0;33m MIPS / EL[0m[0m
+[[0;32m+[0m][0;32m Operating system detected ([0;33mverified[0;32m): [0;33mLinux / v4.14.267 / v4.14.267-1-2f4c[0m[0m
+[[0;32m+[0m][0;32m Operating system detected: [0;33m[0;33mOpenWrt 19.07.9 r11405-2a3558b0de[0;32m[0m[0m
+[[0;32m+[0m][0;32m [0;33m633[0;32m files and [0;33m115 [0;32mdirectories detected.[0m
+[[0;32m+[0m][0;32m Found [0;33m416 issues[0;32m in [0;33m106[0;32m shell scripts.[0m[0m
+[[0;32m+[0m][0;32m Found [0;33m29 coding issues[0;32m in [0;33m28[0;32m lua scripts.[0m[0m
+[[0;32m+[0m][0;32m Found [0;33m3 potential security issues[0;32m in [0;33m28[0;32m lua scripts.[0m[0m
+[[0;32m+[0m][0;32m Found [0;33m1[0;32m successful emulated processes [0;33m([0;32muser mode emulation[0;33m)[0;32m.[0m[0m
+
+-----------------------------------------------------------------
+
+[[0;32m+[0m][0;32m Found the following configuration issues:[0m
+    [0;32mFound [0;33m23[0;32m areas with weak permissions.[0m
+    [0;32mFound [0;33m1[0;32m password related details.[0m
+    [0;32mFound [0;33m2[0;32m password related details via STACS.[0m
+    [0;32mFound [0;33m49[0;32m kernel modules with [0;33m0[0;32m licensing issues.[0m
+    [0;32mFound [0;33m0[0;32m interesting files and [0;33m3[0;32m files that could be useful for post-exploitation.[0m
+
+-----------------------------------------------------------------
+
+[[0;33m*[0m] Identified the following binary details:
+[[0;32m+[0m][0;32m Found [0;33m94 (78%)[0;32m binaries without enabled stack canaries in [0;33m120[0;32m binaries.[0m
+[[0;32m+[0m][0;32m Found [0;33m49 (41%)[0;32m binaries without enabled RELRO in [0;33m120[0;32m binaries.[0m
+[[0;32m+[0m][0;32m Found [0;33m50 (42%)[0;32m binaries without enabled NX in [0;33m120[0;32m binaries.[0m
+[[0;32m+[0m][0;32m Found [0;33m38 (32%)[0;32m binaries without enabled PIE in [0;33m120[0;32m binaries.[0m
+[[0;32m+[0m][0;32m Found [0;33m71 (59%)[0;32m stripped binaries without symbols in [0;33m120[0;32m binaries.[0m
+
+-----------------------------------------------------------------
+
+[[0;32m+[0m][0;32m cwe-checker found a total of [0;33m5655[0;32m security issues in [0;33m41[0;32m tested binaries:[0m
+    [0;33mCWE119[0;32m - Buffer Overflow - [0;33m1 times.[0m
+    [0;33mCWE125[0;32m - Out-of-bounds Read - [0;33m13 times.[0m
+    [0;33mCWE134[0;32m - Externally Controlled Format String - [0;33m101 times.[0m
+    [0;33mCWE190[0;32m - Integer Overflow or Wraparound - [0;33m31 times.[0m
+    [0;33mCWE252[0;32m - Unchecked Return Value - [0;33m791 times.[0m
+    [0;33mCWE332[0;32m - Insufficient Entropy in PRNG - [0;33m2 times.[0m
+    [0;33mCWE415[0;32m - Double Free - [0;33m44 times.[0m
+    [0;33mCWE416[0;32m - Use After Free - [0;33m397 times.[0m
+    [0;33mCWE467[0;32m - Use of sizeof on a Pointer Type - [0;33m42 times.[0m
+    [0;33mCWE476[0;32m - NULL Pointer Dereference - [0;33m992 times.[0m
+    [0;33mCWE676[0;32m - Use of Potentially Dangerous Function - [0;33m2342 times.[0m
+    [0;33mCWE782[0;32m - Exposed IOCTL with Insufficient Access Control - [0;33m63 times.[0m
+    [0;33mCWE787[0;32m - Out-of-bounds Write - [0;33m829 times.[0m
+    [0;33mCWE789[0;32m - Large memory allocation - [0;33m7 times.[0m
+
+[[0;32m+[0m][0;32m Found [0;33m4338[0;32m possible vulnerabilities ([0;33mvia semgrep in Ghidra decompiled code[0;32m) in [0;33m64[0;32m tested binaries.[0m[0m
+[[0;32m+[0m][0;32m Found [0;33m20[0;32m usages of strcpy in [0;33m120[0;32m binaries.[0m[0m
+
+
+[[0;32m+[0m][0;32m STRCPY - top 10 results:[0m
+[32m	COUNT| BINARY NAME     | common linux file: y/n | CWE CNT  / SEMGREP | RELRO    | CANARY CN | NX state    | SYMBOLS    | NETWORKING    |[0m
+[32m	19   | libc.so         | common linux file: yes | Vulns: NA   / NA   | [32mRELRO    | [31mNo Canary | [32mNX enabled  | [32mNo Symbols | [32mNo Networking |[0m
+[33m	1    | libfstools.so   | common linux file: no  | Vulns: 98   / 236  | [32mRELRO    | [31mNo Canary | [32mNX enabled  | [32mNo Symbols | [32mNo Networking |[0m
+[32m	0    | xtables-legacy- | common linux file: yes | Vulns: NA   / NA   | [32mRELRO    | [31mNo Canary | [32mNX enabled  | [32mNo Symbols | [33mNetworking un |[0m
+[32m	0    | xt_time.ko      | common linux file: yes | Vulns: NA   / NA   | [31mNo RELRO | [31mNo Canary | [31mNX disabled | [31mSymbols    | [33mNetworking un |[0m
+[32m	0    | xt_tcpudp.ko    | common linux file: yes | Vulns: NA   / NA   | [31mNo RELRO | [32mCanary    | [31mNX disabled | [31mSymbols    | [33mNetworking un |[0m
+[32m	0    | xt_state.ko     | common linux file: yes | Vulns: NA   / NA   | [31mNo RELRO | [31mNo Canary | [31mNX disabled | [31mSymbols    | [33mNetworking un |[0m
+[32m	0    | xt_nat.ko       | common linux file: yes | Vulns: NA   / NA   | [31mNo RELRO | [32mCanary    | [31mNX disabled | [31mSymbols    | [33mNetworking un |[0m
+[32m	0    | xt_multiport.ko | common linux file: yes | Vulns: NA   / NA   | [31mNo RELRO | [31mNo Canary | [31mNX disabled | [31mSymbols    | [33mNetworking un |[0m
+[32m	0    | xt_mark.ko      | common linux file: yes | Vulns: NA   / NA   | [31mNo RELRO | [31mNo Canary | [31mNX disabled | [31mSymbols    | [33mNetworking un |[0m
+[32m	0    | xt_mac.ko       | common linux file: yes | Vulns: NA   / NA   | [31mNo RELRO | [31mNo Canary | [31mNX disabled | [31mSymbols    | [33mNetworking un |[0m
+[0m
+
+[[0;32m+[0m][0;32m SYSTEM - top 10 results:[0m
+[32m	COUNT| BINARY NAME     | common linux file: y/n | CWE CNT  / SEMGREP | RELRO    | CANARY CN | NX state    | SYMBOLS    | NETWORKING    |[0m
+[33m	6    | libfstools.so   | common linux file: no  | Vulns: 98   / 236  | [32mRELRO    | [31mNo Canary | [32mNX enabled  | [32mNo Symbols | [32mNo Networking |[0m
+[32m	0    | xtables-legacy- | common linux file: yes | Vulns: NA   / NA   | [32mRELRO    | [31mNo Canary | [32mNX enabled  | [32mNo Symbols | [33mNetworking un |[0m
+[32m	0    | xt_time.ko      | common linux file: yes | Vulns: NA   / NA   | [31mNo RELRO | [31mNo Canary | [31mNX disabled | [31mSymbols    | [33mNetworking un |[0m
+[32m	0    | xt_tcpudp.ko    | common linux file: yes | Vulns: NA   / NA   | [31mNo RELRO | [32mCanary    | [31mNX disabled | [31mSymbols    | [33mNetworking un |[0m
+[32m	0    | xt_state.ko     | common linux file: yes | Vulns: NA   / NA   | [31mNo RELRO | [31mNo Canary | [31mNX disabled | [31mSymbols    | [33mNetworking un |[0m
+[32m	0    | xt_nat.ko       | common linux file: yes | Vulns: NA   / NA   | [31mNo RELRO | [32mCanary    | [31mNX disabled | [31mSymbols    | [33mNetworking un |[0m
+[32m	0    | xt_multiport.ko | common linux file: yes | Vulns: NA   / NA   | [31mNo RELRO | [31mNo Canary | [31mNX disabled | [31mSymbols    | [33mNetworking un |[0m
+[32m	0    | xt_mark.ko      | common linux file: yes | Vulns: NA   / NA   | [31mNo RELRO | [31mNo Canary | [31mNX disabled | [31mSymbols    | [33mNetworking un |[0m
+[32m	0    | xt_mac.ko       | common linux file: yes | Vulns: NA   / NA   | [31mNo RELRO | [31mNo Canary | [31mNX disabled | [31mSymbols    | [33mNetworking un |[0m
+[32m	0    | xt_limit.ko     | common linux file: yes | Vulns: NA   / NA   | [31mNo RELRO | [31mNo Canary | [31mNX disabled | [31mSymbols    | [33mNetworking un |[0m
+[0m
+
+-----------------------------------------------------------------
+
+[[0;33m*[0m] Identified the following software inventory, vulnerabilities and exploits:
+[[0;32m+[0m][0;32m Component details: 	kmod-nf-reject      :   4.14.267-1     :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	rpcd-mod-file       :   2020-05-26-67c8:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	ip6tables           :   1.8.3-1        :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	libgcc1             :   7.5.0-2        :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	kmod-ipt-offload    :   4.14.267-1     :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	libc                :   1.1.24-2       :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	libjson-script      :   2020-05-25-6619:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	getrandom           :   2019-06-16-4df3:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	procd               :   2020-03-07-09b9:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	ubox                :   2019-06-16-4df3:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	libuclient20160123  :   2020-06-17-51e1:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	rpcd                :   2020-05-26-67c8:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	luci-lib-nixio      :   git-22.045.7392:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	sed                 :   4.0            :   CVEs: 0         :   Exploits: 0    :   Source: static_bin_analysis [0m
+[[0;32m+[0m][0;32m Component details: 	libiwinfo20181126   :   2019-10-16-0731:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	libubus20210603     :   2021-07-01-38c7:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	kmod-nf-ipt6        :   4.14.267-1     :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	kmod-cfg80211       :   4.14.267+4.19.2:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	kmod-nf-ipt         :   4.14.267-1     :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	wireless-regdb      :   2021.08.28-1   :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;33m+[0m][0;33m Component details: 	lua                 :   5.1.5-3        :   CVEs: 3         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	fwtool              :   2              :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	urandom-seed        :   1.0-1          :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	logd                :   2019-06-16-4df3:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	ubus                :   2021-07-01-38c7:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	firewall            :   2019-11-22-8174:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	iwinfo              :   2019-10-16-0731:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	cgi-io              :   2021-09-08-98ce:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	hostapd-common      :   2019-08-08-ca8c:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	kmod-ipt-conntrack  :   4.14.267-1     :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	fstools             :   2020-05-12-8426:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	netifd              :   2021-01-09-753c:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	liblucihttp0        :   2019-07-05-a34a:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	libiwinfo-lua       :   2019-10-16-0731:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	uhttpd-mod-ubus     :   2020-10-01-3abc:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	uclient-fetch       :   2020-06-17-51e1:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	kmod-mac80211       :   4.14.267+4.19.2:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	rpcd-mod-luci       :   20201107       :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	luci-mod-admin-full :   git-22.045.7392:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	dropbear            :   2019.78-2      :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	luci-lib-ip         :   git-22.045.7392:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	iw                  :   5.0.1-1        :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	musl-libc           :   1.1.24         :   CVEs: 0         :   Exploits: 0    :   Source: static_bin_analysis [0m
+[[0;32m+[0m][0;32m Component details: 	kmod-leds-gpio      :   4.14.267-1     :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	libnl-tiny          :   0.1-5          :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;35m+[0m][0;35m Component details: 	dnsmasq             :   2.80-16.3      :   CVEs: 14        :   Exploits: 1    :   Source: OpenWRT             [0m
+[[0;33m+[0m][0;33m Component details: 	busybox             :   1.30.1-6       :   CVEs: 15        :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	urngd               :   2020-01-21-c7f7:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	libjson-c2          :   0.12.1-3.1     :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	kmod-ip6tables      :   4.14.267-1     :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	rpcd-mod-iwinfo     :   2020-05-26-67c8:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	kmod-nf-flow        :   4.14.267-1     :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	kmod-ipt-core       :   4.14.267-1     :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	libuci20130104      :   2019-09-01-415f:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	libubox20191228     :   2020-05-25-6619:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	iptables            :   1.8.3-1        :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	kmod-ipt-nat        :   4.14.267-1     :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	kmod-nf-nat         :   4.14.267-1     :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	odhcp6c             :   2021-01-09-64e1:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	jshn                :   2020-05-25-6619:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	libxtables12        :   1.8.3-1        :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	kmod-nf-conntrack   :   4.14.267-1     :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	luci-theme-bootstrap:   git-22.045.7392:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	liblucihttp-lua     :   2019-07-05-a34a:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	libip4tc2           :   1.8.3-1        :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	wpad-basic          :   2019-08-08-ca8c:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	kmod-gpio-button-hot:   4.14.267-3     :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	udhcp               :   1.30.1         :   CVEs: 0         :   Exploits: 0    :   Source: static_bin_analysis [0m
+[[0;35m+[0m][0;35m Component details: 	dropbear_ssh        :   2019.78        :   CVEs: 3         :   Exploits: 1    :   Source: user_mode_bin_analys[0m
+[[0;32m+[0m][0;32m Component details: 	liblua5.1.5         :   5.1.5-3        :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	uhttpd              :   2020-10-01-3abc:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	libubus-lua         :   2021-07-01-38c7:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	luci-lib-jsonc      :   git-22.045.7392:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	swconfig            :   12             :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	kmod-mt7603         :   4.14.267+2021-0:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	kmod-nf-reject6     :   4.14.267-1     :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	uci                 :   2019-09-01-415f:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	luci-mod-status     :   git-22.045.7392:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	luci-app-firewall   :   git-22.045.7392:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	ubusd               :   2021-07-01-38c7:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	jsonfilter          :   2018-02-04-c7e9:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	odhcpd-ipv6only     :   2020-05-03-49e4:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	libip6tc2           :   1.8.3-1        :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	luci-mod-system     :   git-22.045.7392:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	luci-mod-network    :   git-22.045.7392:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	mtd                 :   24             :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	kmod-mt76-core      :   4.14.267+2021-0:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	libblobmsg-json     :   2020-05-25-6619:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	base-files          :   204.4-r11405-2a:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;32m+[0m][0;32m Component details: 	luci-base           :   git-22.045.7392:   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;35m+[0m][0;35m Component details: 	openwrt             :   19.07.9:r11405-:   CVEs: 11        :   Exploits: 1    :   Source: static_distri_analys[0m
+[[0;32m+[0m][0;32m Component details: 	kmod-nf-conntrack6  :   4.14.267-1     :   CVEs: 0         :   Exploits: 0    :   Source: OpenWRT             [0m
+[[0;33m+[0m][0;33m Component details: 	wpa_supplicant      :   2.9            :   CVEs: 6         :   Exploits: 0    :   Source: static_bin_analysis [0m
+[[0;35m+[0m][0;35m Component details: 	linux_kernel        :   4.14.267       :   CVEs: 4985      :   Exploits: 65   :   Source: linux_kernel+module [0m
+[[0;33m+[0m][0;33m Component details: 	kernel              :   4.14.267-1-2f4c:   CVEs: 3         :   Exploits: 0    :   Source: OpenWRT             [0m
+
+[[0;32m+[0m][0;32m Identified a SBOM including [0;33m95[0;32m software components with version details.[0m
+
+
+[[0;32m+[0m][0;32m Identified [0;33m5042[0;32m CVE entries.[0m
+    [0;32mIdentified [0;31m[1m162[0m[0;32m Critical rated CVE entries / Exploits: [0;33m1[0m[0m
+    [0;32mIdentified [0;31m[1m1576[0m[0;32m High rated CVE entries / Exploits: [0;33m41[0m[0m
+    [0;32mIdentified [0;33m[1m1159[0m[0;32m Medium rated CVE entries / Exploits: [0;33m19[0m[0m
+    [0;32mIdentified [0;32m[1m41[0m[0;32m Low rated CVE entries /Exploits: [0;33m0[0m[0m
+    [0;32m[0;35m[1m68[0m[0;32m possible exploits available ([0;35m6[0;32m Metasploit modules).[0m
+    [0;32mRemote exploits: [0;35m[1m8[0m[0;32m / Local exploits: [0;35m[1m48[0m[0;32m / DoS exploits: [0;35m[1m4[0m[0;32m / Known exploited vulnerabilities: [0;35m[1m26[0;32m / Verified Exploits: [0;35m[1m0[0m[0m
+
+-----------------------------------------------------------------
+

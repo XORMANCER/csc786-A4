@@ -1,0 +1,6 @@
+[[0;34m+[0m] [0;36m[1mSystem identification[0m
+[1m=================================================================[0m
+The distribution identification module tries to identify the main Linux system (e.g. Kali Linux, Debian, Fedora, ...)
+
+[[0;32m+[0m][0;32m Version information found [0;33mOpenWrt 19.07.9 r11405-2a3558b0de[0;32m in file [0;33m/etc/openwrt_release (-rw-rw-r-- linuxbrew linuxbrew)[0;32m with Linux distribution detection[0m
+

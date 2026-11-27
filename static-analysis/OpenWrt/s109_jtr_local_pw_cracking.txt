@@ -1,0 +1,71 @@
+[[0;34m+[0m] [0;36m[1mCracking identified password hashes[0m
+[1m=================================================================[0m
+The jtr local password cracking module cracks password hashes found in firmware using John the Ripper.
+
+[[0;33m*[0m] Found password data [0;33m$1$abcd0123$9Qcg8DyviekV3tDGMZynJ1[0m for further processing in [0;33mlibc.so[0m
+[[0;33m*[0m] Found password data [0;33mJDEkYWJjZDAxMjMkOVFjZzhEeXZpZWtWM3RER01aeW5KMQ==[0m for further processing in [0;33mlibc.so[0m
+[[0;33m*[0m] Starting jtr with a runtime of [0;33m3600[0m on the following data:
+$1$abcd0123$9Qcg8DyviekV3tDGMZynJ1
+JDEkYWJjZDAxMjMkOVFjZzhEeXZpZWtWM3RER01aeW5KMQ==
+
+Warning: detected hash type "md5crypt", but the string is also recognized as "md5crypt-long"
+Use the "--format=md5crypt-long" option to force loading these as that type instead
+Using default input encoding: UTF-8
+Loaded 1 password hash (md5crypt, crypt(3) $1$ (and variants) [MD5 256/256 AVX2 8x3])
+Will run 12 OpenMP threads
+Proceeding with single, rules:Single
+Press Ctrl-C to abort, or send SIGUSR1 to john process for status
+Almost done: Processing the remaining buffered candidate passwords, if any.
+Proceeding with wordlist:/usr/share/john/password.lst
+Proceeding with incremental:ASCII
+0g 0:00:02:00  3/3 0g/s 22108p/s 22108c/s 22108C/s pranke14..popepona
+0g 0:00:04:00  3/3 0g/s 19679p/s 19679c/s 19679C/s cabank..chutu1
+0g 0:00:06:00  3/3 0g/s 17971p/s 17971c/s 17971C/s 02jjls..0383ag
+0g 0:00:08:00  3/3 0g/s 17180p/s 17180c/s 17180C/s jc294k..jccul7
+0g 0:00:10:00  3/3 0g/s 16477p/s 16477c/s 16477C/s kldryb..kldw17
+0g 0:00:12:00  3/3 0g/s 16202p/s 16202c/s 16202C/s blkileta..blke1992
+0g 0:00:14:00  3/3 0g/s 15770p/s 15770c/s 15770C/s rameona..rammons
+0g 0:00:16:00  3/3 0g/s 15536p/s 15536c/s 15536C/s reejhh..reeg19
+0g 0:00:18:00  3/3 0g/s 15206p/s 15206c/s 15206C/s etosk..eabz3
+0g 0:00:20:00  3/3 0g/s 14915p/s 14915c/s 14915C/s arnia28..arrubon
+0g 0:00:22:00  3/3 0g/s 15017p/s 15017c/s 15017C/s mocm24..mikces
+0g 0:00:24:00  3/3 0g/s 15506p/s 15506c/s 15506C/s tked04..tkeobs
+0g 0:00:26:00  3/3 0g/s 16027p/s 16027c/s 16027C/s amyes134..amya1903
+0g 0:00:28:00  3/3 0g/s 17183p/s 17183c/s 17183C/s suhs0r..suh172
+0g 0:00:30:00  3/3 0g/s 18945p/s 18945c/s 18945C/s mkptl3..0nl007
+0g 0:00:32:00  3/3 0g/s 19289p/s 19289c/s 19289C/s tophrya..topsooo
+0g 0:00:34:00  3/3 0g/s 18868p/s 18868c/s 18868C/s abc052..abi0sx
+0g 0:00:36:00  3/3 0g/s 19342p/s 19342c/s 19342C/s 12315505..12350105
+0g 0:00:38:00  3/3 0g/s 21353p/s 21353c/s 21353C/s jintsan..jigmlo2
+0g 0:00:40:00  3/3 0g/s 24482p/s 24482c/s 24482C/s socurby..solethy
+0g 0:00:42:00  3/3 0g/s 28291p/s 28291c/s 28291C/s 064nrc..06b70t
+0g 0:00:44:00  3/3 0g/s 32216p/s 32216c/s 32216C/s poleen20..polemosh
+0g 0:00:46:00  3/3 0g/s 36460p/s 36460c/s 36460C/s sixmz8..siosm3
+0g 0:00:48:00  3/3 0g/s 40577p/s 40577c/s 40577C/s c1n7ii..c1l7sr
+0g 0:00:50:00  3/3 0g/s 44660p/s 44660c/s 44660C/s kw00si..kw0783
+0g 0:00:52:00  3/3 0g/s 48640p/s 48640c/s 48640C/s asawtr02..asamp186
+0g 0:00:54:00  3/3 0g/s 52128p/s 52128c/s 52128C/s lmhonim..lmhia9e
+0g 0:00:56:00  3/3 0g/s 55339p/s 55339c/s 55339C/s cenupg..cecdtr
+0g 0:00:58:00  3/3 0g/s 58412p/s 58412c/s 58412C/s jj7w29..jma0by
+0g 0:01:00:00  3/3 0g/s 61143p/s 61143c/s 61143C/s 3lubyu..3luss3
+0g 0:01:02:00  3/3 0g/s 63790p/s 63790c/s 63790C/s avp2ie..avpfcm
+0g 0:01:04:00  3/3 0g/s 66390p/s 66390c/s 66390C/s mcg46643..mcg19162
+0g 0:01:06:00  3/3 0g/s 68642p/s 68642c/s 68642C/s 2h2NG7..2hb50i
+0g 0:01:08:00  3/3 0g/s 70813p/s 70813c/s 70813C/s jdk2jb..jdk519
+0g 0:01:10:00  3/3 0g/s 72875p/s 72875c/s 72875C/s jt95pc..jtwizi
+0g 0:01:12:00  3/3 0g/s 74858p/s 74858c/s 74858C/s l068jgh..l040ero
+0g 0:01:14:00  3/3 0g/s 76645p/s 76645c/s 76645C/s daddr128..daddd139
+0g 0:01:16:00  3/3 0g/s 78435p/s 78435c/s 78435C/s peoslat..peglup?
+0g 0:01:18:00  3/3 0g/s 80081p/s 80081c/s 80081C/s iku4xt..ikuuge
+0g 0:01:20:00  3/3 0g/s 81746p/s 81746c/s 81746C/s ndy3lw..ndypg.
+0g 0:01:22:00  3/3 0g/s 83237p/s 83237c/s 83237C/s ikgmnz..igudnk
+0g 0:01:24:00  3/3 0g/s 84730p/s 84730c/s 84730C/s kg59bk..kg5r0r
+0g 0:01:26:00  3/3 0g/s 86029p/s 86029c/s 86029C/s aa42lk..aa8j6j
+0g 0:01:28:00  3/3 0g/s 87310p/s 87310c/s 87310C/s swhed14..swh3ndo
+Wait...
+0g 0:01:28:31  3/3 0g/s 87641p/s 87641c/s 87641C/s dopl233..dobemed
+Session aborted
+
+
+[[0;33m*[0m] John the ripper final status: [0;33m0 password hashes cracked, 1 left[0m
+[*] Statistics:0

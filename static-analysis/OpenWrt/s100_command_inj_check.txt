@@ -1,0 +1,33 @@
+[[0;34m+[0m] [0;36m[1mSearch areas for command injections[0m
+[1m=================================================================[0m
+The command injection module scans directories and files used for web scripts on a Linux system, checking for potential command injection vulnerabilities by searching for executable scripts and performing queries within these files. This module is in a very early state.
+
+[[0;32m+[0m][0;32m Found directories and files used for web scripts:[0m
+    /www (drwxr-xr-x linuxbrew linuxbrew)
+    [0;33m/www/cgi-bin/luci (-rwxrwxr-x linuxbrew linuxbrew) -> Executable script[0m
+    /www/cgi-bin (drwxrwxr-x linuxbrew linuxbrew)
+    [0;33m/www/cgi-bin/luci (-rwxrwxr-x linuxbrew linuxbrew) -> Executable script[0m
+    /www/luci-static (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/bootstrap (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/bandwidth.svg.extracted (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/bandwidth.svg.extracted/8A (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/cbi (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/connections.svg.extracted (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/connections.svg.extracted/8A (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/icons (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/load.svg.extracted (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/load.svg.extracted/8A (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/protocol (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/tools (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/view (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/view/firewall (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/view/network (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/view/status (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/view/status/include (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/view/system (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/wifirate.svg.extracted (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/wifirate.svg.extracted/8A (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/wireless.svg.extracted (drwxrwxr-x linuxbrew linuxbrew)
+    /www/luci-static/resources/wireless.svg.extracted/8A (drwxrwxr-x linuxbrew linuxbrew)
+[[0;31m-[0m] Thu Nov 26 15:09:48 CST 2026 - S100_command_inj_check nothing reported

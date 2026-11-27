@@ -1,0 +1,7 @@
+
+BSSID, First time seen, Last time seen, channel, Speed, Privacy, Cipher, Authentication, Power, # beacons, # IV, LAN IP, ID-length, ESSID, Key
+40:AE:30:93:56:6C, 2026-11-25 22:03:14, 2026-11-25 22:04:43, 11, 130, WPA2, CCMP, PSK, -27,      844,       93,   0.  0.  0.  0,   7, OpenWrt, 
+
+Station MAC, First time seen, Last time seen, Power, # packets, BSSID, Probed ESSIDs
+B0:D5:FB:D2:DF:96, 2026-11-25 22:03:14, 2026-11-25 22:04:41, -24,      420, 40:AE:30:93:56:6C,
+

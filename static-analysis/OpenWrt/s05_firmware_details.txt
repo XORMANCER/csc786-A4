@@ -1,0 +1,1081 @@
+[[0;34m+[0m] [0;36m[1mFirmware and testing details[0m
+[1m=================================================================[0m
+The firmware details module is responsible for providing details about the firmware and testing information. It detects the number of files and directories present in the firmware, offers insights into release/version information and generates a filesystem tree to visualize the directory structure.
+
+[[0;33m*[0m] [0;33m633[0m files and [0;33m115[0m directories detected.
+
+
+[0;34m==>[0m [0;36mRelease/Version information[0m
+-----------------------------------------------------------------
+[[0;32m+[0m][0;32m Specific release/version information of target:[0m
+
+/etc/openwrt_release (-rw-rw-r-- linuxbrew linuxbrew)
+
+    [0;35mDISTRIB_ID='OpenWrt'[0m
+    [0;35mDISTRIB_RELEASE='19.07.9'[0m
+    [0;35mDISTRIB_REVISION='r11405-2a3558b0de'[0m
+    [0;35mDISTRIB_TARGET='ramips/mt76x8'[0m
+    [0;35mDISTRIB_ARCH='mipsel_24kc'[0m
+    [0;35mDISTRIB_DESCRIPTION='OpenWrt 19.07.9 r11405-2a3558b0de'[0m
+    [0;35mDISTRIB_TAINTS='no-all mklibs'[0m
+
+/etc/openwrt_version (-rw-rw-r-- linuxbrew linuxbrew)
+
+    [0;35mr11405-2a3558b0de[0m
+
+/usr/lib/os-release (-rw-rw-r-- linuxbrew linuxbrew)
+
+    [0;35mNAME="OpenWrt"[0m
+    [0;35mVERSION="19.07.9"[0m
+    [0;35mID="openwrt"[0m
+    [0;35mID_LIKE="lede openwrt"[0m
+    [0;35mPRETTY_NAME="OpenWrt 19.07.9"[0m
+    [0;35mVERSION_ID="19.07.9"[0m
+    [0;35mHOME_URL="https://openwrt.org/"[0m
+    [0;35mBUG_URL="https://bugs.openwrt.org/"[0m
+    [0;35mSUPPORT_URL="https://forum.openwrt.org/"[0m
+    [0;35mBUILD_ID="r11405-2a3558b0de"[0m
+    [0;35mOPENWRT_BOARD="ramips/mt76x8"[0m
+    [0;35mOPENWRT_ARCH="mipsel_24kc"[0m
+    [0;35mOPENWRT_TAINTS="no-all mklibs"[0m
+    [0;35mOPENWRT_DEVICE_MANUFACTURER="OpenWrt"[0m
+    [0;35mOPENWRT_DEVICE_MANUFACTURER_URL="https://openwrt.org/"[0m
+    [0;35mOPENWRT_DEVICE_PRODUCT="Generic"[0m
+    [0;35mOPENWRT_DEVICE_REVISION="v0"[0m
+    [0;35mOPENWRT_RELEASE="OpenWrt 19.07.9 r11405-2a3558b0de"[0m
+
+
+[0;34m==>[0m [0;36mFilesystem information[0m
+-----------------------------------------------------------------
+[drwxr-xr-x        4096]  /logs/firmware
+└── [drwxr-xr-x        4096]  squashfs-root
+    ├── [drwxr-xr-x        4096]  bin
+    │   ├── [lrwxrwxrwx           7]  ash -> busybox
+    │   ├── [-rwxrwxr-x         204]  board_detect
+    │   ├── [-rwxr-xr-x      299064]  busybox
+    │   ├── [lrwxrwxrwx           7]  cat -> busybox
+    │   ├── [lrwxrwxrwx           7]  chgrp -> busybox
+    │   ├── [lrwxrwxrwx           7]  chmod -> busybox
+    │   ├── [lrwxrwxrwx           7]  chown -> busybox
+    │   ├── [-rwxrwxr-x       10065]  config_generate
+    │   ├── [lrwxrwxrwx           7]  cp -> busybox
+    │   ├── [lrwxrwxrwx           7]  date -> busybox
+    │   ├── [lrwxrwxrwx           7]  dd -> busybox
+    │   ├── [lrwxrwxrwx           7]  df -> busybox
+    │   ├── [lrwxrwxrwx           7]  dmesg -> busybox
+    │   ├── [lrwxrwxrwx           7]  echo -> busybox
+    │   ├── [lrwxrwxrwx           7]  egrep -> busybox
+    │   ├── [lrwxrwxrwx           7]  false -> busybox
+    │   ├── [lrwxrwxrwx           7]  fgrep -> busybox
+    │   ├── [lrwxrwxrwx           7]  fsync -> busybox
+    │   ├── [lrwxrwxrwx           7]  grep -> busybox
+    │   ├── [lrwxrwxrwx           7]  gunzip -> busybox
+    │   ├── [lrwxrwxrwx           7]  gzip -> busybox
+    │   ├── [-rwxrwxr-x        1550]  ipcalc.sh
+    │   ├── [lrwxrwxrwx           7]  kill -> busybox
+    │   ├── [lrwxrwxrwx           7]  ln -> busybox
+    │   ├── [lrwxrwxrwx           7]  lock -> busybox
+    │   ├── [lrwxrwxrwx           7]  login -> busybox
+    │   ├── [lrwxrwxrwx           7]  ls -> busybox
+    │   ├── [lrwxrwxrwx           7]  mkdir -> busybox
+    │   ├── [lrwxrwxrwx           7]  mknod -> busybox
+    │   ├── [lrwxrwxrwx           7]  mktemp -> busybox
+    │   ├── [lrwxrwxrwx           7]  mount -> busybox
+    │   ├── [lrwxrwxrwx           7]  mv -> busybox
+    │   ├── [lrwxrwxrwx           7]  netmsg -> busybox
+    │   ├── [lrwxrwxrwx           7]  netstat -> busybox
+    │   ├── [lrwxrwxrwx           7]  nice -> busybox
+    │   ├── [lrwxrwxrwx           7]  passwd -> busybox
+    │   ├── [lrwxrwxrwx           7]  pidof -> busybox
+    │   ├── [lrwxrwxrwx           7]  ping -> busybox
+    │   ├── [lrwxrwxrwx           7]  ping6 -> busybox
+    │   ├── [lrwxrwxrwx           7]  ps -> busybox
+    │   ├── [lrwxrwxrwx           7]  pwd -> busybox
+    │   ├── [lrwxrwxrwx           7]  rm -> busybox
+    │   ├── [lrwxrwxrwx           7]  rmdir -> busybox
+    │   ├── [lrwxrwxrwx           7]  sed -> busybox
+    │   ├── [lrwxrwxrwx           7]  sh -> busybox
+    │   ├── [lrwxrwxrwx           7]  sleep -> busybox
+    │   ├── [lrwxrwxrwx           7]  sync -> busybox
+    │   ├── [lrwxrwxrwx           7]  tar -> busybox
+    │   ├── [lrwxrwxrwx           7]  touch -> busybox
+    │   ├── [lrwxrwxrwx           7]  traceroute -> busybox
+    │   ├── [lrwxrwxrwx           7]  traceroute6 -> busybox
+    │   ├── [lrwxrwxrwx           7]  true -> busybox
+    │   ├── [-rwxr-xr-x       12328]  ubus
+    │   ├── [-rwxr-xr-x       16424]  uclient-fetch
+    │   ├── [lrwxrwxrwx           7]  umount -> busybox
+    │   ├── [lrwxrwxrwx           7]  uname -> busybox
+    │   ├── [lrwxrwxrwx           7]  vi -> busybox
+    │   └── [lrwxrwxrwx           7]  zcat -> busybox
+    ├── [drwxr-xr-x        4096]  dev
+    ├── [drwxrwxr-x        4096]  etc
+    │   ├── [lrwxrwxrwx           7]  TZ -> /tmp/TZ
+    │   ├── [-rw-rw-r--         397]  banner
+    │   ├── [-rw-rw-r--         461]  banner.failsafe
+    │   ├── [drwxrwxr-x        4096]  board.d
+    │   │   ├── [-rwxrwxr-x       16079]  01_leds
+    │   │   ├── [-rwxrwxr-x       14498]  02_network
+    │   │   ├── [-rwxrwxr-x        1345]  03_gpio_switches
+    │   │   └── [-rwxrwxr-x         266]  99-default_network
+    │   ├── [drwxrwxr-x        4096]  config
+    │   │   ├── [-rw-------        1000]  dhcp
+    │   │   ├── [-rw-------         134]  dropbear
+    │   │   ├── [-rw-------        4205]  firewall
+    │   │   ├── [-rw-rw-r--         687]  luci
+    │   │   ├── [-rw-------         162]  rpcd
+    │   │   ├── [-rw-rw-r--         807]  ucitrack
+    │   │   └── [-rw-------        4140]  uhttpd
+    │   ├── [drwxr-xr-x        4096]  crontabs
+    │   ├── [-rw-rw-r--         123]  device_info
+    │   ├── [-rw-rw-r--         948]  diag.sh
+    │   ├── [-rw-------        1368]  dnsmasq.conf
+    │   ├── [drwxr-xr-x        4096]  dropbear
+    │   │   └── [-rw-r--r--           0]  dropbear_rsa_host_key
+    │   ├── [-rw-rw-r--         130]  ethers
+    │   ├── [-rw-------         352]  firewall.user
+    │   ├── [-rw-rw-r--          61]  fstab
+    │   ├── [-rw-rw-r--         159]  group
+    │   ├── [-rw-rw-r--         110]  hosts
+    │   ├── [-rw-------         305]  hotplug-preinit.json
+    │   ├── [drwxr-xr-x        4096]  hotplug.d
+    │   │   ├── [drwxr-xr-x        4096]  dhcp
+    │   │   ├── [drwxrwxr-x        4096]  firmware
+    │   │   │   └── [-rw-rw-r--        1807]  10-rt2x00-eeprom
+    │   │   ├── [drwxr-xr-x        4096]  ieee80211
+    │   │   │   └── [-rw-r--r--          61]  10-wifi-detect
+    │   │   ├── [drwxr-xr-x        4096]  iface
+    │   │   │   ├── [-rw-rw-r--         155]  00-netstate
+    │   │   │   └── [-rw-------         336]  20-firewall
+    │   │   ├── [drwxr-xr-x        4096]  neigh
+    │   │   ├── [drwxrwxr-x        4096]  net
+    │   │   │   ├── [-rw-rw-r--         236]  00-sysctl
+    │   │   │   └── [-rw-rw-r--        1382]  20-smp-tune
+    │   │   ├── [drwxr-xr-x        4096]  ntp
+    │   │   │   └── [-rw-------         264]  25-dnsmasqsec
+    │   │   ├── [drwxr-xr-x        4096]  tftp
+    │   │   └── [drwxrwxr-x        4096]  usb
+    │   │       └── [-rw-rw-r--          55]  10-motion
+    │   ├── [-rw-------        1430]  hotplug.json
+    │   ├── [drwxrwxr-x        4096]  init.d
+    │   │   ├── [-rwxrwxr-x        1122]  boot
+    │   │   ├── [-rwxrwxr-x         396]  bootcount
+    │   │   ├── [-rwxr-xr-x         821]  cron
+    │   │   ├── [-rwxr-xr-x       30148]  dnsmasq
+    │   │   ├── [-rwxrwxr-x         255]  done
+    │   │   ├── [-rwxr-xr-x        5948]  dropbear
+    │   │   ├── [-rwxr-xr-x         997]  firewall
+    │   │   ├── [-rwxrwxr-x        1013]  gpio_switch
+    │   │   ├── [-rwxrwxr-x        3504]  led
+    │   │   ├── [-rwxr-xr-x        2381]  log
+    │   │   ├── [-rwxrwxr-x        2794]  network
+    │   │   ├── [-rwxr-xr-x         292]  odhcpd
+    │   │   ├── [-rwxr-xr-x         436]  rpcd
+    │   │   ├── [-rwxrwxr-x         530]  set-irq-affinity
+    │   │   ├── [-rwxrwxr-x        1212]  sysctl
+    │   │   ├── [-rwxrwxr-x         662]  sysfixtime
+    │   │   ├── [-rwxr-xr-x        2163]  sysntpd
+    │   │   ├── [-rwxrwxr-x         996]  system
+    │   │   ├── [-rwxrwxr-x        1339]  ucitrack
+    │   │   ├── [-rwxr-xr-x        5414]  uhttpd
+    │   │   ├── [-rwxrwxr-x         125]  umount
+    │   │   ├── [-rwxrwxr-x         239]  urandom_seed
+    │   │   └── [-rwxr-xr-x         220]  urngd
+    │   ├── [-rw-rw-r--         106]  inittab
+    │   ├── [drwxrwxr-x        4096]  iproute2
+    │   │   ├── [-rw-rw-r--          81]  ematch_map
+    │   │   ├── [-rw-rw-r--         152]  rt_protos
+    │   │   └── [-rw-rw-r--         100]  rt_tables
+    │   ├── [lrwxrwxrwx          14]  localtime -> /tmp/localtime
+    │   ├── [drwxrwxr-x        4096]  luci-uploads
+    │   │   └── [-rw-rw-r--           0]  .placeholder
+    │   ├── [drwxr-xr-x        4096]  modules-boot.d
+    │   │   ├── [lrwxrwxrwx          35]  30-gpio-button-hotplug -> ../modules.d/30-gpio-button-hotplug
+    │   │   └── [lrwxrwxrwx          25]  60-leds-gpio -> ../modules.d/60-leds-gpio
+    │   ├── [drwxr-xr-x        4096]  modules.d
+    │   │   ├── [-rw-r--r--          20]  30-gpio-button-hotplug
+    │   │   ├── [-rw-r--r--          56]  42-ip6tables
+    │   │   ├── [-rw-r--r--          10]  60-leds-gpio
+    │   │   ├── [-rw-r--r--          22]  ipt-conntrack
+    │   │   ├── [-rw-r--r--         150]  ipt-core
+    │   │   ├── [-rw-r--r--          46]  ipt-nat
+    │   │   ├── [-rw-r--r--          15]  ipt-offload
+    │   │   ├── [-rw-r--r--           8]  mt7603
+    │   │   ├── [-rw-r--r--          67]  nf-conntrack
+    │   │   ├── [-rw-r--r--          33]  nf-conntrack6
+    │   │   ├── [-rw-r--r--          31]  nf-flow
+    │   │   ├── [-rw-r--r--          19]  nf-ipt
+    │   │   ├── [-rw-r--r--          11]  nf-ipt6
+    │   │   ├── [-rw-r--r--          58]  nf-nat
+    │   │   ├── [-rw-r--r--          15]  nf-reject
+    │   │   └── [-rw-r--r--          15]  nf-reject6
+    │   ├── [lrwxrwxrwx          12]  mtab -> /proc/mounts
+    │   ├── [-rw-rw-r--         229]  openwrt_release
+    │   ├── [-rw-rw-r--          18]  openwrt_version
+    │   ├── [drwxr-xr-x        4096]  opkg
+    │   │   └── [-rw-r--r--         681]  distfeeds.conf
+    │   ├── [lrwxrwxrwx          21]  os-release -> ../usr/lib/os-release
+    │   ├── [-rw-rw-r--         244]  passwd
+    │   ├── [-rwxrwxr-x         609]  preinit
+    │   ├── [-rw-rw-r--        1521]  profile
+    │   ├── [-rw-rw-r--        2541]  protocols
+    │   ├── [drwxr-xr-x        4096]  rc.button
+    │   │   ├── [-rwxrwxr-x          87]  failsafe
+    │   │   ├── [-rwxrwxr-x          81]  power
+    │   │   ├── [-rwxrwxr-x         134]  reboot
+    │   │   ├── [-rwxrwxr-x         419]  reset
+    │   │   ├── [-rwxrwxr-x         526]  rfkill
+    │   │   └── [-rwxr-xr-x        1739]  wps
+    │   ├── [-rwxrwxr-x        2504]  rc.common
+    │   ├── [drwxr-xr-x        4096]  rc.d
+    │   │   ├── [lrwxrwxrwx          21]  K10gpio_switch -> ../init.d/gpio_switch
+    │   │   ├── [lrwxrwxrwx          18]  K50dropbear -> ../init.d/dropbear
+    │   │   ├── [lrwxrwxrwx          16]  K85odhcpd -> ../init.d/odhcpd
+    │   │   ├── [lrwxrwxrwx          13]  K89log -> ../init.d/log
+    │   │   ├── [lrwxrwxrwx          14]  K90boot -> ../init.d/boot
+    │   │   ├── [lrwxrwxrwx          17]  K90network -> ../init.d/network
+    │   │   ├── [lrwxrwxrwx          20]  K90sysfixtime -> ../init.d/sysfixtime
+    │   │   ├── [lrwxrwxrwx          16]  K90umount -> ../init.d/umount
+    │   │   ├── [lrwxrwxrwx          20]  S00sysfixtime -> ../init.d/sysfixtime
+    │   │   ├── [lrwxrwxrwx          15]  S00urngd -> ../init.d/urngd
+    │   │   ├── [lrwxrwxrwx          14]  S10boot -> ../init.d/boot
+    │   │   ├── [lrwxrwxrwx          16]  S10system -> ../init.d/system
+    │   │   ├── [lrwxrwxrwx          16]  S11sysctl -> ../init.d/sysctl
+    │   │   ├── [lrwxrwxrwx          13]  S12log -> ../init.d/log
+    │   │   ├── [lrwxrwxrwx          14]  S12rpcd -> ../init.d/rpcd
+    │   │   ├── [lrwxrwxrwx          17]  S19dnsmasq -> ../init.d/dnsmasq
+    │   │   ├── [lrwxrwxrwx          18]  S19dropbear -> ../init.d/dropbear
+    │   │   ├── [lrwxrwxrwx          18]  S19firewall -> ../init.d/firewall
+    │   │   ├── [lrwxrwxrwx          17]  S20network -> ../init.d/network
+    │   │   ├── [lrwxrwxrwx          16]  S35odhcpd -> ../init.d/odhcpd
+    │   │   ├── [lrwxrwxrwx          14]  S50cron -> ../init.d/cron
+    │   │   ├── [lrwxrwxrwx          16]  S50uhttpd -> ../init.d/uhttpd
+    │   │   ├── [lrwxrwxrwx          18]  S80ucitrack -> ../init.d/ucitrack
+    │   │   ├── [lrwxrwxrwx          21]  S94gpio_switch -> ../init.d/gpio_switch
+    │   │   ├── [lrwxrwxrwx          14]  S95done -> ../init.d/done
+    │   │   ├── [lrwxrwxrwx          13]  S96led -> ../init.d/led
+    │   │   ├── [lrwxrwxrwx          17]  S98sysntpd -> ../init.d/sysntpd
+    │   │   ├── [lrwxrwxrwx          19]  S99bootcount -> ../init.d/bootcount
+    │   │   ├── [lrwxrwxrwx          26]  S99set-irq-affinity -> ../init.d/set-irq-affinity
+    │   │   └── [lrwxrwxrwx          22]  S99urandom_seed -> ../init.d/urandom_seed
+    │   ├── [-rw-rw-r--         132]  rc.local
+    │   ├── [lrwxrwxrwx          16]  resolv.conf -> /tmp/resolv.conf
+    │   ├── [-rw-rw-r--        3073]  services
+    │   ├── [-rw-------         140]  shadow
+    │   ├── [-rw-rw-r--           9]  shells
+    │   ├── [-rw-rw-r--          80]  sysctl.conf
+    │   ├── [drwxr-xr-x        4096]  sysctl.d
+    │   │   ├── [-rw-rw-r--         702]  10-default.conf
+    │   │   └── [-rw-r--r--         379]  11-nf-conntrack.conf
+    │   ├── [-rw-rw-r--         128]  sysupgrade.conf
+    │   └── [drwxrwxr-x        4096]  uci-defaults
+    │       ├── [-rw-r--r--         136]  00_uhttpd_ubus
+    │       ├── [-rw-rw-r--         396]  09_fix-checksum
+    │       ├── [-rw-rw-r--         406]  10_migrate-shadow
+    │       ├── [-rw-rw-r--         380]  12_network-generate-ula
+    │       ├── [-rw-rw-r--         189]  13_fix_group_user
+    │       ├── [-rwxrwxr-x         247]  30_luci-theme-bootstrap
+    │       ├── [-rwxrwxr-x         461]  50_luci-mod-admin-full
+    │       └── [-rwxr-xr-x         653]  odhcpd.defaults
+    ├── [drwxr-xr-x        4096]  lib
+    │   ├── [drwxrwxr-x        4096]  config
+    │   │   └── [-rw-rw-r--        4110]  uci.sh
+    │   ├── [drwxr-xr-x        4096]  firmware
+    │   │   ├── [-rw-r--r--       61920]  mt7628_e1.bin
+    │   │   ├── [-rw-r--r--       63888]  mt7628_e2.bin
+    │   │   └── [-rw-r--r--        4144]  regulatory.db
+    │   ├── [drwxrwxr-x        4096]  functions
+    │   │   ├── [-rw-rw-r--        1806]  leds.sh
+    │   │   ├── [-rw-rw-r--         734]  migrations.sh
+    │   │   ├── [-rw-rw-r--        8040]  network.sh
+    │   │   ├── [-rw-rw-r--        1822]  preinit.sh
+    │   │   ├── [-rw-r--r--       11381]  procd.sh
+    │   │   ├── [-rw-rw-r--        2748]  service.sh
+    │   │   ├── [-rw-rw-r--        2831]  system.sh
+    │   │   └── [-rwxrwxr-x       11982]  uci-defaults.sh
+    │   ├── [-rwxrwxr-x        8104]  functions.sh
+    │   ├── [lrwxrwxrwx           7]  ld-musl-mipsel-sf.so.1 -> libc.so
+    │   ├── [-rw-r--r--        8351]  libblobmsg_json.so
+    │   ├── [-rwxr-xr-x      626691]  libc.so
+    │   ├── [-rw-r--r--       33339]  libfstools.so
+    │   ├── [-rw-r--r--       78079]  libgcc_s.so.1
+    │   ├── [-rw-r--r--        8387]  libjson_script.so
+    │   ├── [-rw-r--r--        4155]  libsetlbf.so
+    │   ├── [-rw-r--r--       33343]  libubox.so
+    │   ├── [-rw-r--r--       16747]  libubus.so.20210603
+    │   ├── [-rwxr-xr-x       29191]  libuci.so
+    │   ├── [-rw-r--r--       13059]  libvalidate.so
+    │   ├── [drwxr-xr-x        4096]  modules
+    │   │   └── [drwxr-xr-x        4096]  4.14.267
+    │   │       ├── [-rw-r--r--      257872]  cfg80211.ko
+    │   │       ├── [-rw-r--r--        9368]  compat.ko
+    │   │       ├── [-rw-r--r--       12220]  gpio-button-hotplug.ko
+    │   │       ├── [-rw-r--r--       15104]  ip6_tables.ko
+    │   │       ├── [-rw-r--r--        2688]  ip6t_REJECT.ko
+    │   │       ├── [-rw-r--r--        3108]  ip6table_filter.ko
+    │   │       ├── [-rw-r--r--        3528]  ip6table_mangle.ko
+    │   │       ├── [-rw-r--r--       15420]  ip_tables.ko
+    │   │       ├── [-rw-r--r--        2472]  ipt_MASQUERADE.ko
+    │   │       ├── [-rw-r--r--        2644]  ipt_REJECT.ko
+    │   │       ├── [-rw-r--r--        3104]  iptable_filter.ko
+    │   │       ├── [-rw-r--r--        3152]  iptable_mangle.ko
+    │   │       ├── [-rw-r--r--        2932]  iptable_nat.ko
+    │   │       ├── [-rw-r--r--        5452]  leds-gpio.ko
+    │   │       ├── [-rw-r--r--      399320]  mac80211.ko
+    │   │       ├── [-rw-r--r--       39092]  mt76.ko
+    │   │       ├── [-rw-r--r--       45644]  mt7603e.ko
+    │   │       ├── [-rw-r--r--       71464]  nf_conntrack.ko
+    │   │       ├── [-rw-r--r--        9060]  nf_conntrack_ipv4.ko
+    │   │       ├── [-rw-r--r--        8828]  nf_conntrack_ipv6.ko
+    │   │       ├── [-rw-r--r--        5544]  nf_conntrack_rtcache.ko
+    │   │       ├── [-rw-r--r--        2904]  nf_defrag_ipv4.ko
+    │   │       ├── [-rw-r--r--        8260]  nf_defrag_ipv6.ko
+    │   │       ├── [-rw-r--r--       16900]  nf_flow_table.ko
+    │   │       ├── [-rw-r--r--        4424]  nf_flow_table_hw.ko
+    │   │       ├── [-rw-r--r--        5356]  nf_log_common.ko
+    │   │       ├── [-rw-r--r--        7096]  nf_log_ipv4.ko
+    │   │       ├── [-rw-r--r--        7220]  nf_log_ipv6.ko
+    │   │       ├── [-rw-r--r--       13744]  nf_nat.ko
+    │   │       ├── [-rw-r--r--        6072]  nf_nat_ipv4.ko
+    │   │       ├── [-rw-r--r--        3448]  nf_nat_masquerade_ipv4.ko
+    │   │       ├── [-rw-r--r--        2520]  nf_nat_redirect.ko
+    │   │       ├── [-rw-r--r--        3436]  nf_reject_ipv4.ko
+    │   │       ├── [-rw-r--r--        4084]  nf_reject_ipv6.ko
+    │   │       ├── [-rw-r--r--       21368]  x_tables.ko
+    │   │       ├── [-rw-r--r--        6116]  xt_FLOWOFFLOAD.ko
+    │   │       ├── [-rw-r--r--        2328]  xt_LOG.ko
+    │   │       ├── [-rw-r--r--        2336]  xt_REDIRECT.ko
+    │   │       ├── [-rw-r--r--        4872]  xt_TCPMSS.ko
+    │   │       ├── [-rw-r--r--        1712]  xt_comment.ko
+    │   │       ├── [-rw-r--r--        3920]  xt_conntrack.ko
+    │   │       ├── [-rw-r--r--        2752]  xt_limit.ko
+    │   │       ├── [-rw-r--r--        1872]  xt_mac.ko
+    │   │       ├── [-rw-r--r--        2184]  xt_mark.ko
+    │   │       ├── [-rw-r--r--        2556]  xt_multiport.ko
+    │   │       ├── [-rw-r--r--        3604]  xt_nat.ko
+    │   │       ├── [-rw-r--r--        2252]  xt_state.ko
+    │   │       ├── [-rw-r--r--        3364]  xt_tcpudp.ko
+    │   │       └── [-rw-r--r--        3508]  xt_time.ko
+    │   ├── [drwxr-xr-x        4096]  netifd
+    │   │   ├── [-rwxrwxr-x        2813]  dhcp.script
+    │   │   ├── [-rwxr-xr-x        7062]  dhcpv6.script
+    │   │   ├── [-rw-r--r--       27523]  hostapd.sh
+    │   │   ├── [-rw-r--r--        9760]  netifd-proto.sh
+    │   │   ├── [-rw-r--r--        6365]  netifd-wireless.sh
+    │   │   ├── [drwxr-xr-x        4096]  proto
+    │   │   │   ├── [-rwxrwxr-x        2852]  dhcp.sh
+    │   │   │   └── [-rwxr-xr-x        4902]  dhcpv6.sh
+    │   │   ├── [-rw-r--r--         761]  utils.sh
+    │   │   └── [drwxr-xr-x        4096]  wireless
+    │   │       └── [-rwxr-xr-x       20668]  mac80211.sh
+    │   ├── [drwxr-xr-x        4096]  network
+    │   │   ├── [-rwxrwxr-x        1483]  config.sh
+    │   │   └── [-rw-r--r--         303]  switch.sh
+    │   ├── [drwxrwxr-x        4096]  preinit
+    │   │   ├── [-rw-r--r--         338]  00_preinit.conf
+    │   │   ├── [-rw-rw-r--         105]  01_preinit_do_ramips.sh
+    │   │   ├── [-rw-rw-r--         111]  02_default_set_state
+    │   │   ├── [-rw-rw-r--         378]  02_sysinfo
+    │   │   ├── [-rw-rw-r--        2115]  04_handle_checksumming
+    │   │   ├── [-rw-rw-r--         733]  07_set_preinit_iface_ramips
+    │   │   ├── [-rw-rw-r--         399]  10_indicate_failsafe
+    │   │   ├── [-rw-rw-r--        2865]  10_indicate_preinit
+    │   │   ├── [-rw-rw-r--        2544]  30_failsafe_wait
+    │   │   ├── [-rw-rw-r--         380]  40_run_failsafe_hook
+    │   │   ├── [-rw-rw-r--         254]  50_indicate_regular_preinit
+    │   │   ├── [-rw-rw-r--         243]  70_initramfs_test
+    │   │   ├── [-rw-rw-r--         316]  80_mount_root
+    │   │   ├── [-rw-rw-r--         702]  81_urandom_seed
+    │   │   ├── [-rw-rw-r--         640]  99_10_failsafe_login
+    │   │   └── [-rw-rw-r--         162]  99_10_run_init
+    │   ├── [-rwxrwxr-x        9405]  ramips.sh
+    │   ├── [drwxr-xr-x        4096]  upgrade
+    │   │   ├── [-rw-rw-r--        5272]  common.sh
+    │   │   ├── [-rwxrwxr-x         451]  do_stage2
+    │   │   ├── [-rw-rw-r--        1454]  fwtool.sh
+    │   │   ├── [drwxr-xr-x        4096]  keep.d
+    │   │   │   ├── [-rw-r--r--          97]  base-files
+    │   │   │   ├── [-rw-rw-r--         158]  base-files-essential
+    │   │   │   ├── [-rw-r--r--          18]  luci-base
+    │   │   │   └── [-rw-r--r--          32]  uhttpd
+    │   │   ├── [-rw-rw-r--         360]  luci-add-conffiles.sh
+    │   │   ├── [-rwxrwxr-x        1305]  platform.sh
+    │   │   ├── [-rwxrwxr-x        3095]  stage2
+    │   │   └── [-rw-rw-r--        2006]  ubnt.sh
+    │   └── [drwxr-xr-x        4096]  wifi
+    │       └── [-rw-r--r--        3015]  mac80211.sh
+    ├── [drwxr-xr-x        4096]  mnt
+    ├── [drwxr-xr-x        4096]  overlay
+    ├── [drwxr-xr-x        4096]  proc
+    ├── [drwxrwxr-x        4096]  rom
+    │   └── [-rw-rw-r--         116]  note
+    ├── [drwxr-xr-x        4096]  root
+    ├── [drwxrwxr-x        4096]  sbin
+    │   ├── [-rwxr-xr-x        4120]  askfirst
+    │   ├── [-rwxrwxr-x         200]  devstatus
+    │   ├── [-rwxrwxr-x          31]  firstboot
+    │   ├── [-rwxrwxr-x        1400]  fixup-mac-address
+    │   ├── [-rwxr-xr-x       78232]  fw3
+    │   ├── [lrwxrwxrwx          14]  halt -> ../bin/busybox
+    │   ├── [-rwxrwxr-x         354]  hotplug-call
+    │   ├── [lrwxrwxrwx          14]  hwclock -> ../bin/busybox
+    │   ├── [lrwxrwxrwx          14]  ifconfig -> ../bin/busybox
+    │   ├── [lrwxrwxrwx           4]  ifdown -> ifup
+    │   ├── [-rwxrwxr-x         273]  ifstatus
+    │   ├── [-rwxrwxr-x        1285]  ifup
+    │   ├── [-rwxr-xr-x       12472]  init
+    │   ├── [lrwxrwxrwx          10]  insmod -> kmodloader
+    │   ├── [lrwxrwxrwx          14]  ip -> ../bin/busybox
+    │   ├── [lrwxrwxrwx          10]  jffs2mark -> jffs2reset
+    │   ├── [-rwxr-xr-x        4120]  jffs2reset
+    │   ├── [-rwxr-xr-x       12328]  kmodloader
+    │   ├── [-rwxrwxr-x         496]  led.sh
+    │   ├── [-rwxr-xr-x        8488]  logd
+    │   ├── [-rwxr-xr-x       12328]  logread
+    │   ├── [lrwxrwxrwx          10]  lsmod -> kmodloader
+    │   ├── [-rwxrwxr-x         924]  luci-reload
+    │   ├── [lrwxrwxrwx          14]  mkswap -> ../bin/busybox
+    │   ├── [lrwxrwxrwx          10]  modinfo -> kmodloader
+    │   ├── [lrwxrwxrwx          10]  modprobe -> kmodloader
+    │   ├── [-rwxr-xr-x        4120]  mount_root
+    │   ├── [-rwxr-xr-x       24680]  mtd
+    │   ├── [-rwxr-xr-x       95816]  netifd
+    │   ├── [lrwxrwxrwx          14]  pivot_root -> ../bin/busybox
+    │   ├── [-rwxrwxr-x        3436]  pkg_check
+    │   ├── [lrwxrwxrwx          14]  poweroff -> ../bin/busybox
+    │   ├── [-rwxr-xr-x       50536]  procd
+    │   ├── [lrwxrwxrwx          14]  reboot -> ../bin/busybox
+    │   ├── [-rwxr-xr-x         489]  reload_config
+    │   ├── [lrwxrwxrwx          10]  rmmod -> kmodloader
+    │   ├── [lrwxrwxrwx          14]  route -> ../bin/busybox
+    │   ├── [-rwxr-xr-x       33016]  rpcd
+    │   ├── [lrwxrwxrwx          14]  start-stop-daemon -> ../bin/busybox
+    │   ├── [lrwxrwxrwx          14]  swapoff -> ../bin/busybox
+    │   ├── [lrwxrwxrwx          14]  swapon -> ../bin/busybox
+    │   ├── [-rwxr-xr-x       12568]  swconfig
+    │   ├── [lrwxrwxrwx          14]  switch_root -> ../bin/busybox
+    │   ├── [lrwxrwxrwx          14]  sysctl -> ../bin/busybox
+    │   ├── [-rwxrwxr-x       10388]  sysupgrade
+    │   ├── [-rwxr-xr-x       16520]  ubusd
+    │   ├── [-rwxr-xr-x       12328]  uci
+    │   ├── [-rwxr-xr-x        8216]  udevtrigger
+    │   ├── [lrwxrwxrwx          14]  udhcpc -> ../bin/busybox
+    │   ├── [-rwxr-xr-x        8232]  upgraded
+    │   ├── [-rwxrwxr-x         397]  urandom_seed
+    │   ├── [-rwxr-xr-x        8216]  urngd
+    │   ├── [-rwxr-xr-x        8216]  validate_data
+    │   └── [-rwxrwxr-x        4902]  wifi
+    ├── [drwxr-xr-x        4096]  sys
+    ├── [drwxrwxrwx        4096]  tmp
+    ├── [drwxr-xr-x        4096]  usr
+    │   ├── [drwxr-xr-x        4096]  bin
+    │   │   ├── [lrwxrwxrwx          17]  [ -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  [[ -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  awk -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  basename -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  bunzip2 -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  bzcat -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  clear -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  cmp -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  crontab -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  cut -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          16]  dbclient -> ../sbin/dropbear
+    │   │   ├── [lrwxrwxrwx          17]  dirname -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          16]  dropbearkey -> ../sbin/dropbear
+    │   │   ├── [lrwxrwxrwx          17]  du -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  env -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  expr -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  find -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  flock -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  free -> ../../bin/busybox
+    │   │   ├── [-rwxr-xr-x        8232]  fwtool
+    │   │   ├── [-rwxr-xr-x        4120]  getrandom
+    │   │   ├── [lrwxrwxrwx          17]  head -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  hexdump -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  id -> ../../bin/busybox
+    │   │   ├── [-rwxr-xr-x       12439]  iwinfo
+    │   │   ├── [-rwxr-xr-x       12328]  jshn
+    │   │   ├── [-rwxr-xr-x       16520]  jsonfilter
+    │   │   ├── [lrwxrwxrwx          17]  killall -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  ldd -> ../../lib/libc.so
+    │   │   ├── [lrwxrwxrwx          17]  less -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  logger -> ../../bin/busybox
+    │   │   ├── [-rwxr-xr-x       12539]  lua
+    │   │   ├── [-rwxr-xr-x       12551]  luci-bwc
+    │   │   ├── [lrwxrwxrwx          17]  md5sum -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  mkfifo -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  nc -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  nslookup -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  pgrep -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  printf -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  readlink -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  reset -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          18]  scp -> /usr/sbin/dropbear
+    │   │   ├── [lrwxrwxrwx          17]  seq -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  sha256sum -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  sort -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          18]  ssh -> /usr/sbin/dropbear
+    │   │   ├── [lrwxrwxrwx          17]  strings -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  tail -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  tee -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  test -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  time -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  top -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  tr -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  uniq -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  uptime -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  wc -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          18]  wget -> /bin/uclient-fetch
+    │   │   ├── [lrwxrwxrwx          17]  which -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  xargs -> ../../bin/busybox
+    │   │   └── [lrwxrwxrwx          17]  yes -> ../../bin/busybox
+    │   ├── [drwxr-xr-x        4096]  lib
+    │   │   ├── [drwxr-xr-x        4096]  dnsmasq
+    │   │   │   └── [-rwxr-xr-x         839]  dhcp-script.sh
+    │   │   ├── [drwxr-xr-x        4096]  iptables
+    │   │   ├── [lrwxrwxrwx          17]  libip4tc.so.2 -> libip4tc.so.2.0.0
+    │   │   ├── [-rwxr-xr-x       21007]  libip4tc.so.2.0.0
+    │   │   ├── [lrwxrwxrwx          17]  libip6tc.so.2 -> libip6tc.so.2.0.0
+    │   │   ├── [-rwxr-xr-x       21019]  libip6tc.so.2.0.0
+    │   │   ├── [-rwxr-xr-x       60811]  libiptext.so
+    │   │   ├── [-rwxr-xr-x       25619]  libiptext4.so
+    │   │   ├── [-rwxr-xr-x       25603]  libiptext6.so
+    │   │   ├── [-rwxr-xr-x       50983]  libiwinfo.so
+    │   │   ├── [lrwxrwxrwx          18]  libjson-c.so.2 -> libjson-c.so.2.0.2
+    │   │   ├── [-rwxr-xr-x       29211]  libjson-c.so.2.0.2
+    │   │   ├── [-rw-r--r--      124375]  liblua.so.5.1.5
+    │   │   ├── [lrwxrwxrwx          18]  liblucihttp.so.0 -> liblucihttp.so.0.1
+    │   │   ├── [-rw-r--r--       12407]  liblucihttp.so.0.1
+    │   │   ├── [-rwxr-xr-x       25455]  libnl-tiny.so
+    │   │   ├── [-rw-r--r--       16675]  libuclient.so
+    │   │   ├── [lrwxrwxrwx          20]  libxtables.so.12 -> libxtables.so.12.2.0
+    │   │   ├── [-rwxr-xr-x       37403]  libxtables.so.12.2.0
+    │   │   ├── [drwxr-xr-x        4096]  lua
+    │   │   │   ├── [-rwxr-xr-x       20647]  iwinfo.so
+    │   │   │   ├── [drwxr-xr-x        4096]  luci
+    │   │   │   │   ├── [-rw-r--r--         146]  cacheloader.lua
+    │   │   │   │   ├── [-rw-r--r--         919]  ccache.lua
+    │   │   │   │   ├── [-rw-r--r--         258]  config.lua
+    │   │   │   │   ├── [drwxrwxr-x        4096]  controller
+    │   │   │   │   │   ├── [drwxrwxr-x        4096]  admin
+    │   │   │   │   │   │   ├── [-rw-r--r--        3482]  index.lua
+    │   │   │   │   │   │   ├── [-rw-r--r--         947]  network.lua
+    │   │   │   │   │   │   └── [-rw-r--r--        1049]  uci.lua
+    │   │   │   │   │   └── [-rw-r--r--         648]  firewall.lua
+    │   │   │   │   ├── [-rw-r--r--         509]  debug.lua
+    │   │   │   │   ├── [-rw-r--r--       22418]  dispatcher.lua
+    │   │   │   │   ├── [-rw-r--r--        7618]  http.lua
+    │   │   │   │   ├── [-rw-r--r--         905]  i18n.lua
+    │   │   │   │   ├── [-rwxr-xr-x       24891]  ip.so
+    │   │   │   │   ├── [-rwxr-xr-x       12591]  jsonc.so
+    │   │   │   │   ├── [-rw-r--r--        3276]  ltn12.lua
+    │   │   │   │   ├── [drwxrwxr-x        4096]  model
+    │   │   │   │   │   ├── [drwxrwxr-x        4096]  cbi
+    │   │   │   │   │   │   └── [drwxrwxr-x        4096]  admin_system
+    │   │   │   │   │   │       └── [-rw-r--r--        2113]  backupfiles.lua
+    │   │   │   │   │   └── [-rw-r--r--        6417]  uci.lua
+    │   │   │   │   ├── [drwxrwxr-x        4096]  sgi
+    │   │   │   │   │   ├── [-rw-r--r--        1106]  cgi.lua
+    │   │   │   │   │   └── [-rw-r--r--        1632]  uhttpd.lua
+    │   │   │   │   ├── [-rw-r--r--          61]  store.lua
+    │   │   │   │   ├── [drwxrwxr-x        4096]  sys
+    │   │   │   │   │   ├── [drwxrwxr-x        4096]  zoneinfo
+    │   │   │   │   │   │   ├── [-rw-r--r--       16433]  tzdata.lua
+    │   │   │   │   │   │   └── [-rw-r--r--         497]  tzoffset.lua
+    │   │   │   │   │   └── [-rw-r--r--         297]  zoneinfo.lua
+    │   │   │   │   ├── [-rw-r--r--        8582]  sys.lua
+    │   │   │   │   ├── [drwxr-xr-x        4096]  template
+    │   │   │   │   │   └── [-rwxr-xr-x       16819]  parser.so
+    │   │   │   │   ├── [-rw-r--r--        1290]  template.lua
+    │   │   │   │   ├── [-rw-r--r--        8592]  util.lua
+    │   │   │   │   ├── [-rw-r--r--         534]  version.lua
+    │   │   │   │   └── [drwxrwxr-x        4096]  view
+    │   │   │   │       ├── [drwxrwxr-x        4096]  admin_status
+    │   │   │   │       │   └── [-rw-rw-r--        1925]  index.htm
+    │   │   │   │       ├── [-rw-rw-r--         562]  csrftoken.htm
+    │   │   │   │       ├── [-rw-rw-r--         229]  empty_node_placeholder.htm
+    │   │   │   │       ├── [-rw-rw-r--         373]  error404.htm
+    │   │   │   │       ├── [-rw-rw-r--         346]  error500.htm
+    │   │   │   │       ├── [-rw-rw-r--         798]  footer.htm
+    │   │   │   │       ├── [-rw-rw-r--        1559]  header.htm
+    │   │   │   │       ├── [-rw-rw-r--         210]  indexer.htm
+    │   │   │   │       ├── [-rw-rw-r--        2290]  sysauth.htm
+    │   │   │   │       ├── [drwxrwxr-x        4096]  themes
+    │   │   │   │       │   └── [drwxrwxr-x        4096]  bootstrap
+    │   │   │   │       │       ├── [-rw-rw-r--         651]  footer.htm
+    │   │   │   │       │       └── [-rw-rw-r--        2777]  header.htm
+    │   │   │   │       └── [-rw-rw-r--         223]  view.htm
+    │   │   │   ├── [-rw-r--r--        8395]  lucihttp.so
+    │   │   │   ├── [drwxrwxr-x        4096]  nixio
+    │   │   │   │   ├── [-rw-rw-r--        3723]  fs.lua
+    │   │   │   │   └── [-rw-rw-r--        5824]  util.lua
+    │   │   │   ├── [-rwxr-xr-x       66491]  nixio.so
+    │   │   │   └── [-rwxr-xr-x       16723]  ubus.so
+    │   │   ├── [drwxr-xr-x        4096]  opkg
+    │   │   │   ├── [drwxr-xr-x       12288]  info
+    │   │   │   │   ├── [-rw-r--r--         225]  base-files.conffiles
+    │   │   │   │   ├── [-rw-r--r--         326]  base-files.control
+    │   │   │   │   ├── [-rw-r--r--        2367]  base-files.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  base-files.prerm
+    │   │   │   │   ├── [-rw-r--r--         387]  busybox.control
+    │   │   │   │   ├── [-rw-r--r--        1577]  busybox.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  busybox.prerm
+    │   │   │   │   ├── [-rw-r--r--         372]  cgi-io.control
+    │   │   │   │   ├── [-rw-r--r--         116]  cgi-io.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  cgi-io.prerm
+    │   │   │   │   ├── [-rw-r--r--          35]  dnsmasq.conffiles
+    │   │   │   │   ├── [-rw-r--r--         346]  dnsmasq.control
+    │   │   │   │   ├── [-rw-r--r--         246]  dnsmasq.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  dnsmasq.prerm
+    │   │   │   │   ├── [-rw-r--r--          57]  dropbear.conffiles
+    │   │   │   │   ├── [-rw-r--r--         417]  dropbear.control
+    │   │   │   │   ├── [-rw-r--r--         136]  dropbear.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  dropbear.prerm
+    │   │   │   │   ├── [-rw-r--r--          40]  firewall.conffiles
+    │   │   │   │   ├── [-rw-r--r--         488]  firewall.control
+    │   │   │   │   ├── [-rw-r--r--         132]  firewall.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  firewall.prerm
+    │   │   │   │   ├── [-rw-r--r--         281]  fstools.control
+    │   │   │   │   ├── [-rw-r--r--          69]  fstools.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  fstools.prerm
+    │   │   │   │   ├── [-rw-r--r--         277]  fwtool.control
+    │   │   │   │   ├── [-rw-r--r--          16]  fwtool.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  fwtool.prerm
+    │   │   │   │   ├── [-rw-r--r--         282]  getrandom.control
+    │   │   │   │   ├── [-rw-r--r--          19]  getrandom.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  getrandom.prerm
+    │   │   │   │   ├── [-rw-r--r--         318]  hostapd-common.control
+    │   │   │   │   ├── [-rw-r--r--          42]  hostapd-common.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  hostapd-common.prerm
+    │   │   │   │   ├── [-rw-r--r--         261]  ip6tables.control
+    │   │   │   │   ├── [-rw-r--r--          73]  ip6tables.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  ip6tables.prerm
+    │   │   │   │   ├── [-rw-r--r--         586]  iptables.control
+    │   │   │   │   ├── [-rw-r--r--         101]  iptables.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  iptables.prerm
+    │   │   │   │   ├── [-rw-r--r--         277]  iw.control
+    │   │   │   │   ├── [-rw-r--r--          13]  iw.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  iw.prerm
+    │   │   │   │   ├── [-rw-r--r--         330]  iwinfo.control
+    │   │   │   │   ├── [-rw-r--r--          16]  iwinfo.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  iwinfo.prerm
+    │   │   │   │   ├── [-rw-r--r--         340]  jshn.control
+    │   │   │   │   ├── [-rw-r--r--          41]  jshn.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  jshn.prerm
+    │   │   │   │   ├── [-rw-r--r--         307]  jsonfilter.control
+    │   │   │   │   ├── [-rw-r--r--          20]  jsonfilter.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  jsonfilter.prerm
+    │   │   │   │   ├── [-rw-r--r--         244]  kernel.control
+    │   │   │   │   ├── [-rw-r--r--           0]  kernel.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kernel.prerm
+    │   │   │   │   ├── [-rw-r--r--         378]  kmod-cfg80211.control
+    │   │   │   │   ├── [-rw-r--r--         161]  kmod-cfg80211.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kmod-cfg80211.prerm
+    │   │   │   │   ├── [-rw-r--r--         620]  kmod-gpio-button-hotplug.control
+    │   │   │   │   ├── [-rw-r--r--         126]  kmod-gpio-button-hotplug.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kmod-gpio-button-hotplug.prerm
+    │   │   │   │   ├── [-rw-r--r--         338]  kmod-ip6tables.control
+    │   │   │   │   ├── [-rw-r--r--         184]  kmod-ip6tables.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kmod-ip6tables.prerm
+    │   │   │   │   ├── [-rw-r--r--         425]  kmod-ipt-conntrack.control
+    │   │   │   │   ├── [-rw-r--r--         101]  kmod-ipt-conntrack.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kmod-ipt-conntrack.prerm
+    │   │   │   │   ├── [-rw-r--r--         393]  kmod-ipt-core.control
+    │   │   │   │   ├── [-rw-r--r--         524]  kmod-ipt-core.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kmod-ipt-core.prerm
+    │   │   │   │   ├── [-rw-r--r--         360]  kmod-ipt-nat.control
+    │   │   │   │   ├── [-rw-r--r--         169]  kmod-ipt-nat.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kmod-ipt-nat.prerm
+    │   │   │   │   ├── [-rw-r--r--         328]  kmod-ipt-offload.control
+    │   │   │   │   ├── [-rw-r--r--          67]  kmod-ipt-offload.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kmod-ipt-offload.prerm
+    │   │   │   │   ├── [-rw-r--r--         294]  kmod-leds-gpio.control
+    │   │   │   │   ├── [-rw-r--r--          96]  kmod-leds-gpio.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kmod-leds-gpio.prerm
+    │   │   │   │   ├── [-rw-r--r--         374]  kmod-mac80211.control
+    │   │   │   │   ├── [-rw-r--r--          34]  kmod-mac80211.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kmod-mac80211.prerm
+    │   │   │   │   ├── [-rw-r--r--         363]  kmod-mt76-core.control
+    │   │   │   │   ├── [-rw-r--r--          30]  kmod-mt76-core.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kmod-mt76-core.prerm
+    │   │   │   │   ├── [-rw-r--r--         373]  kmod-mt7603.control
+    │   │   │   │   ├── [-rw-r--r--         111]  kmod-mt7603.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kmod-mt7603.prerm
+    │   │   │   │   ├── [-rw-r--r--         294]  kmod-nf-conntrack.control
+    │   │   │   │   ├── [-rw-r--r--         230]  kmod-nf-conntrack.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kmod-nf-conntrack.prerm
+    │   │   │   │   ├── [-rw-r--r--         319]  kmod-nf-conntrack6.control
+    │   │   │   │   ├── [-rw-r--r--         112]  kmod-nf-conntrack6.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kmod-nf-conntrack6.prerm
+    │   │   │   │   ├── [-rw-r--r--         300]  kmod-nf-flow.control
+    │   │   │   │   ├── [-rw-r--r--         104]  kmod-nf-flow.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kmod-nf-flow.prerm
+    │   │   │   │   ├── [-rw-r--r--         266]  kmod-nf-ipt.control
+    │   │   │   │   ├── [-rw-r--r--          91]  kmod-nf-ipt.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kmod-nf-ipt.prerm
+    │   │   │   │   ├── [-rw-r--r--         281]  kmod-nf-ipt6.control
+    │   │   │   │   ├── [-rw-r--r--          59]  kmod-nf-ipt6.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kmod-nf-ipt6.prerm
+    │   │   │   │   ├── [-rw-r--r--         285]  kmod-nf-nat.control
+    │   │   │   │   ├── [-rw-r--r--         180]  kmod-nf-nat.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kmod-nf-nat.prerm
+    │   │   │   │   ├── [-rw-r--r--         287]  kmod-nf-reject.control
+    │   │   │   │   ├── [-rw-r--r--          65]  kmod-nf-reject.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kmod-nf-reject.prerm
+    │   │   │   │   ├── [-rw-r--r--         289]  kmod-nf-reject6.control
+    │   │   │   │   ├── [-rw-r--r--          66]  kmod-nf-reject6.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  kmod-nf-reject6.prerm
+    │   │   │   │   ├── [-rw-r--r--         321]  libblobmsg-json.control
+    │   │   │   │   ├── [-rw-r--r--          24]  libblobmsg-json.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  libblobmsg-json.prerm
+    │   │   │   │   ├── [-rw-r--r--         311]  libc.control
+    │   │   │   │   ├── [-rw-r--r--          54]  libc.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  libc.prerm
+    │   │   │   │   ├── [-rw-r--r--         324]  libgcc1.control
+    │   │   │   │   ├── [-rw-r--r--          19]  libgcc1.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  libgcc1.prerm
+    │   │   │   │   ├── [-rw-r--r--         275]  libip4tc2.control
+    │   │   │   │   ├── [-rw-r--r--          73]  libip4tc2.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  libip4tc2.prerm
+    │   │   │   │   ├── [-rw-r--r--         275]  libip6tc2.control
+    │   │   │   │   ├── [-rw-r--r--          73]  libip6tc2.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  libip6tc2.prerm
+    │   │   │   │   ├── [-rw-r--r--         389]  libiwinfo-lua.control
+    │   │   │   │   ├── [-rw-r--r--          23]  libiwinfo-lua.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  libiwinfo-lua.prerm
+    │   │   │   │   ├── [-rw-r--r--         448]  libiwinfo20181126.control
+    │   │   │   │   ├── [-rw-r--r--          56]  libiwinfo20181126.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  libiwinfo20181126.prerm
+    │   │   │   │   ├── [-rw-r--r--         352]  libjson-c2.control
+    │   │   │   │   ├── [-rw-r--r--          52]  libjson-c2.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  libjson-c2.prerm
+    │   │   │   │   ├── [-rw-r--r--         313]  libjson-script.control
+    │   │   │   │   ├── [-rw-r--r--          23]  libjson-script.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  libjson-script.prerm
+    │   │   │   │   ├── [-rw-r--r--         530]  liblua5.1.5.control
+    │   │   │   │   ├── [-rw-r--r--          25]  liblua5.1.5.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  liblua5.1.5.prerm
+    │   │   │   │   ├── [-rw-r--r--         366]  liblucihttp-lua.control
+    │   │   │   │   ├── [-rw-r--r--          25]  liblucihttp-lua.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  liblucihttp-lua.prerm
+    │   │   │   │   ├── [-rw-r--r--         334]  liblucihttp0.control
+    │   │   │   │   ├── [-rw-r--r--          54]  liblucihttp0.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  liblucihttp0.prerm
+    │   │   │   │   ├── [-rw-r--r--         294]  libnl-tiny.control
+    │   │   │   │   ├── [-rw-r--r--          23]  libnl-tiny.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  libnl-tiny.prerm
+    │   │   │   │   ├── [-rw-r--r--         289]  libubox20191228.control
+    │   │   │   │   ├── [-rw-r--r--          16]  libubox20191228.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  libubox20191228.prerm
+    │   │   │   │   ├── [-rw-r--r--         321]  libubus-lua.control
+    │   │   │   │   ├── [-rw-r--r--          21]  libubus-lua.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  libubus-lua.prerm
+    │   │   │   │   ├── [-rw-r--r--         314]  libubus20210603.control
+    │   │   │   │   ├── [-rw-r--r--          25]  libubus20210603.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  libubus20210603.prerm
+    │   │   │   │   ├── [-rw-r--r--         340]  libuci20130104.control
+    │   │   │   │   ├── [-rw-r--r--          15]  libuci20130104.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  libuci20130104.prerm
+    │   │   │   │   ├── [-rw-r--r--         316]  libuclient20160123.control
+    │   │   │   │   ├── [-rw-r--r--          23]  libuclient20160123.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  libuclient20160123.prerm
+    │   │   │   │   ├── [-rw-r--r--         273]  libxtables12.control
+    │   │   │   │   ├── [-rw-r--r--          78]  libxtables12.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  libxtables12.prerm
+    │   │   │   │   ├── [-rw-r--r--         325]  logd.control
+    │   │   │   │   ├── [-rw-r--r--          41]  logd.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  logd.prerm
+    │   │   │   │   ├── [-rw-r--r--         492]  lua.control
+    │   │   │   │   ├── [-rw-r--r--          13]  lua.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  lua.prerm
+    │   │   │   │   ├── [-rw-r--r--         295]  luci-app-firewall.control
+    │   │   │   │   ├── [-rw-r--r--         385]  luci-app-firewall.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  luci-app-firewall.prerm
+    │   │   │   │   ├── [-rw-r--r--          69]  luci-base.conffiles
+    │   │   │   │   ├── [-rw-r--r--         362]  luci-base.control
+    │   │   │   │   ├── [-rw-r--r--        3226]  luci-base.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  luci-base.prerm
+    │   │   │   │   ├── [-rw-r--r--         307]  luci-lib-ip.control
+    │   │   │   │   ├── [-rw-r--r--          24]  luci-lib-ip.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  luci-lib-ip.prerm
+    │   │   │   │   ├── [-rw-r--r--         263]  luci-lib-jsonc.control
+    │   │   │   │   ├── [-rw-r--r--          27]  luci-lib-jsonc.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  luci-lib-jsonc.prerm
+    │   │   │   │   ├── [-rw-r--r--         269]  luci-lib-nixio.control
+    │   │   │   │   ├── [-rw-r--r--         111]  luci-lib-nixio.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  luci-lib-nixio.prerm
+    │   │   │   │   ├── [-rw-r--r--         360]  luci-mod-admin-full.control
+    │   │   │   │   ├── [-rw-r--r--           0]  luci-mod-admin-full.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  luci-mod-admin-full.prerm
+    │   │   │   │   ├── [-rw-r--r--         308]  luci-mod-network.control
+    │   │   │   │   ├── [-rw-r--r--         473]  luci-mod-network.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  luci-mod-network.prerm
+    │   │   │   │   ├── [-rw-r--r--         305]  luci-mod-status.control
+    │   │   │   │   ├── [-rw-r--r--        1163]  luci-mod-status.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  luci-mod-status.prerm
+    │   │   │   │   ├── [-rw-r--r--         290]  luci-mod-system.control
+    │   │   │   │   ├── [-rw-r--r--         595]  luci-mod-system.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  luci-mod-system.prerm
+    │   │   │   │   ├── [-rw-r--r--         274]  luci-theme-bootstrap.control
+    │   │   │   │   ├── [-rw-r--r--         305]  luci-theme-bootstrap.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  luci-theme-bootstrap.prerm
+    │   │   │   │   ├── [-rw-r--r--         294]  mtd.control
+    │   │   │   │   ├── [-rw-r--r--          10]  mtd.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  mtd.prerm
+    │   │   │   │   ├── [-rw-r--r--         380]  netifd.control
+    │   │   │   │   ├── [-rw-r--r--         338]  netifd.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  netifd.prerm
+    │   │   │   │   ├── [-rw-r--r--         311]  odhcp6c.control
+    │   │   │   │   ├── [-rw-r--r--          72]  odhcp6c.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  odhcp6c.prerm
+    │   │   │   │   ├── [-rw-r--r--         758]  odhcpd-ipv6only.control
+    │   │   │   │   ├── [-rw-r--r--          94]  odhcpd-ipv6only.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  odhcpd-ipv6only.prerm
+    │   │   │   │   ├── [-rw-r--r--         409]  procd.control
+    │   │   │   │   ├── [-rw-r--r--         177]  procd.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  procd.prerm
+    │   │   │   │   ├── [-rw-r--r--         347]  rpcd-mod-file.control
+    │   │   │   │   ├── [-rw-r--r--          22]  rpcd-mod-file.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  rpcd-mod-file.prerm
+    │   │   │   │   ├── [-rw-r--r--         362]  rpcd-mod-iwinfo.control
+    │   │   │   │   ├── [-rw-r--r--          24]  rpcd-mod-iwinfo.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  rpcd-mod-iwinfo.prerm
+    │   │   │   │   ├── [-rw-r--r--         351]  rpcd-mod-luci.control
+    │   │   │   │   ├── [-rw-r--r--          22]  rpcd-mod-luci.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  rpcd-mod-luci.prerm
+    │   │   │   │   ├── [-rw-r--r--          17]  rpcd.conffiles
+    │   │   │   │   ├── [-rw-r--r--         432]  rpcd.control
+    │   │   │   │   ├── [-rw-r--r--          88]  rpcd.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  rpcd.prerm
+    │   │   │   │   ├── [-rw-r--r--         295]  swconfig.control
+    │   │   │   │   ├── [-rw-r--r--          38]  swconfig.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  swconfig.prerm
+    │   │   │   │   ├── [-rw-r--r--         334]  ubox.control
+    │   │   │   │   ├── [-rw-r--r--         123]  ubox.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  ubox.prerm
+    │   │   │   │   ├── [-rw-r--r--         306]  ubus.control
+    │   │   │   │   ├── [-rw-r--r--          10]  ubus.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  ubus.prerm
+    │   │   │   │   ├── [-rw-r--r--         293]  ubusd.control
+    │   │   │   │   ├── [-rw-r--r--          12]  ubusd.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  ubusd.prerm
+    │   │   │   │   ├── [-rw-r--r--         305]  uci.control
+    │   │   │   │   ├── [-rw-r--r--          29]  uci.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  uci.prerm
+    │   │   │   │   ├── [-rw-r--r--         376]  uclient-fetch.control
+    │   │   │   │   ├── [-rw-r--r--          19]  uclient-fetch.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  uclient-fetch.prerm
+    │   │   │   │   ├── [-rw-r--r--         415]  uhttpd-mod-ubus.control
+    │   │   │   │   ├── [-rw-r--r--          57]  uhttpd-mod-ubus.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  uhttpd-mod-ubus.prerm
+    │   │   │   │   ├── [-rw-r--r--          19]  uhttpd.conffiles
+    │   │   │   │   ├── [-rw-r--r--         458]  uhttpd.control
+    │   │   │   │   ├── [-rw-r--r--          82]  uhttpd.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  uhttpd.prerm
+    │   │   │   │   ├── [-rw-r--r--         253]  urandom-seed.control
+    │   │   │   │   ├── [-rw-r--r--          73]  urandom-seed.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  urandom-seed.prerm
+    │   │   │   │   ├── [-rw-r--r--         771]  urngd.control
+    │   │   │   │   ├── [-rw-r--r--          30]  urngd.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  urngd.prerm
+    │   │   │   │   ├── [-rw-r--r--         268]  wireless-regdb.control
+    │   │   │   │   ├── [-rw-r--r--          28]  wireless-regdb.list
+    │   │   │   │   ├── [-rwxr-xr-x         117]  wireless-regdb.prerm
+    │   │   │   │   ├── [-rw-r--r--         635]  wpad-basic.control
+    │   │   │   │   ├── [-rw-r--r--          58]  wpad-basic.list
+    │   │   │   │   └── [-rwxr-xr-x         117]  wpad-basic.prerm
+    │   │   │   ├── [drwxr-xr-x        4096]  lists
+    │   │   │   └── [-rw-r--r--       19752]  status
+    │   │   ├── [-rw-rw-r--         553]  os-release
+    │   │   ├── [drwxr-xr-x        4096]  rpcd
+    │   │   │   ├── [-rwxr-xr-x       12675]  file.so
+    │   │   │   ├── [-rwxr-xr-x       12535]  iwinfo.so
+    │   │   │   └── [-rwxr-xr-x       25087]  luci.so
+    │   │   └── [-rwxr-xr-x       12543]  uhttpd_ubus.so
+    │   ├── [drwxrwxr-x        4096]  libexec
+    │   │   ├── [-rwxr-xr-x       16456]  cgi-io
+    │   │   ├── [-rwxrwxr-x         104]  login.sh
+    │   │   ├── [-rwxrwxr-x        1365]  luci-peeraddr
+    │   │   ├── [drwxrwxr-x        4096]  rpcd
+    │   │   │   └── [-rwxrwxr-x       15406]  luci
+    │   │   └── [-rwxrwxr-x        1565]  validate_firmware_image
+    │   ├── [drwxr-xr-x        4096]  sbin
+    │   │   ├── [lrwxrwxrwx          17]  brctl -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  chroot -> ../../bin/busybox
+    │   │   ├── [lrwxrwxrwx          17]  crond -> ../../bin/busybox
+    │   │   ├── [-rwxr-xr-x      151032]  dnsmasq
+    │   │   ├── [-rwxr-xr-x      168360]  dropbear
+    │   │   ├── [lrwxrwxrwx           4]  hostapd -> wpad
+    │   │   ├── [lrwxrwxrwx          20]  ip6tables -> xtables-legacy-multi
+    │   │   ├── [lrwxrwxrwx          20]  ip6tables-restore -> xtables-legacy-multi
+    │   │   ├── [lrwxrwxrwx          20]  ip6tables-save -> xtables-legacy-multi
+    │   │   ├── [lrwxrwxrwx          20]  iptables -> xtables-legacy-multi
+    │   │   ├── [lrwxrwxrwx          20]  iptables-restore -> xtables-legacy-multi
+    │   │   ├── [lrwxrwxrwx          20]  iptables-save -> xtables-legacy-multi
+    │   │   ├── [-rwxr-xr-x       70488]  iw
+    │   │   ├── [lrwxrwxrwx          17]  ntpd -> ../../bin/busybox
+    │   │   ├── [-rwxr-xr-x          45]  ntpd-hotplug
+    │   │   ├── [-rwxr-xr-x       33880]  odhcp6c
+    │   │   ├── [-rwxr-xr-x       49736]  odhcpd
+    │   │   ├── [-rwxr-xr-x         134]  odhcpd-update
+    │   │   ├── [-rwxr-xr-x       33192]  uhttpd
+    │   │   ├── [lrwxrwxrwx           4]  wpa_supplicant -> wpad
+    │   │   ├── [-rwxr-xr-x      469128]  wpad
+    │   │   └── [-rwxr-xr-x       50488]  xtables-legacy-multi
+    │   └── [drwxrwxr-x        4096]  share
+    │       ├── [drwxrwxr-x        4096]  acl.d
+    │       │   ├── [-rw-r--r--          50]  dnsmasq_acl.json
+    │       │   └── [-rw-rw-r--          91]  luci-base.json
+    │       ├── [drwxr-xr-x        4096]  dnsmasq
+    │       │   ├── [-rw-------         340]  dhcpbogushostname.conf
+    │       │   └── [-rw-------         311]  rfc6761.conf
+    │       ├── [drwxr-xr-x        4096]  fw3
+    │       │   └── [-rw-------        2198]  helpers.conf
+    │       ├── [drwxr-xr-x        4096]  libiwinfo
+    │       │   └── [-rw-r--r--       12504]  hardware.txt
+    │       ├── [drwxr-xr-x        4096]  libubox
+    │       │   └── [-rw-r--r--        5457]  jshn.sh
+    │       ├── [drwxrwxr-x        4096]  luci
+    │       │   └── [drwxrwxr-x        4096]  menu.d
+    │       │       ├── [-rw-rw-r--        2434]  luci-base.json
+    │       │       ├── [-rw-rw-r--        1620]  luci-mod-status.json
+    │       │       └── [-rw-rw-r--        1769]  luci-mod-system.json
+    │       ├── [drwxrwxr-x        4096]  rpcd
+    │       │   └── [drwxrwxr-x        4096]  acl.d
+    │       │       ├── [-rw-rw-r--         269]  luci-app-openvpn.json
+    │       │       ├── [-rw-rw-r--        4130]  luci-base.json
+    │       │       └── [-rw-r--r--         179]  unauthenticated.json
+    │       └── [drwxrwxr-x        4096]  udhcpc
+    │           └── [-rwxrwxr-x        1346]  default.script
+    ├── [lrwxrwxrwx           3]  var -> tmp
+    └── [drwxr-xr-x        4096]  www
+        ├── [drwxrwxr-x        4096]  cgi-bin
+        │   ├── [lrwxrwxrwx          24]  cgi-backup -> ../../usr/libexec/cgi-io
+        │   ├── [lrwxrwxrwx          24]  cgi-download -> ../../usr/libexec/cgi-io
+        │   ├── [lrwxrwxrwx          24]  cgi-exec -> ../../usr/libexec/cgi-io
+        │   ├── [lrwxrwxrwx          24]  cgi-upload -> ../../usr/libexec/cgi-io
+        │   └── [-rwxrwxr-x         135]  luci
+        ├── [-rw-rw-r--         522]  index.html
+        └── [drwxrwxr-x        4096]  luci-static
+            ├── [drwxrwxr-x        4096]  bootstrap
+            │   ├── [-rw-r--r--       34239]  cascade.css
+            │   ├── [-rw-rw-r--         733]  favicon.png
+            │   └── [-rw-r--r--        6639]  mobile.css
+            └── [drwxrwxr-x        4096]  resources
+                ├── [-rw-rw-r--        1065]  bandwidth.svg
+                ├── [drwxrwxr-x        4096]  bandwidth.svg.extracted
+                │   └── [drwxrwxr-x        4096]  8A
+                │       └── [-rw-rw-r--         926]  image.svg
+                ├── [drwxrwxr-x        4096]  cbi
+                │   ├── [-rw-rw-r--         389]  file.svg
+                │   ├── [-rw-rw-r--         415]  folder.svg
+                │   └── [-rw-rw-r--         444]  link.svg
+                ├── [-rw-r--r--       15836]  cbi.js
+                ├── [-rw-rw-r--        1162]  connections.svg
+                ├── [drwxrwxr-x        4096]  connections.svg.extracted
+                │   └── [drwxrwxr-x        4096]  8A
+                │       └── [-rw-rw-r--        1023]  image.svg
+                ├── [-rw-r--r--        9986]  firewall.js
+                ├── [-rw-r--r--       45959]  form.js
+                ├── [-rw-r--r--        3721]  fs.js
+                ├── [drwxrwxr-x        4096]  icons
+                │   ├── [-rw-rw-r--         652]  alias.png
+                │   ├── [-rw-rw-r--         391]  alias_disabled.png
+                │   ├── [-rw-rw-r--         681]  bridge.png
+                │   ├── [-rw-rw-r--         405]  bridge_disabled.png
+                │   ├── [-rw-rw-r--         701]  ethernet.png
+                │   ├── [-rw-rw-r--         399]  ethernet_disabled.png
+                │   ├── [-rw-rw-r--        1786]  loading.gif
+                │   ├── [-rw-rw-r--         518]  port_down.png
+                │   ├── [-rw-rw-r--         586]  port_up.png
+                │   ├── [-rw-rw-r--         458]  signal-0-25.png
+                │   ├── [-rw-rw-r--         435]  signal-0.png
+                │   ├── [-rw-rw-r--         465]  signal-25-50.png
+                │   ├── [-rw-rw-r--         467]  signal-50-75.png
+                │   ├── [-rw-rw-r--         457]  signal-75-100.png
+                │   ├── [-rw-rw-r--         639]  signal-none.png
+                │   ├── [-rw-rw-r--         676]  switch.png
+                │   ├── [-rw-rw-r--         398]  switch_disabled.png
+                │   ├── [-rw-rw-r--         343]  tunnel.png
+                │   ├── [-rw-rw-r--         235]  tunnel_disabled.png
+                │   ├── [-rw-rw-r--         676]  vlan.png
+                │   ├── [-rw-rw-r--         398]  vlan_disabled.png
+                │   ├── [-rw-rw-r--         767]  wifi.png
+                │   └── [-rw-rw-r--         494]  wifi_disabled.png
+                ├── [-rw-rw-r--        1187]  load.svg
+                ├── [drwxrwxr-x        4096]  load.svg.extracted
+                │   └── [drwxrwxr-x        4096]  8A
+                │       └── [-rw-rw-r--        1048]  image.svg
+                ├── [-rw-r--r--       30525]  luci.js
+                ├── [-rw-r--r--        2768]  menu-bootstrap.js
+                ├── [-rw-r--r--       45630]  network.js
+                ├── [-rw-r--r--        1650]  promis.min.js
+                ├── [drwxrwxr-x        4096]  protocol
+                │   ├── [-rw-r--r--        1880]  dhcp.js
+                │   ├── [-rw-r--r--         116]  none.js
+                │   └── [-rw-r--r--        6742]  static.js
+                ├── [-rw-r--r--        4172]  rpc.js
+                ├── [drwxrwxr-x        4096]  tools
+                │   ├── [-rw-r--r--       13772]  firewall.js
+                │   ├── [-rw-r--r--        1020]  prng.js
+                │   └── [-rw-r--r--       14207]  widgets.js
+                ├── [-rw-r--r--        7849]  uci.js
+                ├── [-rw-r--r--       67466]  ui.js
+                ├── [-rw-r--r--       13901]  validation.js
+                ├── [drwxrwxr-x        4096]  view
+                │   ├── [drwxrwxr-x        4096]  firewall
+                │   │   ├── [-rw-r--r--        1034]  custom.js
+                │   │   ├── [-rw-r--r--        9597]  forwards.js
+                │   │   ├── [-rw-r--r--       14984]  rules.js
+                │   │   ├── [-rw-r--r--        8961]  snats.js
+                │   │   └── [-rw-r--r--       11849]  zones.js
+                │   ├── [drwxrwxr-x        4096]  network
+                │   │   ├── [-rw-r--r--       15823]  dhcp.js
+                │   │   ├── [-rw-r--r--        3301]  diagnostics.js
+                │   │   ├── [-rw-r--r--         706]  hosts.js
+                │   │   ├── [-rw-r--r--       29546]  interfaces.js
+                │   │   ├── [-rw-r--r--        2812]  routes.js
+                │   │   ├── [-rw-r--r--        8916]  switch.js
+                │   │   └── [-rw-r--r--       61948]  wireless.js
+                │   ├── [drwxrwxr-x        4096]  status
+                │   │   ├── [-rw-r--r--        6981]  bandwidth.js
+                │   │   ├── [-rw-r--r--        9759]  connections.js
+                │   │   ├── [-rw-r--r--         639]  dmesg.js
+                │   │   ├── [drwxrwxr-x        4096]  include
+                │   │   │   ├── [-rw-r--r--        1682]  10_system.js
+                │   │   │   ├── [-rw-r--r--        1378]  20_memory.js
+                │   │   │   ├── [-rw-r--r--        2626]  30_network.js
+                │   │   │   ├── [-rw-r--r--        2147]  40_dhcp.js
+                │   │   │   ├── [-rw-r--r--        2347]  50_dsl.js
+                │   │   │   └── [-rw-r--r--        5748]  60_wifi.js
+                │   │   ├── [-rw-r--r--        2117]  index.js
+                │   │   ├── [-rw-r--r--        8636]  iptables.js
+                │   │   ├── [-rw-r--r--        6999]  load.js
+                │   │   ├── [-rw-r--r--        1845]  processes.js
+                │   │   ├── [-rw-r--r--        4893]  routes.js
+                │   │   ├── [-rw-r--r--         785]  syslog.js
+                │   │   └── [-rw-r--r--        8549]  wireless.js
+                │   └── [drwxrwxr-x        4096]  system
+                │       ├── [-rw-r--r--         964]  crontab.js
+                │       ├── [-rw-r--r--        1269]  dropbear.js
+                │       ├── [-rw-r--r--       13411]  flash.js
+                │       ├── [-rw-r--r--        3830]  leds.js
+                │       ├── [-rw-r--r--       11557]  mounts.js
+                │       ├── [-rw-r--r--        2637]  password.js
+                │       ├── [-rw-r--r--        1241]  reboot.js
+                │       ├── [-rw-r--r--        6333]  sshkeys.js
+                │       ├── [-rw-r--r--        3584]  startup.js
+                │       └── [-rw-r--r--        6584]  system.js
+                ├── [-rw-rw-r--         973]  wifirate.svg
+                ├── [drwxrwxr-x        4096]  wifirate.svg.extracted
+                │   └── [drwxrwxr-x        4096]  8A
+                │       └── [-rw-rw-r--         834]  image.svg
+                ├── [-rw-rw-r--        1066]  wireless.svg
+                ├── [drwxrwxr-x        4096]  wireless.svg.extracted
+                │   └── [drwxrwxr-x        4096]  8A
+                │       └── [-rw-rw-r--         927]  image.svg
+                └── [-rw-r--r--           0]  xhr.js
+
+116 directories, 912 files
+
+[*] Statistics:633:115

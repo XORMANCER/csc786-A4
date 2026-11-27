@@ -1,0 +1,200 @@
+[[0;33m*[0m] Thu Nov 26 15:06:16 CST 2026 - EMBA main container 1d529cc29ebf3fb5be9bca157213edf24be8742135e300a20b0f61b73c4e1519 monitoring through [0;33mdocker logs 1d529cc29ebf3fb5be9bca157213edf24be8742135e300a20b0f61b73c4e1519 -f[0m.
+[[0;33m*[0m] Thu Nov 26 15:06:16 CST 2026 - EMBA quest container 12e93868f3402cdfc254a5f3163764da701de450b016b17d1a2d306315a9d800 monitoring through [0;33mdocker logs 12e93868f3402cdfc254a5f3163764da701de450b016b17d1a2d306315a9d800 -f[0m.
+[[0;35m![0m][0;35m Thu Nov 26 15:06:18 CST 2026 - Pre-checking phase started on Thu Nov 26 15:06:18 CST 2026
+    [0mFirmware binary path: /firmware[0m
+[[0;33m*[0m] Thu Nov 26 15:06:18 CST 2026 - P02_firmware_bin_file_check starting
+[[0;33m*[0m] Thu Nov 26 15:06:18 CST 2026 - P02_firmware_bin_file_check finished
+[REF] P02
+[[0;33m*[0m] Thu Nov 26 15:06:19 CST 2026 - Q03_localai_connector starting
+[[0;33m*[0m] Thu Nov 26 15:06:19 CST 2026 - Q03_localai_connector finished
+[REF] Q03
+[[0;33m*[0m] Thu Nov 26 15:06:19 CST 2026 - P50_binwalk_extractor starting
+[[0;33m*[0m] Thu Nov 26 15:06:19 CST 2026 - P50_binwalk_extractor finished
+[REF] P50
+[[0;33m*[0m] Thu Nov 26 15:06:19 CST 2026 - P55_unblob_extractor starting
+[[0;33m*[0m] Thu Nov 26 15:06:19 CST 2026 - P55_unblob_extractor finished
+[REF] P55
+[[0;33m*[0m] Thu Nov 26 15:06:19 CST 2026 - P60_deep_extractor starting
+[[0;33m*[0m] Thu Nov 26 15:06:20 CST 2026 - Quest container finished
+[[0;33m*[0m] Thu Nov 26 15:06:22 CST 2026 - P60_deep_extractor finished
+[REF] P60
+[[0;33m*[0m] Thu Nov 26 15:06:22 CST 2026 - P65_package_extractor starting
+[[0;33m*[0m] Thu Nov 26 15:06:22 CST 2026 - P65_package_extractor finished
+[REF] P65
+[[0;33m*[0m] Thu Nov 26 15:06:23 CST 2026 - P99_prepare_analyzer starting
+[[0;33m*[0m] Thu Nov 26 15:06:23 CST 2026 - P99_prepare_analyzer finished
+[REF] P99
+[[0;35m![0m][0;35m Thu Nov 26 15:06:23 CST 2026 - Pre-checking phase ended on Thu Nov 26 15:06:23 CST 2026 and took about 0 days and 00:00:07 
+[0m
+[[0;35m![0m][0;35m Thu Nov 26 15:06:23 CST 2026 - Testing phase started on Thu Nov 26 15:06:23 CST 2026
+    [0mFirmware path: /logs/firmware[0m
+[[0;33m*[0m] Thu Nov 26 15:06:24 CST 2026 - S26_kernel_vuln_verifier starting
+[[0;33m*[0m] Thu Nov 26 15:06:24 CST 2026 - S24_kernel_bin_identifier starting
+[[0;33m*[0m] Thu Nov 26 15:06:24 CST 2026 - S12_binary_protection starting
+[[0;33m*[0m] Thu Nov 26 15:06:24 CST 2026 - S09_firmware_base_version_check starting
+[[0;33m*[0m] Thu Nov 26 15:06:24 CST 2026 - S02_uefi_fwhunt starting
+[[0;33m*[0m] Thu Nov 26 15:06:24 CST 2026 - S03_firmware_bin_base_analyzer starting
+[[0;33m*[0m] Thu Nov 26 15:06:24 CST 2026 - S04_windows_basic_analysis starting
+[[0;33m*[0m] Thu Nov 26 15:06:24 CST 2026 - S05_firmware_details starting
+[[0;33m*[0m] Thu Nov 26 15:06:25 CST 2026 - S02_UEFI_FwHunt finished
+[REF] S02
+[[0;33m*[0m] Thu Nov 26 15:06:25 CST 2026 - S04_windows_basic_analysis finished
+[REF] S04
+[[0;33m*[0m] Thu Nov 26 15:06:26 CST 2026 - S06_distribution_identification starting
+[[0;33m*[0m] Thu Nov 26 15:06:26 CST 2026 - S07_bootloader_check starting
+[[0;33m*[0m] Thu Nov 26 15:06:36 CST 2026 - S05_firmware_details finished
+[REF] S05
+[[0;33m*[0m] Thu Nov 26 15:06:37 CST 2026 - S08_main_package_sbom starting
+[[0;33m*[0m] Thu Nov 26 15:06:45 CST 2026 - S07_bootloader_check finished
+[REF] S07
+[[0;33m*[0m] Thu Nov 26 15:06:46 CST 2026 - S10_binaries_basic_check not executed - blacklist triggered 
+[[0;33m*[0m] Thu Nov 26 15:06:47 CST 2026 - S13_weak_func_check starting
+[[0;33m*[0m] Thu Nov 26 15:06:49 CST 2026 - S03_firmware_bin_base_analyzer finished
+[REF] S03
+[[0;33m*[0m] Thu Nov 26 15:06:50 CST 2026 - S14_weak_func_radare_check starting
+[[0;33m*[0m] Thu Nov 26 15:06:51 CST 2026 - S24_kernel_bin_identifier finished
+[REF] S24
+[[0;33m*[0m] Thu Nov 26 15:06:53 CST 2026 - S15_radare_decompile_checks not executed - blacklist triggered 
+[[0;33m*[0m] Thu Nov 26 15:06:53 CST 2026 - S26_kernel_vuln_verifier finished
+[REF] S26
+[[0;33m*[0m] Thu Nov 26 15:06:53 CST 2026 - S16_ghidra_decompile_checks starting
+[[0;33m*[0m] Thu Nov 26 15:06:54 CST 2026 - S17_cwe_checker starting
+[[0;33m*[0m] Thu Nov 26 15:06:55 CST 2026 - S06_distribution_identification finished
+[REF] S06
+[[0;33m*[0m] Thu Nov 26 15:06:55 CST 2026 - S18_capa_checker starting
+[[0;33m*[0m] Thu Nov 26 15:06:56 CST 2026 - S18_capa_checker finished
+[REF] S18
+[[0;33m*[0m] Thu Nov 26 15:06:57 CST 2026 - S19_apk_check starting
+[[0;33m*[0m] Thu Nov 26 15:06:58 CST 2026 - S19_apk_check finished
+[REF] S19
+[[0;33m*[0m] Thu Nov 26 15:06:59 CST 2026 - S20_shell_check starting
+[[0;33m*[0m] Thu Nov 26 15:07:28 CST 2026 - S12_binary_protection finished
+[REF] S12
+[[0;33m*[0m] Thu Nov 26 15:07:29 CST 2026 - S21_python_check starting
+[[0;33m*[0m] Thu Nov 26 15:07:30 CST 2026 - S21_python_check finished
+[REF] S21
+[[0;33m*[0m] Thu Nov 26 15:07:31 CST 2026 - S22_php_check starting
+[[0;33m*[0m] Thu Nov 26 15:07:36 CST 2026 - S08_main_package_sbom finished
+[REF] S08
+[[0;33m*[0m] Thu Nov 26 15:07:37 CST 2026 - S23_lua_check starting
+[[0;33m*[0m] Thu Nov 26 15:07:52 CST 2026 - S22_php_check finished
+[REF] S22
+[[0;33m*[0m] Thu Nov 26 15:07:53 CST 2026 - S25_kernel_check starting
+[[0;33m*[0m] Thu Nov 26 15:08:21 CST 2026 - S09_firmware_base_version_check finished
+[REF] S09
+[[0;33m*[0m] Thu Nov 26 15:08:22 CST 2026 - S27_perl_check starting
+[[0;33m*[0m] Thu Nov 26 15:08:23 CST 2026 - S27_perl_check finished
+[REF] S27
+[[0;33m*[0m] Thu Nov 26 15:08:23 CST 2026 - S28_java_check starting
+[[0;33m*[0m] Thu Nov 26 15:08:24 CST 2026 - S28_java_check finished
+[REF] S28
+[[0;33m*[0m] Thu Nov 26 15:08:25 CST 2026 - S35_http_file_check starting
+[[0;33m*[0m] Thu Nov 26 15:08:25 CST 2026 - S13_weak_func_check finished
+[REF] S13
+[[0;33m*[0m] Thu Nov 26 15:08:26 CST 2026 - S36_lighttpd starting
+[[0;33m*[0m] Thu Nov 26 15:08:28 CST 2026 - S36_lighttpd finished
+[REF] S36
+[[0;33m*[0m] Thu Nov 26 15:08:28 CST 2026 - S40_weak_perm_check starting
+[[0;33m*[0m] Thu Nov 26 15:08:28 CST 2026 - S23_lua_check finished
+[REF] S23
+[[0;33m*[0m] Thu Nov 26 15:08:29 CST 2026 - S45_pass_file_check starting
+[[0;33m*[0m] Thu Nov 26 15:08:48 CST 2026 - S45_pass_file_check finished
+[REF] S45
+[[0;33m*[0m] Thu Nov 26 15:08:49 CST 2026 - S50_authentication_check starting
+[[0;33m*[0m] Thu Nov 26 15:08:49 CST 2026 - S20_shell_check finished
+[REF] S20
+[[0;33m*[0m] Thu Nov 26 15:08:50 CST 2026 - S55_history_file_check starting
+[[0;33m*[0m] Thu Nov 26 15:08:52 CST 2026 - S55_history_file_check finished
+[REF] S55
+[[0;33m*[0m] Thu Nov 26 15:08:53 CST 2026 - S60_cert_file_check starting
+[[0;33m*[0m] Thu Nov 26 15:08:53 CST 2026 - S35_http_file_check finished
+[REF] S35
+[[0;33m*[0m] Thu Nov 26 15:08:54 CST 2026 - S65_config_file_check starting
+[[0;33m*[0m] Thu Nov 26 15:08:54 CST 2026 - S60_cert_file_check finished
+[REF] S60
+[[0;33m*[0m] Thu Nov 26 15:08:55 CST 2026 - S75_network_check starting
+[[0;33m*[0m] Thu Nov 26 15:08:55 CST 2026 - S40_weak_perm_check finished
+[REF] S40
+[[0;33m*[0m] Thu Nov 26 15:08:56 CST 2026 - S80_cronjob_check starting
+[[0;33m*[0m] Thu Nov 26 15:08:56 CST 2026 - S50_authentication_check finished
+[REF] S50
+[[0;33m*[0m] Thu Nov 26 15:08:56 CST 2026 - S75_network_check finished
+[REF] S75
+[[0;33m*[0m] Thu Nov 26 15:08:57 CST 2026 - S85_ssh_check starting
+[[0;33m*[0m] Thu Nov 26 15:08:57 CST 2026 - S90_mail_check starting
+[[0;33m*[0m] Thu Nov 26 15:08:57 CST 2026 - S80_cronjob_check finished
+[REF] S80
+[[0;33m*[0m] Thu Nov 26 15:08:58 CST 2026 - S95_interesting_files_check starting
+[[0;33m*[0m] Thu Nov 26 15:08:58 CST 2026 - S25_kernel_check finished
+[REF] S25
+[[0;33m*[0m] Thu Nov 26 15:08:58 CST 2026 - S90_mail_check finished
+[REF] S90
+[[0;33m*[0m] Thu Nov 26 15:08:59 CST 2026 - S99_grepit not executed - blacklist triggered 
+[[0;33m*[0m] Thu Nov 26 15:08:59 CST 2026 - S100_command_inj_check starting
+[[0;33m*[0m] Thu Nov 26 15:08:59 CST 2026 - S85_ssh_check finished
+[REF] S85
+[[0;33m*[0m] Thu Nov 26 15:09:00 CST 2026 - S106_deep_key_search starting
+[[0;33m*[0m] Thu Nov 26 15:09:00 CST 2026 - S107_deep_password_search starting
+[[0;33m*[0m] Thu Nov 26 15:09:02 CST 2026 - S106_deep_key_search finished
+[REF] S106
+[[0;33m*[0m] Thu Nov 26 15:09:03 CST 2026 - S108_stacs_password_search starting
+[[0;33m*[0m] Thu Nov 26 15:09:07 CST 2026 - S65_config_file_check finished
+[REF] S65
+[[0;33m*[0m] Thu Nov 26 15:09:07 CST 2026 - S109_jtr_local_pw_cracking starting
+[[0;33m*[0m] Thu Nov 26 15:09:09 CST 2026 - S95_interesting_files_check finished
+[REF] S95
+[[0;33m*[0m] Thu Nov 26 15:09:09 CST 2026 - S110_yara_check not executed - blacklist triggered 
+[[0;33m*[0m] Thu Nov 26 15:09:10 CST 2026 - S115_usermode_emulator starting
+[[0;33m*[0m] Thu Nov 26 15:09:11 CST 2026 - S108_stacs_password_search finished
+[REF] S108
+[[0;33m*[0m] Thu Nov 26 15:09:12 CST 2026 - S116_qemu_version_detection starting
+[[0;33m*[0m] Thu Nov 26 15:09:17 CST 2026 - S107_deep_password_search finished
+[REF] S107
+[[0;33m*[0m] Thu Nov 26 15:09:18 CST 2026 - S118_busybox_verifier starting
+[[0;33m*[0m] Thu Nov 26 15:09:49 CST 2026 - S100_command_inj_check finished
+[REF] S100
+[[0;33m*[0m] Thu Nov 26 15:09:51 CST 2026 - S130_binary_map_builder starting
+[[0;33m*[0m] Thu Nov 26 15:10:20 CST 2026 - S14_weak_func_radare_check finished
+[REF] S14
+[[0;33m*[0m] Thu Nov 26 15:14:14 CST 2026 - S115_usermode_emulator finished
+[REF] S115
+[[0;33m*[0m] Thu Nov 26 15:15:01 CST 2026 - S116_qemu_version_detection finished
+[REF] S116
+[[0;33m*[0m] Thu Nov 26 15:15:05 CST 2026 - S118_busybox_verifier finished
+[REF] S118
+[[0;33m*[0m] Thu Nov 26 15:52:24 CST 2026 - S17_cwe_checker finished
+[REF] S17
+[[0;33m*[0m] Thu Nov 26 15:54:05 CST 2026 - S16_ghidra_decompile_checks finished
+[REF] S16
+[[0;33m*[0m] Thu Nov 26 16:37:55 CST 2026 - S109_jtr_local_pw_cracking finished
+[REF] S109
+[[0;33m*[0m] Thu Nov 26 16:59:10 CST 2026 - S130_binary_map_builder finished
+[REF] S130
+[[0;35m![0m][0;35m Thu Nov 26 16:59:11 CST 2026 - Testing phase ended on Thu Nov 26 16:59:11 CST 2026 and took about 0 days and 01:52:55 
+[0m
+[[0;35m![0m][0;35m Thu Nov 26 16:59:11 CST 2026 - Reporting phase started on Thu Nov 26 16:59:11 CST 2026
+[0m
+[[0;33m*[0m] Thu Nov 26 16:59:11 CST 2026 - F02_toolchain starting
+[[0;33m*[0m] Thu Nov 26 16:59:12 CST 2026 - F02_toolchain finished
+[REF] F02
+[[0;33m*[0m] Thu Nov 26 16:59:12 CST 2026 - F05_qs_resolver starting
+[[0;33m*[0m] Thu Nov 26 16:59:22 CST 2026 - F05_qs_resolver finished
+[REF] F05
+[[0;33m*[0m] Thu Nov 26 16:59:22 CST 2026 - F10_license_summary not executed - blacklist triggered 
+[[0;33m*[0m] Thu Nov 26 16:59:22 CST 2026 - F14_tag_builder starting
+[[0;33m*[0m] Thu Nov 26 16:59:22 CST 2026 - F14_tag_builder finished
+[REF] F14
+[[0;33m*[0m] Thu Nov 26 16:59:23 CST 2026 - F15_cyclonedx_sbom starting
+[[0;33m*[0m] Thu Nov 26 16:59:30 CST 2026 - F15_cyclonedx_sbom finished
+[REF] F15
+[[0;33m*[0m] Thu Nov 26 16:59:30 CST 2026 - F17_cve_bin_tool starting
+[[0;33m*[0m] Thu Nov 26 17:36:47 CST 2026 - F17_cve_bin_tool finished
+[REF] F17
+[[0;33m*[0m] Thu Nov 26 17:36:47 CST 2026 - F50_base_aggregator starting
+[[0;33m*[0m] Thu Nov 26 17:37:02 CST 2026 - F50_base_aggregator finished
+[REF] F50
+[[0;35m![0m][0;35m Thu Nov 26 17:37:03 CST 2026 - Test ended on Thu Nov 26 17:37:03 CST 2026 and took about 0 days and 02:30:47 
+[0m
+[[0;33m*[0m] Thu Nov 26 17:37:07 CST 2026 - Access the web-report with [0;33mfirefox /home/ilabs/Final/Images/SPI-Dumps/OPENWRT/emba/logs/html-report/index.html[0m
+[[0;35m![0m][0;35m Thu Nov 26 17:37:08 CST 2026 - Test ended on Thu Nov 26 17:37:08 CST 2026 and took about 0 days and 02:30:56 
+[0m

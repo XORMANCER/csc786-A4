@@ -1,0 +1,23 @@
+[[0;34m+[0m] [0;36m[1mSearch password files[0m
+[1m=================================================================[0m
+This module tries to identify password related files and analyses found password files for hashes, users and other configuration weaknesses.
+
+[[0;32m+[0m][0;32m Found 5 password related files:[0m
+    /bin/busybox (-rwxr-xr-x linuxbrew linuxbrew)
+    /etc/passwd (-rw-rw-r-- linuxbrew linuxbrew)
+    [0;32mIdentified the following root accounts:[0m
+        [0;33mroot[0m
+
+    /etc/shadow (-rw------- linuxbrew linuxbrew)
+    [0;32mIdentified the following root accounts:[0m
+        [0;33mroot[0m
+        [0;33mdaemon[0m
+        [0;33mftp[0m
+        [0;33mnetwork[0m
+        [0;33mnobody[0m
+        [0;33mdnsmasq[0m
+
+    /etc/uci-defaults/10_migrate-shadow (-rw-rw-r-- linuxbrew linuxbrew)
+    /www/luci-static/resources/view/system/password.js (-rw-r--r-- linuxbrew linuxbrew)
+
+[*] Statistics:0

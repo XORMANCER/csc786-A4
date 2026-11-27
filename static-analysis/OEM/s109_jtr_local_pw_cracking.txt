@@ -1,0 +1,30 @@
+[[0;34m+[0m] [0;36m[1mCracking identified password hashes[0m
+[1m=================================================================[0m
+The jtr local password cracking module cracks password hashes found in firmware using John the Ripper.
+
+[[0;33m*[0m] Found password data [0;33m$1$$[REDACTED][0m for further processing in [0;33mpasswd.bak[0m
+[[0;33m*[0m] Found password data [0;33madmin:$1$$[REDACTED]:0:0:root:/:/bin/sh[0m for further processing in [0;33mpasswd.bak[0m
+[[0;33m*[0m] Starting jtr with a runtime of [0;33m3600[0m on the following data:
+$1$$[REDACTED]
+admin:$1$$[REDACTED]:0:0:root:/:/bin/sh
+
+Warning: detected hash type "md5crypt", but the string is also recognized as "md5crypt-long"
+Use the "--format=md5crypt-long" option to force loading these as that type instead
+Using default input encoding: UTF-8
+Loaded 2 password hashes with no different salts (md5crypt, crypt(3) $1$ (and variants) [MD5 256/256 AVX2 8x3])
+Will run 12 OpenMP threads
+Proceeding with single, rules:Single
+Press Ctrl-C to abort, or send SIGUSR1 to john process for status
+Almost done: Processing the remaining buffered candidate passwords, if any.
+Proceeding with wordlist:/usr/share/john/password.lst
+[REDACTED]       (admin)
+[REDACTED]       (?)
+2g 0:00:00:00 DONE 2/3 (2026-11-26 01:51) 8.695g/s 28313p/s 28313c/s 56626C/s 123456..88888888
+Use the "--show" option to display all of the cracked passwords reliably
+Session completed.
+
+
+[[0;33m*[0m] John the ripper final status: [0;33m2 password hashes cracked, 0 left[0m
+[[0;32m+[0m][0;32m Password hash cracked: [0;33m?:[REDACTED][0m[0m
+[[0;32m+[0m][0;32m Password hash cracked: [0;33madmin:[REDACTED]:0:0:root:/:/bin/sh[0m[0m
+[*] Statistics:2
